@@ -1,0 +1,5 @@
+OBLIVION v1.1.0
+Copyright 2026 Mohammad Amir Khusru Akhtar
+
+This package contains executed positive and negative pilot outputs, corrective audits, and reproducibility software reported in the companion manuscript.
+HotpotQA-derived material includes structural audits, an archival exploratory routing study, a corrective integrity/CVD audit, and a short frozen-reader DistilBERT EM/F1 pilot. The release does not claim universal Transformer superiority or a full-scale HotpotQA benchmark.

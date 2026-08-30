@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the OBLIVION manuscript and archived release."
+title: "OBLIVION: Query-Relative Neural Computation by Verified Semantic Obligation Retirement"
+version: 1.1.0
+authors:
+  - family-names: Akhtar
+    given-names: Mohammad Amir Khusru
+license: Apache-2.0
+repository-code: "https://github.com/Arithmetic-Power-Geometry/OBLIVION"
+date-released: 2026-08-30

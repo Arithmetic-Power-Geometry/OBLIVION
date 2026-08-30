@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oblivion-ai"
+version = "1.1.0"
+description = "Reproducible companion software for OBLIVION query-relative neural computation"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+authors = [{name = "Mohammad Amir Khusru Akhtar"}]
+dependencies = [
+  "numpy>=1.24",
+  "pandas>=2.0",
+  "matplotlib>=3.7",
+  "scipy>=1.10",
+  "gradio>=4.0"
+]
+
+[project.optional-dependencies]
+models = ["torch>=2.1", "scikit-learn>=1.3", "safetensors>=0.4"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+oblivion = "oblivion.cli:main"
+oblivion-app = "oblivion.app:main"
+
+[tool.setuptools.packages.find]
+include = ["oblivion*"]
