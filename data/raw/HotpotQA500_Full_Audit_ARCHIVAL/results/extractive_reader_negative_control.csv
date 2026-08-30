@@ -1,0 +1,1285 @@
+seed,method,type,answer_em,answer_f1,answer_contained,prediction,gold,reader_train_n
+11,TFIDF,bridge,0,0.0,1,the 2009,Taylor Swift,164
+11,TFIDF,bridge,0,0.0,0,most famous statute at po lin monastery built po lin,Tian Tan Buddha,164
+11,TFIDF,bridge,0,0.25,0,the radical left the party,"Liberal ""Venstre"" party",164
+11,TFIDF,bridge,0,0.0,0,the u s department of energy and general electric,Chrysler,164
+11,TFIDF,bridge,0,0.1818181818181818,1,as the 8th busiest airport in europe and replaced,Gatwick Airport,164
+11,TFIDF,bridge,0,0.0,0,the agplv3 bittorrent open source license the bittorrent open source,GNU GPLv3,164
+11,TFIDF,bridge,0,0.0,0,the academy award for,Missouri,164
+11,TFIDF,bridge,0,0.0,1,disappearance of eleanor rigby her 2013 before her supporting role as,Steve Jobs,164
+11,TFIDF,bridge,0,0.625,1,most complex rescue mission iceal hambleton lieutenant colonel iceal e,"Lieutenant Colonel Iceal E. ""Gene"" Hambleton",164
+11,TFIDF,bridge,0,0.0,1,story op 2 on april,Jonghyun,164
+11,TFIDF,bridge,0,0.0,0,products prepared from seafood such as,an adventure novel,164
+11,TFIDF,bridge,0,0.0,0,the second,"August 11, 1946",164
+11,TFIDF,bridge,0,0.0,0,largest municipality,Prince George's County,164
+11,TFIDF,bridge,0,0.0,1,have in common spice girls discography english,singer,164
+11,TFIDF,bridge,0,0.3636363636363636,1,the highway intersects interstate 22 i 22 and u,Interstate 22,164
+11,TFIDF,bridge,0,0.2222222222222222,0,the film brief encounter karunagappalli railway,Borwick railway station,164
+11,TFIDF,comparison,0,0.0,0,the guidance of ervin,Béla Viktor János Bartók,164
+11,TFIDF,bridge,0,0.0,1,and of the city,Thames,164
+11,TFIDF,bridge,0,0.0,1,the swiss extreme,drummer,164
+11,TFIDF,bridge,0,0.0,0,the role,British,164
+11,TFIDF,bridge,0,0.0,0,most valuable sports team at 3 26,University of Texas Longhorns,164
+11,TFIDF,bridge,0,0.7692307692307693,1,by tim murphy pennsylvania s 18th congressional district,Pennsylvania's 18th congressional district,164
+11,TFIDF,bridge,0,0.0,1,natural gas including lng power coal biodiesel carbon emissions base metals,Mercuria Energy Group Ltd,164
+11,TFIDF,bridge,0,0.0,0,anderson veerasamy veerasamy tamil is a,Robot Overlords,164
+11,TFIDF,bridge,0,0.14285714285714285,0,professor of central asian studies at leipzig university that,"Frederick I, Elector of Saxony",164
+11,TFIDF,bridge,0,0.0,0,the united states who referred to as the queen of korean,Alan Passaro,164
+11,TFIDF,bridge,0,0.0,1,it will,comic,164
+11,TFIDF,bridge,0,0.0,1,heritage black book novel black book,Dutch,164
+11,TFIDF,bridge,0,0.0,1,the hereditary rulers of the former german state,Protestantism,164
+11,TFIDF,bridge,0,0.0,0,the contemporary third generation honda accord in the japanese,2001,164
+11,TFIDF,bridge,0,0.0,0,the village of crayke,Charlotte Carnegie,164
+11,TFIDF,comparison,0,0.0,1,incorporated on september 9 1997 and officially took over control of,United States,164
+11,TFIDF,bridge,0,0.0,0,the show as well family,Jaleel Ahmad White,164
+11,TFIDF,bridge,0,0.16666666666666666,1,most important of his era serving as,the liberal revolutions of 1848,164
+11,TFIDF,bridge,0,0.0,0,the algiris stadium,Belarus,164
+11,TFIDF,bridge,0,0.0,1,and rivals,the Cold War (1947–91),164
+11,TFIDF,bridge,0,0.0,1,the founder of the local oil drilling company what,dinosaur,164
+11,TFIDF,bridge,0,0.0,1,in government indigenous,New York University School of Law,164
+11,TFIDF,bridge,0,0.0,1,most popular of his career the theme,Danny Elfman,164
+11,TFIDF,bridge,0,0.0,1,the third of the five good emperors,24 January 76 – 10 July 138,164
+11,TFIDF,bridge,0,0.0,0,most extreme,Blood and soil,164
+11,TFIDF,comparison,0,0.0,0,century skin cancer in horses skin cancer or,music,164
+11,TFIDF,bridge,0,0.0,1,grade action films and soft core adult fare although,BraveStarr,164
+11,TFIDF,bridge,0,0.0,0,by whitney houston and with or,16 March 1987,164
+11,TFIDF,bridge,0,0.0,0,virginia commonwealth university during the 2011 12 ncaa division,1838,164
+11,TFIDF,bridge,0,0.0,1,a number of notable films and tv series he is known,William Fichtner,164
+11,TFIDF,comparison,0,0.0,0,the medical profession which may result in a bullying cycle legal,mathematician,164
+11,TFIDF,comparison,0,0.0,1,similar pairs resembling a cross,Sapsali,164
+11,TFIDF,bridge,0,0.0,1,the top it is located below,water,164
+11,TFIDF,bridge,0,0.1818181818181818,0,by population of the city that,world's 16th largest city,164
+11,TFIDF,bridge,0,0.0,1,great britain and ireland,The Home Rule League,164
+11,TFIDF,bridge,0,0.0,0,the indian state,"35,124",164
+11,TFIDF,bridge,0,0.0,1,the csx huntington east division,Great Northern Railway,164
+11,TFIDF,bridge,0,0.0,0,by actor comedian redd foxx on the 1972 1977 nbc sitcom,Justin Spitzer,164
+11,TFIDF,bridge,0,0.0,0,florida the 1 194 acre 4 8 km refuge was established,Polk,164
+11,TFIDF,bridge,0,0.28571428571428575,0,the term native language or,Norwegian language,164
+11,TFIDF,bridge,0,0.0,0,antagonist but ultimately,Laurie Metcalf,164
+11,TFIDF,bridge,0,0.0,0,fork san gabriel both of which originate in burnet county,"Rachel, Nevada",164
+11,TFIDF,bridge,0,0.0,0,the case with masked wrestlers in mexico where their private,Double Agent,164
+11,TFIDF,bridge,0,0.0,0,tv series that originally aired on what,CBS,164
+11,TFIDF,bridge,0,0.0,0,the network pontotoc oklahoma pontotoc is an unincorporated community in johnston,KXII,164
+11,TFIDF,bridge,0,0.0,1,choir released in 1970 the song was first an outtake from,Warner Bros,164
+11,TFIDF,bridge,0,0.0,1,reynolds vic tayback and melba moore are replaced,Don Bluth,164
+11,TFIDF,bridge,0,0.0,1,1751 settling in halifax county he raised a family and established,Marquis de Lafayette,164
+11,TFIDF,bridge,0,0.15384615384615383,0,the access to musical notation since the 1980s has included,The Big Lebowski,164
+11,TFIDF,bridge,0,0.0,1,the diverse laws of physics from an unusual angle such as,"commentary on Isaac Newton's book ""Principia""",164
+11,TFIDF,bridge,0,0.0,0,the twilight saga tango 1998 film tango spanish,Julie Taymor,164
+11,TFIDF,bridge,0,0.4,1,woods or,Rose Mary Woods,164
+11,TFIDF,bridge,0,0.0,0,appears regularly on espn radio he is a frequent panelist on,Matthew Ward Winer,164
+11,TFIDF,bridge,0,0.0,0,wire s the live wire or,1974,164
+11,TFIDF,bridge,0,0.0,0,vegas,Beau Rivage,164
+11,TFIDF,bridge,0,0.16666666666666666,0,most well known for hosting what show from,The Late Late Show,164
+11,TFIDF,bridge,0,0.0,1,the memphis hustle,"48,982",164
+11,TFIDF,comparison,0,0.0,0,type of painting distinguished by the use of velvet usually,cocktail,164
+11,TFIDF,bridge,0,0.0,1,the great stone of fourstones or,Barnoldswick,164
+11,TFIDF,bridge,0,0.0,0,by specialized,Matt Lucas,164
+11,TFIDF,comparison,0,0.30769230769230765,0,by veteran director j searle dawley the death dance film,James Searle Dawley,164
+11,TFIDF,bridge,0,0.0,1,in the united kingdom which originated,Army & Navy Stores,164
+11,TFIDF,bridge,0,0.0,0,the 413th flight test group 413 ftg is a united states,Brig Gen Augustine Warner Robins,164
+11,TFIDF,bridge,0,0.0,0,by american country music band shenandoah it was released,Rudebox,164
+11,TFIDF,bridge,0,0.0,1,december 7 1990,Major League Soccer,164
+11,TFIDF,bridge,0,0.0,1,song by the english rock band the beatles that was released,as loud and dirty as possible,164
+11,TFIDF,bridge,0,0.0,1,3 2005 in 2007 he received national media,Oklahoma State University,164
+11,TFIDF,bridge,0,0.0,1,the experiment were chosen from five different types,"""Kitty Hawk""",164
+11,TFIDF,bridge,0,0.0,1,friday night at 7 45pm et during the college,Dusty Dvoracek,164
+11,TFIDF,bridge,0,0.42857142857142855,1,the central powers in the first world war,The Allies of World War I,164
+11,TFIDF,bridge,0,0.0,1,the longest,Scott Eastwood,164
+11,TFIDF,comparison,0,0.0,0,the series follows,entertainment,164
+11,TFIDF,bridge,0,0.0,1,maha kali maha kali is an ep by the swedish extreme,Dissection,164
+11,TFIDF,comparison,0,0.0,1,by english rock vocalist billy,William Michael Albert Broad,164
+11,TFIDF,bridge,0,0.0,0,and director his television work,Wayne Conley,164
+11,TFIDF,comparison,0,0.0,0,and the maremma sheepdog nawab nawab,to guard,164
+11,TFIDF,comparison,0,0.0,0,the most olympic medals at 15 7 gold medals 5,Amélie Simone Mauresmo,164
+11,TFIDF,bridge,0,0.0,0,the plaster casts freeman subsequently made were convincing enough to be,"Don Jeffrey ""Jeff"" Meldrum (born May 24, 1958) is a Professor of Anatomy and Anthropology",164
+11,TFIDF,bridge,0,0.2222222222222222,1,ss one year later until april,Reichsführer-SS,164
+11,TFIDF,bridge,0,0.0,0,the southern right whale dolphin lissodelphis peronii is a small,hunt,164
+11,TFIDF,bridge,0,0.0,0,the industrial company based in what,"Belfast, Northern Ireland",164
+11,TFIDF,comparison,0,0.0,0,deep faith and superstition in russia is a 1993 documentary film,Werner Herzog Eats His Shoe,164
+11,TFIDF,bridge,0,0.0,1,and conductor,Musicology,164
+11,TFIDF,bridge,0,0.2222222222222222,0,the olympics as,Bow River and the Elbow River,164
+11,TFIDF,bridge,0,0.0,1,figure of the cuban revolution his stylized visage has become,Che Guevara,164
+11,TFIDF,bridge,0,0.0,0,it is based on giacomo puccini s la boh me la,Rome,164
+11,TFIDF,comparison,0,0.0,1,a career high singles ranking of world no 35 in january,Ross Case,164
+11,TFIDF,bridge,0,0.22222222222222224,0,catalogue number of 8000 or,Aloe Vera of America,164
+11,TFIDF,bridge,0,0.0,0,the bay,"67,575",164
+11,TFIDF,bridge,0,0.0,1,the same tradition they,A mermaid,164
+11,TFIDF,bridge,0,0.0,0,jazz jackrabbit 2 is a platform game produced by,Sonic Mania,164
+11,TFIDF,comparison,0,0.0,1,york plaza 1 new york plaza,Woolworth Building,164
+11,TFIDF,bridge,0,0.0,0,the star altair also known as natsuhikoboshi summer male star,"""Red Rock West""",164
+11,TFIDF,bridge,0,0.13333333333333333,0,and radio city musical hall she has released 15 solo albums,"Wildhorn, Bricusse and Cuden",164
+11,TFIDF,bridge,0,0.0,0,the english,Trent Alexander-Arnold,164
+11,TFIDF,comparison,0,0.0,0,has released three solo albums now or,Brady Seals,164
+11,TFIDF,bridge,0,0.0,0,the bible belt in search of his own faith,Germany,164
+11,TFIDF,comparison,0,0.25,0,the mountain,"Kangpenqing (also Gang Benchhen) is a mountain in the Baiku Himalayas of Tibet, China.",164
+11,TFIDF,bridge,0,0.16,0,2009 novel by oklahoma city author carolyn wall that,"Carolyn Janice Cherry (born September 1, 1942), better known by the pen name C. J. Cherryh,",164
+11,TFIDF,comparison,0,0.0,0,the thorn in the heart shot,1968,164
+11,TFIDF,bridge,0,0.0,0,1 meteorological flight,Royal Air Force,164
+11,TFIDF,bridge,0,0.14285714285714288,0,and another corporation that has operations in how many countries,more than 70 countries,164
+11,TFIDF,bridge,0,0.0,0,man who has a pathological religious fascination with horses,Outstanding Lighting Design,164
+11,TFIDF,bridge,0,0.0,1,and the avro vulcan saab 36,British Bristol Olympus turbojet,164
+11,TFIDF,bridge,0,0.0,0,the eponymous debut album from blues traveler was released,extensive use of segues,164
+11,TFIDF,bridge,0,0.0,0,is slated to complete september 2015 bedikas chametz bedikas chametz or,"Las Vegas Strip in Paradise, Nevada",164
+11,TFIDF,comparison,0,0.0,1,the atik valide mosque,Turkey,164
+11,TFIDF,bridge,0,0.0,0,arthur benjamin carr glyn died 16 january 1923 a humorous baritone,1961,164
+11,TFIDF,bridge,0,0.0,0,following 1952 53 nba season 1952 53,The National Basketball Association's Rookie of the Year,164
+11,TFIDF,bridge,0,0.14285714285714288,0,census was 4 327 it is geographically situated 6 mi,Caistor is a town,164
+11,TFIDF,bridge,0,0.0,1,the band who released,Tulsa,164
+11,TFIDF,bridge,0,0.0,1,and connecticut continued to use their colonial charters as their state,Province of New York,164
+11,TFIDF,bridge,0,0.4615384615384615,1,the university of california is a part of the state,University of California,164
+11,TFIDF,bridge,0,0.0,1,manufacturer mazda kazamai the mazda kazamai,Japanese,164
+11,TFIDF,comparison,0,0.0,1,awarded an o b e for his services to film,Sinclair Hill,164
+11,TFIDF,bridge,0,0.0,0,and they,Ann,164
+11,TFIDF,bridge,0,0.13333333333333333,0,and crossed psychopath were written by david lapham a new series,"the Vertigo series ""Preacher""",164
+11,TFIDF,bridge,0,0.0,1,an informal literary discussion group associated with what,"University of Oxford, England",164
+11,TFIDF,bridge,0,0.0,1,the second,Sean Maguire,164
+11,TFIDF,bridge,0,0.0,1,the british and canadians advanced on a broad front and by,D-Day,164
+11,TFIDF,bridge,0,0.0,0,and star,professional footballer,164
+11,TFIDF,bridge,0,0.0,1,soviet people s commissar of education responsible for culture,Anatoly Vasilyevich Lunacharsky,164
+11,TFIDF,comparison,0,0.0,0,the start of domestication while previously,board game,164
+11,TFIDF,comparison,0,0.0,0,movement in various kinds of animals,dogs,164
+11,TFIDF,bridge,0,0.0,1,hotel features 2 002 rooms and is the largest,Tropicana Casino & Resort,164
+11,TFIDF,bridge,0,0.0,0,the band recorded go without a label and put,Chicago,164
+11,TFIDF,bridge,0,0.2222222222222222,1,the dc universe,Guardians of the Galaxy Vol. 2,164
+11,LearnedPruning,bridge,0,0.0,1,the 2009,Taylor Swift,164
+11,LearnedPruning,bridge,0,0.0,1,most famous statute at po lin monastery built po lin,Tian Tan Buddha,164
+11,LearnedPruning,bridge,0,0.28571428571428575,1,liberal party he was council president and foreign minister of denmark,"Liberal ""Venstre"" party",164
+11,LearnedPruning,bridge,0,0.0,0,the u s department of energy and general electric,Chrysler,164
+11,LearnedPruning,bridge,0,0.1818181818181818,1,as the 8th busiest airport in europe and replaced,Gatwick Airport,164
+11,LearnedPruning,bridge,0,0.0,1,the cddl can be combined,GNU GPLv3,164
+11,LearnedPruning,bridge,0,0.0,0,limited series or,Missouri,164
+11,LearnedPruning,bridge,0,0.0,1,disappearance of eleanor rigby her 2013 before her supporting role as,Steve Jobs,164
+11,LearnedPruning,bridge,0,0.625,1,most complex rescue mission iceal hambleton lieutenant colonel iceal e,"Lieutenant Colonel Iceal E. ""Gene"" Hambleton",164
+11,LearnedPruning,bridge,0,0.0,0,the tour kicked off in fukuoka,Jonghyun,164
+11,LearnedPruning,bridge,0,0.0,0,by robert louis stevenson in which the pirate long,an adventure novel,164
+11,LearnedPruning,bridge,0,0.0,0,the second,"August 11, 1946",164
+11,LearnedPruning,bridge,0,0.0,0,largest municipality,Prince George's County,164
+11,LearnedPruning,bridge,0,0.0,1,have in common spice girls discography english,singer,164
+11,LearnedPruning,bridge,0,0.3636363636363636,1,the highway intersects interstate 22 i 22 and u,Interstate 22,164
+11,LearnedPruning,bridge,0,0.2222222222222222,0,the film brief encounter foleshill railway,Borwick railway station,164
+11,LearnedPruning,comparison,0,0.4444444444444444,0,the famous hungarian composer b la bart k it was founded,Béla Viktor János Bartók,164
+11,LearnedPruning,bridge,0,0.0,1,in common waterloo bridge waterloo bridge,Thames,164
+11,LearnedPruning,bridge,0,0.0,1,axel blomberg jan axel blomberg jan,drummer,164
+11,LearnedPruning,bridge,0,0.0,0,the role,British,164
+11,LearnedPruning,bridge,0,0.0,1,by forbes as the world most valuable,University of Texas Longhorns,164
+11,LearnedPruning,bridge,0,0.5454545454545454,1,by tim murphy pennsylvania s 18th,Pennsylvania's 18th congressional district,164
+11,LearnedPruning,bridge,0,0.0,1,the world s largest equity trading houses bofa merrill lynch,Mercuria Energy Group Ltd,164
+11,LearnedPruning,bridge,0,0.0,1,tamil is a tamil 2007 tamil action film released,Robot Overlords,164
+11,LearnedPruning,bridge,0,0.14285714285714285,0,professor of central asian studies at leipzig university that,"Frederick I, Elector of Saxony",164
+11,LearnedPruning,bridge,0,0.0,0,the united states who referred to as the queen of korean,Alan Passaro,164
+11,LearnedPruning,bridge,0,0.0,1,james franco reprise their respective roles as peter,comic,164
+11,LearnedPruning,bridge,0,0.0,1,the book,Dutch,164
+11,LearnedPruning,bridge,0,0.0,1,the hereditary rulers of the former german state,Protestantism,164
+11,LearnedPruning,bridge,0,0.0,0,the contemporary third generation honda accord in the japanese,2001,164
+11,LearnedPruning,bridge,0,0.0,0,the village of crayke,Charlotte Carnegie,164
+11,LearnedPruning,comparison,0,0.0,1,and dalton highways it is near prudhoe bay,United States,164
+11,LearnedPruning,bridge,0,0.0,0,the second longest,Jaleel Ahmad White,164
+11,LearnedPruning,bridge,0,0.16666666666666666,1,most important of his era serving as,the liberal revolutions of 1848,164
+11,LearnedPruning,bridge,0,0.0,0,the algiris stadium,Belarus,164
+11,LearnedPruning,bridge,0,0.0,1,relations were strained by,the Cold War (1947–91),164
+11,LearnedPruning,bridge,0,0.0,1,the founder of the local oil drilling company what,dinosaur,164
+11,LearnedPruning,bridge,0,0.0,1,bettman gary bruce bettman born june 2 1952 is the commissioner,New York University School of Law,164
+11,LearnedPruning,bridge,0,0.0,1,most popular of his career the theme,Danny Elfman,164
+11,LearnedPruning,bridge,0,0.0,1,the third of the five good emperors,24 January 76 – 10 July 138,164
+11,LearnedPruning,bridge,0,0.0,0,most extreme,Blood and soil,164
+11,LearnedPruning,comparison,0,0.0,0,and is currently treated,music,164
+11,LearnedPruning,bridge,0,0.0,1,grade action films and soft core adult fare although,BraveStarr,164
+11,LearnedPruning,bridge,0,0.0,0,by whitney houston and with or,16 March 1987,164
+11,LearnedPruning,bridge,0,0.0,0,virginia commonwealth university during the 2011 12 ncaa division,1838,164
+11,LearnedPruning,bridge,0,0.0,1,blind astronomer,William Fichtner,164
+11,LearnedPruning,comparison,0,0.0,1,most famous for,mathematician,164
+11,LearnedPruning,comparison,0,0.2857142857142857,1,the sapsali is a shaggy korean,Sapsali,164
+11,LearnedPruning,bridge,0,0.0,1,the top it is located below,water,164
+11,LearnedPruning,bridge,0,0.1818181818181818,0,by population of the city that,world's 16th largest city,164
+11,LearnedPruning,bridge,0,0.5,1,the home rule confederation was a political party,The Home Rule League,164
+11,LearnedPruning,bridge,0,0.0,0,2011,"35,124",164
+11,LearnedPruning,bridge,0,0.0,1,the csx huntington east division,Great Northern Railway,164
+11,LearnedPruning,bridge,0,0.0,0,the nbc sitcom superstore bo brady bo brady is a fictional,Justin Spitzer,164
+11,LearnedPruning,bridge,0,0.0,0,florida the 1 194 acre 4 8 km refuge was established,Polk,164
+11,LearnedPruning,bridge,0,0.0,0,to egypt,Norwegian language,164
+11,LearnedPruning,bridge,0,0.0,1,the character was created by kevin,Laurie Metcalf,164
+11,LearnedPruning,bridge,0,0.0,1,elevation is approximately,"Rachel, Nevada",164
+11,LearnedPruning,bridge,0,0.0,0,the same,Double Agent,164
+11,LearnedPruning,bridge,0,0.0,0,tv series that originally aired on what,CBS,164
+11,LearnedPruning,bridge,0,0.0,0,pontotoc county,KXII,164
+11,LearnedPruning,bridge,0,0.0,1,choir released in 1970 the song was first an outtake from,Warner Bros,164
+11,LearnedPruning,bridge,0,0.0,1,the north american box office all dogs go to heaven,Don Bluth,164
+11,LearnedPruning,bridge,0,0.0,1,1751 settling in halifax county he raised a family and established,Marquis de Lafayette,164
+11,LearnedPruning,bridge,0,0.14285714285714288,1,the movie that was the directorial debut of jonathan glazer included,The Big Lebowski,164
+11,LearnedPruning,bridge,0,0.125,1,the physics of superheroes is a popular science book,"commentary on Isaac Newton's book ""Principia""",164
+11,LearnedPruning,bridge,0,0.0,0,biopic directed by whom m a,Julie Taymor,164
+11,LearnedPruning,bridge,0,0.4444444444444444,1,woods or h r haldeman rose,Rose Mary Woods,164
+11,LearnedPruning,bridge,0,0.0,0,studio react and provide commentary,Matthew Ward Winer,164
+11,LearnedPruning,bridge,0,0.0,0,sunday morning,1974,164
+11,LearnedPruning,bridge,0,0.0,1,the mgm grand is the largest single hotel in the united,Beau Rivage,164
+11,LearnedPruning,bridge,0,0.16666666666666666,0,most well known for hosting what show from,The Late Late Show,164
+11,LearnedPruning,bridge,0,0.0,0,a city with a population of what,"48,982",164
+11,LearnedPruning,comparison,0,0.0,0,between november 2007 and january 2015 black velvet magazine,cocktail,164
+11,LearnedPruning,bridge,0,0.0,1,the great stone of fourstones or,Barnoldswick,164
+11,LearnedPruning,bridge,0,0.0,0,the nonprofit ms foundation which he founded,Matt Lucas,164
+11,LearnedPruning,comparison,0,0.0,0,the broad stairway was released in the united states,James Searle Dawley,164
+11,LearnedPruning,bridge,0,0.0,1,in the united kingdom which originated,Army & Navy Stores,164
+11,LearnedPruning,bridge,0,0.0,0,the base,Brig Gen Augustine Warner Robins,164
+11,LearnedPruning,bridge,0,0.0,0,a song from futuresex lovesounds was number,Rudebox,164
+11,LearnedPruning,bridge,0,0.0,1,the usl professional division,Major League Soccer,164
+11,LearnedPruning,bridge,0,0.0,1,song by the english rock band the beatles that was released,as loud and dirty as possible,164
+11,LearnedPruning,bridge,0,0.4,1,the head football coach at oklahoma state,Oklahoma State University,164
+11,LearnedPruning,bridge,0,0.0,1,the experiment were chosen from five different types,"""Kitty Hawk""",164
+11,LearnedPruning,bridge,0,0.0,1,friday night at 7 45pm et during the college,Dusty Dvoracek,164
+11,LearnedPruning,bridge,0,0.42857142857142855,1,the central powers in the first world war,The Allies of World War I,164
+11,LearnedPruning,bridge,0,0.0,1,and the bold 25 sept 1959 and the second and modern,Scott Eastwood,164
+11,LearnedPruning,comparison,0,0.0,1,which feature michael b jordan in a starring role,entertainment,164
+11,LearnedPruning,bridge,0,0.0,1,it represents the band s change from a melodic,Dissection,164
+11,LearnedPruning,comparison,0,0.0,1,the lead artists during the mtv driven second british,William Michael Albert Broad,164
+11,LearnedPruning,bridge,0,0.0,0,the remaining two were filmed at the nick on sunset theater,Wayne Conley,164
+11,LearnedPruning,comparison,0,0.0,1,the primary,to guard,164
+11,LearnedPruning,comparison,0,0.0,0,the number one ranking for,Amélie Simone Mauresmo,164
+11,LearnedPruning,bridge,0,0.0,0,the plaster casts freeman subsequently made were convincing enough to be,"Don Jeffrey ""Jeff"" Meldrum (born May 24, 1958) is a Professor of Anatomy and Anthropology",164
+11,LearnedPruning,bridge,0,0.0,1,tried convicted and executed after world war ii for his role,Reichsführer-SS,164
+11,LearnedPruning,bridge,0,0.0,1,by whalers who identified them as the right,hunt,164
+11,LearnedPruning,bridge,0,0.0,0,by fortune,"Belfast, Northern Ireland",164
+11,LearnedPruning,comparison,0,0.12500000000000003,1,shoe if errol morris ever completed the film gates of heaven,Werner Herzog Eats His Shoe,164
+11,LearnedPruning,bridge,0,0.0,1,the scholarly analysis,Musicology,164
+11,LearnedPruning,bridge,0,0.0,0,taipei not as,Bow River and the Elbow River,164
+11,LearnedPruning,bridge,0,0.0,1,figure of the cuban revolution his,Che Guevara,164
+11,LearnedPruning,bridge,0,0.0,0,it is based on giacomo puccini s la boh me la,Rome,164
+11,LearnedPruning,comparison,0,0.0,1,the 1986 wimbledon championships,Ross Case,164
+11,LearnedPruning,bridge,0,0.0,0,the company merged,Aloe Vera of America,164
+11,LearnedPruning,bridge,0,0.0,0,the bay,"67,575",164
+11,LearnedPruning,bridge,0,0.0,1,the same tradition they,A mermaid,164
+11,LearnedPruning,bridge,0,0.0,1,by software creations and released,Sonic Mania,164
+11,LearnedPruning,comparison,0,0.0,1,by april 15 1910,Woolworth Building,164
+11,LearnedPruning,bridge,0,0.0,0,star in japanese soap opera digest award for hottest male star,"""Red Rock West""",164
+11,LearnedPruning,bridge,0,0.3333333333333333,0,and hollywood,"Wildhorn, Bricusse and Cuden",164
+11,LearnedPruning,bridge,0,0.0,0,league for darlington barnsley and,Trent Alexander-Arnold,164
+11,LearnedPruning,comparison,0,0.0,1,released in 2009 via star,Brady Seals,164
+11,LearnedPruning,bridge,0,0.0,0,the year and cohen received the georgia author,Germany,164
+11,LearnedPruning,comparison,0,0.09523809523809523,1,or kangpenqing kirat chuli kirat chuli or,"Kangpenqing (also Gang Benchhen) is a mountain in the Baiku Himalayas of Tibet, China.",164
+11,LearnedPruning,bridge,0,0.15384615384615385,0,the author s name more distinctive to disguise his or,"Carolyn Janice Cherry (born September 1, 1942), better known by the pen name C. J. Cherryh,",164
+11,LearnedPruning,comparison,0,0.0,0,the thorn in the heart shot,1968,164
+11,LearnedPruning,bridge,0,0.0,0,1 meteorological flight,Royal Air Force,164
+11,LearnedPruning,bridge,0,0.14285714285714288,0,and another corporation that has operations in how many countries,more than 70 countries,164
+11,LearnedPruning,bridge,0,0.14285714285714288,1,globe and his awards include the tony award for best lighting,Outstanding Lighting Design,164
+11,LearnedPruning,bridge,0,0.0,1,by,British Bristol Olympus turbojet,164
+11,LearnedPruning,bridge,0,0.0,0,the eponymous debut album from blues traveler was released,extensive use of segues,164
+11,LearnedPruning,bridge,0,0.0,0,is slated to complete september 2015 bedikas chametz bedikas chametz or,"Las Vegas Strip in Paradise, Nevada",164
+11,LearnedPruning,comparison,0,0.0,1,the atik valide mosque,Turkey,164
+11,LearnedPruning,bridge,0,0.0,0,the surface of dog owners tara morice played her sister,1961,164
+11,LearnedPruning,bridge,0,0.0,0,following 1952 53 nba season 1952 53,The National Basketball Association's Rookie of the Year,164
+11,LearnedPruning,bridge,0,0.0,0,outstanding natural beauty and about 5 mi,Caistor is a town,164
+11,LearnedPruning,bridge,0,0.0,1,the band who released,Tulsa,164
+11,LearnedPruning,bridge,0,0.0,1,the british,Province of New York,164
+11,LearnedPruning,bridge,0,0.4615384615384615,1,the university of california is a part of the state,University of California,164
+11,LearnedPruning,bridge,0,0.0,1,manufacturer mazda6 the mazda 6 or,Japanese,164
+11,LearnedPruning,comparison,0,0.0,1,awarded an o b e for his services to film,Sinclair Hill,164
+11,LearnedPruning,bridge,0,0.0,0,not guilty by a galveston county,Ann,164
+11,LearnedPruning,bridge,0,0.0,0,strips which had established,"the Vertigo series ""Preacher""",164
+11,LearnedPruning,bridge,0,0.0,1,an informal literary discussion group associated with what,"University of Oxford, England",164
+11,LearnedPruning,bridge,0,0.0,1,episodes alyas robin hood is a philippine drama,Sean Maguire,164
+11,LearnedPruning,bridge,0,0.0,1,the allies during the opening,D-Day,164
+11,LearnedPruning,bridge,0,0.0,0,and star,professional footballer,164
+11,LearnedPruning,bridge,0,0.0,0,of andhra pradesh india,Anatoly Vasilyevich Lunacharsky,164
+11,LearnedPruning,comparison,0,0.0,0,the horn of africa the bactrian or,board game,164
+11,LearnedPruning,comparison,0,0.0,0,the killer,dogs,164
+11,LearnedPruning,bridge,0,0.0,1,and two,Tropicana Casino & Resort,164
+11,LearnedPruning,bridge,0,0.0,0,the band was recording their,Chicago,164
+11,LearnedPruning,bridge,0,0.0,1,writer stan lee and artist jack kirby ego is portrayed by,Guardians of the Galaxy Vol. 2,164
+11,OBLIVION,bridge,0,0.0,1,the 2009,Taylor Swift,164
+11,OBLIVION,bridge,0,0.0,1,most famous statute at po lin monastery built po lin,Tian Tan Buddha,164
+11,OBLIVION,bridge,0,0.28571428571428575,1,liberal party he was council president and foreign minister of denmark,"Liberal ""Venstre"" party",164
+11,OBLIVION,bridge,0,0.0,0,the u s department of energy and general electric,Chrysler,164
+11,OBLIVION,bridge,0,0.1818181818181818,1,as the 8th busiest airport in europe and replaced,Gatwick Airport,164
+11,OBLIVION,bridge,0,0.0,1,by which a product or,GNU GPLv3,164
+11,OBLIVION,bridge,0,0.0,0,limited series or,Missouri,164
+11,OBLIVION,bridge,0,0.0,1,disappearance of eleanor rigby her 2013 before her supporting role as,Steve Jobs,164
+11,OBLIVION,bridge,0,0.625,1,most complex rescue mission iceal hambleton lieutenant colonel iceal e,"Lieutenant Colonel Iceal E. ""Gene"" Hambleton",164
+11,OBLIVION,bridge,0,0.0,0,the tour kicked off in fukuoka,Jonghyun,164
+11,OBLIVION,bridge,0,0.0,0,by robert louis stevenson in which the pirate long,an adventure novel,164
+11,OBLIVION,bridge,0,0.0,0,the second,"August 11, 1946",164
+11,OBLIVION,bridge,0,0.0,0,largest municipality,Prince George's County,164
+11,OBLIVION,bridge,0,0.0,1,have in common spice girls discography english,singer,164
+11,OBLIVION,bridge,0,0.3636363636363636,1,the highway intersects interstate 22 i 22 and u,Interstate 22,164
+11,OBLIVION,bridge,0,0.2222222222222222,0,the film brief encounter foleshill railway,Borwick railway station,164
+11,OBLIVION,comparison,0,0.4444444444444444,0,the famous hungarian composer b la bart k it was founded,Béla Viktor János Bartók,164
+11,OBLIVION,bridge,0,0.0,1,in common waterloo bridge waterloo bridge,Thames,164
+11,OBLIVION,bridge,0,0.0,1,axel blomberg jan axel blomberg jan,drummer,164
+11,OBLIVION,bridge,0,0.0,0,the pinnacle of musical classicism and one of the greatest compositions,British,164
+11,OBLIVION,bridge,0,0.0,1,by forbes as the world most valuable,University of Texas Longhorns,164
+11,OBLIVION,bridge,0,0.5454545454545454,1,by tim murphy pennsylvania s 18th,Pennsylvania's 18th congressional district,164
+11,OBLIVION,bridge,0,0.0,1,the world s largest equity trading houses bofa merrill lynch,Mercuria Energy Group Ltd,164
+11,OBLIVION,bridge,0,0.0,1,anderson milo parker milo parker born,Robot Overlords,164
+11,OBLIVION,bridge,0,0.14285714285714285,0,professor of central asian studies at leipzig university that,"Frederick I, Elector of Saxony",164
+11,OBLIVION,bridge,0,0.0,0,the united states who referred to as the queen of korean,Alan Passaro,164
+11,OBLIVION,bridge,0,0.0,1,james franco reprise their respective roles as peter,comic,164
+11,OBLIVION,bridge,0,0.0,1,the book,Dutch,164
+11,OBLIVION,bridge,0,0.0,1,the hereditary rulers of the former german state,Protestantism,164
+11,OBLIVION,bridge,0,0.0,1,the contemporary third generation honda accord in the japanese,2001,164
+11,OBLIVION,bridge,0,0.0,0,the village of crayke,Charlotte Carnegie,164
+11,OBLIVION,comparison,0,0.0,1,and dalton highways it is near prudhoe bay,United States,164
+11,OBLIVION,bridge,0,0.0,0,the second longest,Jaleel Ahmad White,164
+11,OBLIVION,bridge,0,0.16666666666666666,1,most important of his era serving as,the liberal revolutions of 1848,164
+11,OBLIVION,bridge,0,0.0,1,era,Belarus,164
+11,OBLIVION,bridge,0,0.0,1,relations were strained by,the Cold War (1947–91),164
+11,OBLIVION,bridge,0,0.0,1,the founder of the local oil drilling company what,dinosaur,164
+11,OBLIVION,bridge,0,0.0,1,bettman gary bruce bettman born june 2 1952 is the commissioner,New York University School of Law,164
+11,OBLIVION,bridge,0,0.0,1,most popular of his career the theme,Danny Elfman,164
+11,OBLIVION,bridge,0,0.0,1,the third of the five good emperors,24 January 76 – 10 July 138,164
+11,OBLIVION,bridge,0,0.0,0,most extreme,Blood and soil,164
+11,OBLIVION,comparison,0,0.0,0,and is currently treated,music,164
+11,OBLIVION,bridge,0,0.0,1,the noel c,BraveStarr,164
+11,OBLIVION,bridge,0,0.0,0,by whitney houston and with or,16 March 1987,164
+11,OBLIVION,bridge,0,0.0,0,virginia commonwealth university during the 2011 12 ncaa division,1838,164
+11,OBLIVION,bridge,0,0.0,1,blind astronomer,William Fichtner,164
+11,OBLIVION,comparison,0,0.0,1,most famous for,mathematician,164
+11,OBLIVION,comparison,0,0.2857142857142857,1,the sapsali is a shaggy korean,Sapsali,164
+11,OBLIVION,bridge,0,0.0,1,the top it is located below,water,164
+11,OBLIVION,bridge,0,0.1818181818181818,0,by population of the city that,world's 16th largest city,164
+11,OBLIVION,bridge,0,0.5,1,the home rule confederation was a political party,The Home Rule League,164
+11,OBLIVION,bridge,0,0.0,0,2011,"35,124",164
+11,OBLIVION,bridge,0,0.0,1,the csx huntington east division,Great Northern Railway,164
+11,OBLIVION,bridge,0,0.0,0,the series stars,Justin Spitzer,164
+11,OBLIVION,bridge,0,0.0,0,florida the 1 194 acre 4 8 km refuge was established,Polk,164
+11,OBLIVION,bridge,0,0.0,0,to egypt,Norwegian language,164
+11,OBLIVION,bridge,0,0.0,1,the role,Laurie Metcalf,164
+11,OBLIVION,bridge,0,0.0,1,elevation is approximately,"Rachel, Nevada",164
+11,OBLIVION,bridge,0,0.0,0,the mini division,Double Agent,164
+11,OBLIVION,bridge,0,0.0,0,tv series that originally aired on what,CBS,164
+11,OBLIVION,bridge,0,0.0,0,pontotoc county,KXII,164
+11,OBLIVION,bridge,0,0.0,1,choir released in 1970 the song was first an outtake from,Warner Bros,164
+11,OBLIVION,bridge,0,0.0,1,the north american box office all dogs go to heaven,Don Bluth,164
+11,OBLIVION,bridge,0,0.0,1,1751 settling in halifax county he raised a family and established,Marquis de Lafayette,164
+11,OBLIVION,bridge,0,0.14285714285714288,1,the movie that was the directorial debut of jonathan glazer included,The Big Lebowski,164
+11,OBLIVION,bridge,0,0.8571428571428571,1,and commentary on isaac newton s book,"commentary on Isaac Newton's book ""Principia""",164
+11,OBLIVION,bridge,0,0.0,0,the television series alias and a main character during the series,Julie Taymor,164
+11,OBLIVION,bridge,0,0.4444444444444444,1,woods or h r haldeman rose,Rose Mary Woods,164
+11,OBLIVION,bridge,0,0.0,0,studio react and provide commentary,Matthew Ward Winer,164
+11,OBLIVION,bridge,0,0.0,0,the music video network telehit in february 2002 as,1974,164
+11,OBLIVION,bridge,0,0.0,1,the mgm grand is the largest single hotel in the united,Beau Rivage,164
+11,OBLIVION,bridge,0,0.16666666666666666,0,most well known for hosting what show from,The Late Late Show,164
+11,OBLIVION,bridge,0,0.0,1,the memphis hustle,"48,982",164
+11,OBLIVION,comparison,0,0.0,0,roud number 2146 is a traditional folk song collected from singers,cocktail,164
+11,OBLIVION,bridge,0,0.0,1,the great stone of fourstones or,Barnoldswick,164
+11,OBLIVION,bridge,0,0.0,0,the nonprofit ms foundation which he founded,Matt Lucas,164
+11,OBLIVION,comparison,0,0.0,0,the broad stairway was released in the united states,James Searle Dawley,164
+11,OBLIVION,bridge,0,0.0,1,in the united kingdom which originated,Army & Navy Stores,164
+11,OBLIVION,bridge,0,0.0,0,the base,Brig Gen Augustine Warner Robins,164
+11,OBLIVION,bridge,0,0.0,0,a song from futuresex lovesounds was number,Rudebox,164
+11,OBLIVION,bridge,0,0.0,1,the usl professional division,Major League Soccer,164
+11,OBLIVION,bridge,0,0.0,1,song by the english rock band the beatles that was released,as loud and dirty as possible,164
+11,OBLIVION,bridge,0,0.4,1,the head football coach at oklahoma state,Oklahoma State University,164
+11,OBLIVION,bridge,0,0.0,1,the experiment were chosen from five different types,"""Kitty Hawk""",164
+11,OBLIVION,bridge,0,0.0,1,friday night at 7 45pm et during the college,Dusty Dvoracek,164
+11,OBLIVION,bridge,0,0.42857142857142855,1,the central powers in the first world war,The Allies of World War I,164
+11,OBLIVION,bridge,0,0.0,1,and the bold 25 sept 1959 and the second and modern,Scott Eastwood,164
+11,OBLIVION,comparison,0,0.0,1,which feature michael b jordan in a starring role,entertainment,164
+11,OBLIVION,bridge,0,0.0,1,it represents the band s change from a melodic,Dissection,164
+11,OBLIVION,comparison,0,0.0,1,the lead artists during the mtv driven second british,William Michael Albert Broad,164
+11,OBLIVION,bridge,0,0.0,0,the remaining two were filmed at the nick on sunset theater,Wayne Conley,164
+11,OBLIVION,comparison,0,0.0,1,the primary,to guard,164
+11,OBLIVION,comparison,0,0.0,0,the number one ranking for,Amélie Simone Mauresmo,164
+11,OBLIVION,bridge,0,0.0,0,the plaster casts freeman subsequently made were convincing enough to be,"Don Jeffrey ""Jeff"" Meldrum (born May 24, 1958) is a Professor of Anatomy and Anthropology",164
+11,OBLIVION,bridge,0,0.0,1,tried convicted and executed after world war ii for his role,Reichsführer-SS,164
+11,OBLIVION,bridge,0,0.0,1,by whalers who identified them as the right,hunt,164
+11,OBLIVION,bridge,0,0.0,0,by fortune,"Belfast, Northern Ireland",164
+11,OBLIVION,comparison,0,0.12500000000000003,1,shoe if errol morris ever completed the film gates of heaven,Werner Herzog Eats His Shoe,164
+11,OBLIVION,bridge,0,0.0,1,the scholarly analysis,Musicology,164
+11,OBLIVION,bridge,0,0.0,0,taipei not as,Bow River and the Elbow River,164
+11,OBLIVION,bridge,0,0.0,1,figure of the cuban revolution his,Che Guevara,164
+11,OBLIVION,bridge,0,0.0,0,it is based on giacomo puccini s la boh me la,Rome,164
+11,OBLIVION,comparison,0,0.0,1,the 1986 wimbledon championships,Ross Case,164
+11,OBLIVION,bridge,0,0.0,1,products the company was founded,Aloe Vera of America,164
+11,OBLIVION,bridge,0,0.0,0,the bay,"67,575",164
+11,OBLIVION,bridge,0,0.0,1,the same tradition they,A mermaid,164
+11,OBLIVION,bridge,0,0.0,1,by software creations and released,Sonic Mania,164
+11,OBLIVION,comparison,0,0.0,1,by april 15 1910,Woolworth Building,164
+11,OBLIVION,bridge,0,0.0,0,star in japanese soap opera digest award for hottest male star,"""Red Rock West""",164
+11,OBLIVION,bridge,0,0.3333333333333333,0,and hollywood,"Wildhorn, Bricusse and Cuden",164
+11,OBLIVION,bridge,0,0.0,0,league for darlington barnsley and,Trent Alexander-Arnold,164
+11,OBLIVION,comparison,0,0.0,1,the first single from the album the truth,Brady Seals,164
+11,OBLIVION,bridge,0,0.0,0,the year and cohen received the georgia author,Germany,164
+11,OBLIVION,comparison,0,0.09523809523809523,1,or kangpenqing kirat chuli kirat chuli or,"Kangpenqing (also Gang Benchhen) is a mountain in the Baiku Himalayas of Tibet, China.",164
+11,OBLIVION,bridge,0,0.15384615384615385,0,the author s name more distinctive to disguise his or,"Carolyn Janice Cherry (born September 1, 1942), better known by the pen name C. J. Cherryh,",164
+11,OBLIVION,comparison,0,0.0,0,the thorn in the heart shot,1968,164
+11,OBLIVION,bridge,0,0.0,0,1 meteorological flight,Royal Air Force,164
+11,OBLIVION,bridge,0,0.14285714285714288,0,and another corporation that has operations in how many countries,more than 70 countries,164
+11,OBLIVION,bridge,0,0.14285714285714288,1,globe and his awards include the tony award for best lighting,Outstanding Lighting Design,164
+11,OBLIVION,bridge,0,0.0,1,by,British Bristol Olympus turbojet,164
+11,OBLIVION,bridge,0,0.0,0,opportunity to display what musical trademark,extensive use of segues,164
+11,OBLIVION,bridge,0,0.0,0,is slated to complete september 2015 bedikas chametz bedikas chametz or,"Las Vegas Strip in Paradise, Nevada",164
+11,OBLIVION,comparison,0,0.0,1,the atik valide mosque,Turkey,164
+11,OBLIVION,bridge,0,0.0,0,the surface of dog owners tara morice played her sister,1961,164
+11,OBLIVION,bridge,0,0.0,0,following 1952 53 nba season 1952 53,The National Basketball Association's Rookie of the Year,164
+11,OBLIVION,bridge,0,0.0,1,it has,Caistor is a town,164
+11,OBLIVION,bridge,0,0.0,1,the band who released,Tulsa,164
+11,OBLIVION,bridge,0,0.0,1,the british,Province of New York,164
+11,OBLIVION,bridge,0,0.4615384615384615,1,the university of california is a part of the state,University of California,164
+11,OBLIVION,bridge,0,0.0,1,manufacturer mazda6 the mazda 6 or,Japanese,164
+11,OBLIVION,comparison,0,0.0,1,awarded an o b e for his services to film,Sinclair Hill,164
+11,OBLIVION,bridge,0,0.0,0,not guilty by a galveston county,Ann,164
+11,OBLIVION,bridge,0,0.0,0,strips which had established,"the Vertigo series ""Preacher""",164
+11,OBLIVION,bridge,0,0.0,1,an informal literary discussion group associated with what,"University of Oxford, England",164
+11,OBLIVION,bridge,0,0.0,1,episodes alyas robin hood is a philippine drama,Sean Maguire,164
+11,OBLIVION,bridge,0,0.0,1,august normandy landings the normandy landings codenamed operation neptune,D-Day,164
+11,OBLIVION,bridge,0,0.0,0,and star,professional footballer,164
+11,OBLIVION,bridge,0,0.0,1,democracy or rsdlp the faction was gathered by alexander,Anatoly Vasilyevich Lunacharsky,164
+11,OBLIVION,comparison,0,0.0,0,the horn of africa the bactrian or,board game,164
+11,OBLIVION,comparison,0,0.0,0,the killer,dogs,164
+11,OBLIVION,bridge,0,0.0,1,and two,Tropicana Casino & Resort,164
+11,OBLIVION,bridge,0,0.0,0,the band was recording their,Chicago,164
+11,OBLIVION,bridge,0,0.0,1,writer stan lee and artist jack kirby ego is portrayed by,Guardians of the Galaxy Vol. 2,164
+23,TFIDF,bridge,0,0.0,0,half brothers sacheverill arnold mola and rupert arnold mola she was,1961,172
+23,TFIDF,bridge,0,0.0,1,the ep live at the third man,Jack White,172
+23,TFIDF,bridge,0,0.0,0,henderson is named for james pinckney henderson the first governor,"Gulfport, Biloxi",172
+23,TFIDF,bridge,0,0.0,0,began april 2014 and is slated to complete,"Las Vegas Strip in Paradise, Nevada",172
+23,TFIDF,bridge,0,0.0,0,watson playing as hermione granger are quanta real book are quanta,J. K. Rowling,172
+23,TFIDF,bridge,0,0.0,0,being served in quotation marks,23 December 2014,172
+23,TFIDF,comparison,0,0.0,1,united states,The Ladder,172
+23,TFIDF,bridge,0,0.0,0,al malaikah,IFBB professional bodybuilding,172
+23,TFIDF,bridge,0,0.0,1,the street choir i ve been working,Warner Bros,172
+23,TFIDF,comparison,0,0.2,0,river to the merrimack river shoreline development along,Genesee River,172
+23,TFIDF,bridge,0,0.0,0,the second single from,Rudebox,172
+23,TFIDF,bridge,0,0.26666666666666666,0,performed in the musical jekyll and hyde composed by frank wildhorn,"Wildhorn, Bricusse and Cuden",172
+23,TFIDF,bridge,0,0.12500000000000003,0,covers of recent hits the one new song was you are,The Andy Williams Christmas Album,172
+23,TFIDF,comparison,0,0.0,0,of cancer,music,172
+23,TFIDF,bridge,0,0.0,1,met while attending fairfax high school since its inception red hot,Los Angeles,172
+23,TFIDF,bridge,0,0.0,1,emperor from,24 January 76 – 10 July 138,172
+23,TFIDF,bridge,0,0.0,1,united states it extends from,Albany,172
+23,TFIDF,bridge,0,0.0,1,standard disc format black book is an,Dutch,172
+23,TFIDF,comparison,0,0.6666666666666666,1,dick smith,Dick Smith Super-80,172
+23,TFIDF,bridge,0,0.0,0,thought to be extinct previously c marginata was considered the sole,hunt,172
+23,TFIDF,bridge,0,0.0,1,s media,SEAL Team Six,172
+23,TFIDF,bridge,0,0.0,0,aleksandrovich panchin russian,1755,172
+23,TFIDF,bridge,0,0.0,0,the home ground of fk lyn and from,"27,000",172
+23,TFIDF,comparison,0,0.0,0,director was from,James Searle Dawley,172
+23,TFIDF,bridge,0,0.0,0,private company,"Nairobi, Kenya",172
+23,TFIDF,bridge,0,0.0,0,the turn of the millennium their creation was funded,state-franchised,172
+23,TFIDF,bridge,0,0.0,0,comic book written by garth ennis and drawn by,"the Vertigo series ""Preacher""",172
+23,TFIDF,bridge,0,0.0,1,what commonwealths cromwell disambiguation oliver cromwell 1599,"England, Scotland, and Ireland",172
+23,TFIDF,bridge,0,0.0,1,some notable experimental hip hop record labels include definitive jux anticon,Cyclic Defrost,172
+23,TFIDF,bridge,0,0.0,1,s long,Oklahoma State University,172
+23,TFIDF,bridge,0,0.0,0,the rams,1838,172
+23,TFIDF,bridge,0,0.0,1,the press the song does not feature swift,Love Drunk,172
+23,TFIDF,bridge,0,0.0,0,the bethlehem steel company from,"Detroit, Michigan",172
+23,TFIDF,bridge,0,0.20000000000000004,0,empire from 1848 to 1852,the liberal revolutions of 1848,172
+23,TFIDF,bridge,0,0.0,0,the county seat,Alachua,172
+23,TFIDF,bridge,0,0.25,0,1960 the name mountbatten windsor applies,Mountbatten family,172
+23,TFIDF,bridge,0,0.0,1,in the second season but scheduling conflicts prevented ellis from reprising,Sean Maguire,172
+23,TFIDF,bridge,0,0.0,1,was nicknamed the worm and was known for his fierce defensive,Georgetown University,172
+23,TFIDF,bridge,0,0.0,0,achievement award and an,1958,172
+23,TFIDF,bridge,0,0.0,1,1980 is an american actress she made her,Steve Jobs,172
+23,TFIDF,bridge,0,0.0,0,was released along with,Han Solo,172
+23,TFIDF,bridge,0,0.0,0,jong in born 1994 14,Do Kyung-soo,172
+23,TFIDF,bridge,0,0.3333333333333333,1,the scottish highlands and baptised on 4 may,The Changing Scottish Landscape,172
+23,TFIDF,bridge,0,0.0,1,based sound of melodic death metal the song maha kali also,Dissection,172
+23,TFIDF,bridge,0,0.0,1,was released on july 27 2010 through warner,Hopeless Records,172
+23,TFIDF,bridge,0,0.0,1,headquartered in escondido california beer wars beer,Stone Brewing,172
+23,TFIDF,bridge,0,0.0,0,the venetian and the palazzo when it opened in 1993,Beau Rivage,172
+23,TFIDF,bridge,0,0.0,1,the harbour,"Aberdeenshire, Scotland",172
+23,TFIDF,bridge,0,0.0,0,of second vice,centre-back,172
+23,TFIDF,bridge,0,0.0,0,subsidiary of what company,Fiat Chrysler Automobiles N.V.,172
+23,TFIDF,bridge,0,0.0,1,province of entre r os 6 km south from,Mesopotamia,172
+23,TFIDF,comparison,0,0.0,0,nick carter and red club french nick carter et le,Brady Seals,172
+23,TFIDF,bridge,0,0.0,0,s locations increased to over,"It is based in Sandy Springs, Georgia",172
+23,TFIDF,bridge,0,0.0,0,the 2010,town meeting legislative body,172
+23,TFIDF,comparison,0,0.0,1,the 2005 rafael nadal tennis,Costa,172
+23,TFIDF,bridge,0,0.0,0,23 2012,Wayne Conley,172
+23,TFIDF,comparison,0,0.0,1,6 km,United States,172
+23,TFIDF,bridge,0,0.0,0,pennsylvania it serves codorus township glen rock railroad new,Suffolk,172
+23,TFIDF,bridge,0,0.0,0,debut album from,extensive use of segues,172
+23,TFIDF,bridge,0,0.0,1,was an,BraveStarr,172
+23,TFIDF,comparison,0,0.33333333333333337,1,among kele okereke and jon hume who made the new,Jon Hume,172
+23,TFIDF,bridge,0,0.0,0,s name is derived from,an adventure novel,172
+23,TFIDF,comparison,0,0.0,0,of domestication while previously considered to be a subspecies camelus bactrianus,board game,172
+23,TFIDF,bridge,0,0.0,1,the attempted surrender of a defector from,John André,172
+23,TFIDF,comparison,0,0.0,1,novel up,Philip José Farmer,172
+23,TFIDF,bridge,1,1.0,1,the shins,The Shins,172
+23,TFIDF,bridge,0,0.0,0,bontha bagaya monastery during king,Tian Tan Buddha,172
+23,TFIDF,bridge,0,0.0,0,of settler colonialism which proliferated in germany from,Blood and soil,172
+23,TFIDF,bridge,0,0.0,1,finest from,Thames,172
+23,TFIDF,bridge,0,0.0,1,maria bello terrence howard melissa leo,2013,172
+23,TFIDF,comparison,0,0.0,0,the xylem,genus,172
+23,TFIDF,bridge,0,0.0,0,degree from the university of toronto one of his major contributions,Edison Koon-hei Chen,172
+23,TFIDF,comparison,0,0.0,0,of lawyers in new,mathematician,172
+23,TFIDF,bridge,0,0.0,0,role in the venezuelan film las caras del,Julie Taymor,172
+23,TFIDF,bridge,0,0.0,0,the film moving up from,"Tai Frasier in ""Clueless""",172
+23,TFIDF,bridge,0,0.0,0,5 at the daugava stadium,Belarus,172
+23,TFIDF,bridge,0,0.0,1,of commercial,1919,172
+23,TFIDF,bridge,0,0.0,1,the east indies from,Ferdinand Magellan,172
+23,TFIDF,bridge,0,0.1818181818181818,0,retirement the district includes portions of bond county madison,Oakland County,172
+23,TFIDF,comparison,0,0.0,0,summer olympics,Amélie Simone Mauresmo,172
+23,TFIDF,bridge,0,0.0,0,the work which would become the subject of alpher s,"August 19, 1968",172
+23,TFIDF,bridge,0,0.0,1,the only original voice actor reprises his role from,Don Bluth,172
+23,TFIDF,bridge,0,0.0,0,among the best for any city in india,"35,124",172
+23,TFIDF,bridge,0,0.0,0,of the national basketball association based in greensboro north carolina,Smoothie King Center,172
+23,TFIDF,bridge,0,0.0,0,finished last in what events eddie,70 m and 90 m,172
+23,TFIDF,bridge,0,0.0,1,the 362nd fighter group they flew the north american p,15,172
+23,TFIDF,bridge,0,0.0,0,chef 2 kimchi battle also known as le,"January 14, 2010",172
+23,TFIDF,bridge,0,0.0,0,animated tv series tommy and oscar supplied the voice of manny,Olympic distance runner,172
+23,TFIDF,bridge,0,0.0,0,animated series created by who,Christopher McCulloch,172
+23,TFIDF,bridge,0,0.0,1,was dissolved and the new,report Hess's illegal May 1941 flight to Scotland,172
+23,TFIDF,bridge,0,0.0,1,the cw,Rob Reiner,172
+23,TFIDF,bridge,0,0.0,0,of russia to croatia,Jessica Lange,172
+23,TFIDF,comparison,0,0.0,1,azinhaga do,Nobel Prize in Literature,172
+23,TFIDF,comparison,0,0.0,0,based on the latest census data population,Ezhou,172
+23,TFIDF,bridge,0,0.0,1,12 ncaa division i men,Tim Cluess,172
+23,TFIDF,bridge,0,0.0,1,enrolling at,Chiwetel Ejiofor,172
+23,TFIDF,bridge,0,0.14285714285714288,0,the 1980s has included the presentation of musical notation on computer,The Big Lebowski,172
+23,TFIDF,bridge,0,0.0,1,them is a book by bart d ehrman a new,Musicology,172
+23,TFIDF,bridge,0,0.0,0,the soviet,World War II,172
+23,TFIDF,bridge,0,0.4000000000000001,1,s man 2012 which led,Queen In-hyun's Man,172
+23,TFIDF,bridge,0,0.0,1,the barrel,combination of a loop and a roll,172
+23,TFIDF,bridge,0,0.0,0,of a psychiatrist who attempts to treat a young man,Outstanding Lighting Design,172
+23,TFIDF,bridge,0,0.0,0,the basis of sex on the basis of sex,Luca Guadagnino,172
+23,TFIDF,bridge,0,0.0,0,team are available during an,Dirk Werner Nowitzki,172
+23,TFIDF,bridge,0,0.0,1,the late show with david letterman in the cbs,American,172
+23,TFIDF,bridge,0,0.28571428571428575,1,airport heathrow airport heathrow airport,Gatwick Airport,172
+23,TFIDF,comparison,0,0.0,1,most commonly romanized as sapsaree traditionally these dogs were,Sapsali,172
+23,TFIDF,bridge,0,0.0,0,of vassar college from,Robot Overlords,172
+23,TFIDF,bridge,0,0.28571428571428575,1,marvel comics character peggy carter,Agent Carter,172
+23,TFIDF,comparison,0,0.0,0,of the ottawa catholic school,1968,172
+23,TFIDF,bridge,0,0.0,0,in kowloon hong kong wan studied,world wushu tournament,172
+23,TFIDF,bridge,0,0.0,0,trail of tears he became chief justice of the cherokee,1790,172
+23,TFIDF,bridge,0,0.0,0,was founded in 2001 by former impressions games lead,Orc characters,172
+23,TFIDF,bridge,0,0.4,0,the leading actor in the hit,Best Actor in 2013,172
+23,TFIDF,bridge,0,0.0,0,role in the independent film a perfect,Douglas Jackson,172
+23,TFIDF,bridge,0,0.0,0,christopher funk is an american musician and multi,Ann,172
+23,TFIDF,bridge,0,0.08,0,glass sweeping up glass is a 2009 novel by,"Carolyn Janice Cherry (born September 1, 1942), better known by the pen name C. J. Cherryh,",172
+23,TFIDF,bridge,0,0.0,1,april 10,Netflix,172
+23,TFIDF,bridge,0,0.0,1,all illustrations,"Truman W. ""True"" Williams",172
+23,TFIDF,bridge,0,0.0,1,of prussia she was the daughter of king,Protestantism,172
+23,TFIDF,bridge,0,0.0,1,the new york times as,Stephen Sondheim,172
+23,TFIDF,bridge,0,0.0,1,of shakespearean plays at the delacorte theater an open air,New York Shakespeare Festival,172
+23,TFIDF,bridge,0,0.0,0,director his first television directorial,Ben Savage,172
+23,TFIDF,bridge,0,0.0,0,joanna russ joanna russ february 22 1937 april,Slaughterhouse-Five,172
+23,TFIDF,bridge,0,0.0,0,the organization brian olsen brian olsen born 1975,January 2001,172
+23,TFIDF,bridge,0,0.0,1,united states by hachette filipacchi media u s,between 1987 and 2010,172
+23,TFIDF,bridge,0,0.0,0,in braida verona san giorgio in braida is a roman,Emilia-Romagna Region,172
+23,TFIDF,bridge,0,0.0,0,the vitamen the vitamen were an,Chicago,172
+23,TFIDF,bridge,0,0.0,0,the highest intermediate division in northern ireland occupying level three,Distillery,172
+23,TFIDF,comparison,0,0.0,0,among others,India's first dedicated multi-wavelength space observatory.,172
+23,TFIDF,bridge,0,0.0,0,the population,Puli Alam,172
+23,TFIDF,bridge,0,0.0,0,1 bc this places it within the late la,Switzerland,172
+23,TFIDF,bridge,0,0.0,1,the temple of music in buffalo new,William McKinley,172
+23,TFIDF,bridge,0,0.0,0,was established in 1998 and has approximately 211 km2 many,Buffalo,172
+23,TFIDF,bridge,0,0.0,0,gold medals,Curling,172
+23,TFIDF,bridge,0,0.625,1,united states house of representatives in texas s 27th congressional district,Texas's 27th congressional district,172
+23,TFIDF,bridge,0,0.0,0,of credits includes work with,"Robert Ian ""Rob"" Sitch",172
+23,TFIDF,bridge,0,0.0,0,the independent state of croatia ndh during world war,Rudolf Höss,172
+23,TFIDF,bridge,0,0.0,0,of laurel lake fuller lake and pine grove,"Rachel, Nevada",172
+23,TFIDF,bridge,0,0.0,0,based television personality george young,Matthew Ward Winer,172
+23,TFIDF,bridge,0,0.0,0,the latest,24800 mi,172
+23,LearnedPruning,bridge,0,0.0,0,brian jayasinghe jennifer jayne jennifer jayne 14 november 1931 23 april,1961,172
+23,LearnedPruning,bridge,0,0.0,1,the ep live at the third man,Jack White,172
+23,LearnedPruning,bridge,0,0.0,1,the population,"Gulfport, Biloxi",172
+23,LearnedPruning,bridge,0,0.0,0,began april 2014 and is slated to complete,"Las Vegas Strip in Paradise, Nevada",172
+23,LearnedPruning,bridge,0,0.0,0,watson playing as hermione granger are quanta real book are quanta,J. K. Rowling,172
+23,LearnedPruning,bridge,0,0.0,0,contributions from,23 December 2014,172
+23,LearnedPruning,comparison,0,0.0,1,united states it was published monthly from,The Ladder,172
+23,LearnedPruning,bridge,0,0.0,0,al malaikah,IFBB professional bodybuilding,172
+23,LearnedPruning,bridge,0,0.0,1,the street choir i ve been working,Warner Bros,172
+23,LearnedPruning,comparison,0,0.2,0,river to the merrimack river shoreline development along,Genesee River,172
+23,LearnedPruning,bridge,0,0.0,0,the song received generally,Rudebox,172
+23,LearnedPruning,bridge,0,0.0,0,lyrics by fred ebb the original 1965 production starred liza minnelli,"Wildhorn, Bricusse and Cuden",172
+23,LearnedPruning,bridge,0,0.12500000000000003,0,covers of recent hits the one new song was you are,The Andy Williams Christmas Album,172
+23,LearnedPruning,comparison,0,0.0,0,as a patriziato under swiss,music,172
+23,LearnedPruning,bridge,0,0.0,1,originally consisted of singer molly johnson and guitarist norman orenstein drummer,Los Angeles,172
+23,LearnedPruning,bridge,0,0.0,1,emperor from,24 January 76 – 10 July 138,172
+23,LearnedPruning,bridge,0,0.0,1,the town of colonie most of ny 9r is a two,Albany,172
+23,LearnedPruning,bridge,0,0.0,1,black book 2006 it tells the story of a young,Dutch,172
+23,LearnedPruning,comparison,0,0.6666666666666666,1,dick smith,Dick Smith Super-80,172
+23,LearnedPruning,bridge,0,0.0,1,white due to parasitism by whale lice right whales can grow,hunt,172
+23,LearnedPruning,bridge,0,0.28571428571428575,1,team six the united states naval special warfare development group nswdg,SEAL Team Six,172
+23,LearnedPruning,bridge,0,0.0,0,historical sciences and professor at moscow state university sergei sholokhov,1755,172
+23,LearnedPruning,bridge,0,0.0,0,team and the site of the norwegian cup final from,"27,000",172
+23,LearnedPruning,comparison,0,0.0,0,director was from,James Searle Dawley,172
+23,LearnedPruning,bridge,0,0.0,0,united states secret service the united states secret service usss is,"Nairobi, Kenya",172
+23,LearnedPruning,bridge,0,0.0,0,the turn of the millennium their creation was funded,state-franchised,172
+23,LearnedPruning,bridge,0,0.0,0,all genres usually not humorous in tone crossed,"the Vertigo series ""Preacher""",172
+23,LearnedPruning,bridge,0,0.0,1,of what commonwealths cromwell disambiguation oliver cromwell 1599,"England, Scotland, and Ireland",172
+23,LearnedPruning,bridge,0,0.0,1,was founded,Cyclic Defrost,172
+23,LearnedPruning,bridge,0,0.0,1,was a member of delta tau delta international fraternity after,Oklahoma State University,172
+23,LearnedPruning,bridge,0,0.0,0,the rams,1838,172
+23,LearnedPruning,bridge,0,0.0,1,was recorded half in new,Love Drunk,172
+23,LearnedPruning,bridge,0,0.0,1,the products goals,"Detroit, Michigan",172
+23,LearnedPruning,bridge,0,0.0,1,austrian empire s foreign minister from,the liberal revolutions of 1848,172
+23,LearnedPruning,bridge,0,0.0,0,michigan it is named after the state s first governor stevens,Alachua,172
+23,LearnedPruning,bridge,0,0.25,0,1960 the name mountbatten windsor applies,Mountbatten family,172
+23,LearnedPruning,bridge,0,0.0,1,in the second season but scheduling conflicts prevented ellis from reprising,Sean Maguire,172
+23,LearnedPruning,bridge,0,0.0,1,of america baa in 1948 in 1949 the nbl and baa,Georgetown University,172
+23,LearnedPruning,bridge,0,0.0,0,achievement award and an,1958,172
+23,LearnedPruning,bridge,0,0.0,1,1980 is an american actress she made her,Steve Jobs,172
+23,LearnedPruning,bridge,0,0.0,0,was released along with,Han Solo,172
+23,LearnedPruning,bridge,0,0.0,0,movie the underdog,Do Kyung-soo,172
+23,LearnedPruning,bridge,0,0.3333333333333333,1,the islands,The Changing Scottish Landscape,172
+23,LearnedPruning,bridge,0,0.2857142857142857,1,the rebirth of dissection shortly after,Dissection,172
+23,LearnedPruning,bridge,0,0.0,0,band avenged sevenfold it was released on july,Hopeless Records,172
+23,LearnedPruning,bridge,0,0.0,1,headquartered in escondido california beer wars beer,Stone Brewing,172
+23,LearnedPruning,bridge,0,0.0,1,operations at the company,Beau Rivage,172
+23,LearnedPruning,bridge,0,0.0,1,january 2004 to 30 march 2004 the gameshow featured three,"Aberdeenshire, Scotland",172
+23,LearnedPruning,bridge,0,0.0,0,of second vice,centre-back,172
+23,LearnedPruning,bridge,0,0.0,0,of coahuila ramos arizpe is located 11 km from,Fiat Chrysler Automobiles N.V.,172
+23,LearnedPruning,bridge,0,0.0,1,the predelta,Mesopotamia,172
+23,LearnedPruning,comparison,0,0.0,1,as of 2015 carter has released three,Brady Seals,172
+23,LearnedPruning,bridge,0,0.0,1,s locations increased to over,"It is based in Sandy Springs, Georgia",172
+23,LearnedPruning,bridge,0,0.0,0,the 2010,town meeting legislative body,172
+23,LearnedPruning,comparison,0,0.0,1,the 2005 rafael nadal tennis season,Costa,172
+23,LearnedPruning,bridge,0,0.0,0,fox and kill,Wayne Conley,172
+23,LearnedPruning,comparison,0,0.0,1,icao pasc faa lid scc is a public,United States,172
+23,LearnedPruning,bridge,0,0.0,0,the manheim central school district is a school district in lancaster,Suffolk,172
+23,LearnedPruning,bridge,0,0.0,0,debut album from,extensive use of segues,172
+23,LearnedPruning,bridge,0,0.0,1,material from,BraveStarr,172
+23,LearnedPruning,comparison,0,0.33333333333333337,1,among kele okereke and jon hume who made the new,Jon Hume,172
+23,LearnedPruning,bridge,0,0.0,0,s name is derived from,an adventure novel,172
+23,LearnedPruning,comparison,0,0.0,0,species of,board game,172
+23,LearnedPruning,bridge,0,0.0,1,the attempted surrender of a defector from,John André,172
+23,LearnedPruning,comparison,0,0.4615384615384615,1,about science fiction and fantasy author philip jos farmer over,Philip José Farmer,172
+23,LearnedPruning,bridge,1,1.0,1,the shins,The Shins,172
+23,LearnedPruning,bridge,0,0.0,1,the most prominent buddhist temples in the city there,Tian Tan Buddha,172
+23,LearnedPruning,bridge,0,0.18181818181818182,0,organized and supported nazi germany during world war,Blood and soil,172
+23,LearnedPruning,bridge,0,0.0,1,the finest from any spot in london at ground,Thames,172
+23,LearnedPruning,bridge,0,0.0,1,starring hugh jackman jake gyllenhaal and an,2013,172
+23,LearnedPruning,comparison,0,0.0,1,tracheophytes from,genus,172
+23,LearnedPruning,bridge,0,0.0,0,was born in guangdong china he is a historian a teacher,Edison Koon-hei Chen,172
+23,LearnedPruning,comparison,0,0.0,1,significant theoretical breakthrough leonty magnitsky leonty filippovich magnitsky russian born telyatin,mathematician,172
+23,LearnedPruning,bridge,0,0.0,0,the speed of thought is a 2011 thriller film written,Julie Taymor,172
+23,LearnedPruning,bridge,0,0.0,0,the film moving up from,"Tai Frasier in ""Clueless""",172
+23,LearnedPruning,bridge,0,0.0,0,5 at the daugava stadium,Belarus,172
+23,LearnedPruning,bridge,0,0.0,1,of commercial,1919,172
+23,LearnedPruning,bridge,0,0.0,1,the east indies from,Ferdinand Magellan,172
+23,LearnedPruning,bridge,0,0.0,0,the running,Oakland County,172
+23,LearnedPruning,comparison,0,0.0,0,january 1988 is a german professional tennis,Amélie Simone Mauresmo,172
+23,LearnedPruning,bridge,0,0.0,0,the work which would become the subject of alpher s,"August 19, 1968",172
+23,LearnedPruning,bridge,0,0.0,1,all dogs go to heaven all dogs go to heaven is,Don Bluth,172
+23,LearnedPruning,bridge,0,0.0,0,united kingdom census 2001 it had a population,"35,124",172
+23,LearnedPruning,bridge,0,0.0,0,based in washington d c,Smoothie King Center,172
+23,LearnedPruning,bridge,0,0.0,0,the 2016 sundance film festival on 26 january 2016,70 m and 90 m,172
+23,LearnedPruning,bridge,0,0.0,1,the 362nd fighter group they flew the north american p,15,172
+23,LearnedPruning,bridge,0,0.0,0,began her,"January 14, 2010",172
+23,LearnedPruning,bridge,0,0.0,0,animated tv series tommy and oscar supplied the voice of manny,Olympic distance runner,172
+23,LearnedPruning,bridge,0,0.0,0,steven moffat for the show s fourth,Christopher McCulloch,172
+23,LearnedPruning,bridge,0,0.0,1,was dissolved and the new,report Hess's illegal May 1941 flight to Scotland,172
+23,LearnedPruning,bridge,0,0.0,1,the cw,Rob Reiner,172
+23,LearnedPruning,bridge,0,0.0,0,summer olympics,Jessica Lange,172
+23,LearnedPruning,comparison,0,0.0,1,the countries,Nobel Prize in Literature,172
+23,LearnedPruning,comparison,0,0.0,0,the latest census population 2016 est,Ezhou,172
+23,LearnedPruning,bridge,0,0.0,1,the 2016 17 ncaa division i men s basketball season,Tim Cluess,172
+23,LearnedPruning,bridge,0,0.0,0,the current,Chiwetel Ejiofor,172
+23,LearnedPruning,bridge,0,0.0,1,e and two lovers its name comes from,The Big Lebowski,172
+23,LearnedPruning,bridge,0,0.0,1,ciril cvetko 8,Musicology,172
+23,LearnedPruning,bridge,0,0.0,0,the soviet,World War II,172
+23,LearnedPruning,bridge,0,0.14285714285714285,1,the highest rated cable television series in south korea,Queen In-hyun's Man,172
+23,LearnedPruning,bridge,0,0.0,1,the first,combination of a loop and a roll,172
+23,LearnedPruning,bridge,0,0.28571428571428575,1,the lighting for over,Outstanding Lighting Design,172
+23,LearnedPruning,bridge,0,0.0,0,the basis of sex is an upcoming american,Luca Guadagnino,172
+23,LearnedPruning,bridge,0,0.0,0,shabazz muhammad scored 35 points to break enes kanter s,Dirk Werner Nowitzki,172
+23,LearnedPruning,bridge,0,0.0,1,the kilborn file after a six year absence from,American,172
+23,LearnedPruning,bridge,0,0.28571428571428575,1,airport heathrow airport heathrow airport,Gatwick Airport,172
+23,LearnedPruning,comparison,0,0.0,1,be an ancient breed descended in pre roman,Sapsali,172
+23,LearnedPruning,bridge,0,0.0,1,producer t rajendar mumtaj and meghana naidu,Robot Overlords,172
+23,LearnedPruning,bridge,0,0.28571428571428575,1,marvel comics character peggy carter,Agent Carter,172
+23,LearnedPruning,comparison,0,0.0,0,the two the name mercy cross was derived from,1968,172
+23,LearnedPruning,bridge,0,0.0,0,director who won,world wushu tournament,172
+23,LearnedPruning,bridge,0,0.0,0,trail of tears he became chief justice of the cherokee nation,1790,172
+23,LearnedPruning,bridge,0,0.0,0,based strategy and real time tactics video game by,Orc characters,172
+23,LearnedPruning,bridge,0,0.4,0,the leading actor in the hit,Best Actor in 2013,172
+23,LearnedPruning,bridge,0,0.0,0,role in the independent film a perfect,Douglas Jackson,172
+23,LearnedPruning,bridge,0,0.0,0,as pi bobbi bacha of blue moon investigations it aired on,Ann,172
+23,LearnedPruning,bridge,0,0.0,0,all of his or her,"Carolyn Janice Cherry (born September 1, 1942), better known by the pen name C. J. Cherryh,",172
+23,LearnedPruning,bridge,0,0.0,1,april 10,Netflix,172
+23,LearnedPruning,bridge,0,0.0,1,all illustrations,"Truman W. ""True"" Williams",172
+23,LearnedPruning,bridge,0,0.0,1,of prussia she was the daughter of king,Protestantism,172
+23,LearnedPruning,bridge,0,0.0,1,nominated for twelve tony awards,Stephen Sondheim,172
+23,LearnedPruning,bridge,0,0.0,1,the delacorte theater,New York Shakespeare Festival,172
+23,LearnedPruning,bridge,0,0.0,0,after nine years of its successful run the serial went off,Ben Savage,172
+23,LearnedPruning,bridge,0,0.0,0,about an odd billionaire who spends most of his,Slaughterhouse-Five,172
+23,LearnedPruning,bridge,0,0.0,0,the organization brian olsen brian olsen born 1975,January 2001,172
+23,LearnedPruning,bridge,0,0.0,1,of the magazine premi re was established in france in 1976,between 1987 and 2010,172
+23,LearnedPruning,bridge,0,0.0,0,bologna 30 march 1987 in rome was an,Emilia-Romagna Region,172
+23,LearnedPruning,bridge,0,0.0,0,the san diego california punk outfit rocket from,Chicago,172
+23,LearnedPruning,bridge,0,0.0,0,the highest intermediate division in northern ireland occupying level three,Distillery,172
+23,LearnedPruning,comparison,0,0.0,0,among others,India's first dedicated multi-wavelength space observatory.,172
+23,LearnedPruning,bridge,0,0.0,0,the population,Puli Alam,172
+23,LearnedPruning,bridge,0,0.0,0,1 bc this places it within the late la,Switzerland,172
+23,LearnedPruning,bridge,0,0.0,1,united states was shot on,William McKinley,172
+23,LearnedPruning,bridge,0,0.0,1,wildlife reserve with an area of 135km mwabvi,Buffalo,172
+23,LearnedPruning,bridge,0,0.0,0,gold medals,Curling,172
+23,LearnedPruning,bridge,0,0.625,1,united states house of representatives in texas s 27th congressional district,Texas's 27th congressional district,172
+23,LearnedPruning,bridge,0,0.0,0,director he grew up in the australian outback on,"Robert Ian ""Rob"" Sitch",172
+23,LearnedPruning,bridge,0,0.0,1,lieutenant of,Rudolf Höss,172
+23,LearnedPruning,bridge,0,0.0,1,of groom lake groom lake salt,"Rachel, Nevada",172
+23,LearnedPruning,bridge,0,0.0,0,charles barkley but other inside hosts have also participated including chris,Matthew Ward Winer,172
+23,LearnedPruning,bridge,0,0.0,0,the latest,24800 mi,172
+23,OBLIVION,bridge,0,0.0,0,brian jayasinghe jennifer jayne jennifer jayne 14 november 1931 23 april,1961,172
+23,OBLIVION,bridge,0,0.0,1,the ep live at the third man,Jack White,172
+23,OBLIVION,bridge,0,0.0,1,the population,"Gulfport, Biloxi",172
+23,OBLIVION,bridge,0,0.0,0,began april 2014 and is slated to complete,"Las Vegas Strip in Paradise, Nevada",172
+23,OBLIVION,bridge,0,0.0,0,watson playing as hermione granger are quanta real book are quanta,J. K. Rowling,172
+23,OBLIVION,bridge,0,0.0,0,contributions from,23 December 2014,172
+23,OBLIVION,comparison,0,0.0,1,united states it was published monthly from,The Ladder,172
+23,OBLIVION,bridge,0,0.0,0,al malaikah,IFBB professional bodybuilding,172
+23,OBLIVION,bridge,0,0.0,1,the street choir i ve been working,Warner Bros,172
+23,OBLIVION,comparison,0,0.2,0,river to the merrimack river shoreline development along,Genesee River,172
+23,OBLIVION,bridge,0,0.0,0,the song received generally,Rudebox,172
+23,OBLIVION,bridge,0,0.0,0,lyrics by fred ebb the original 1965 production starred liza minnelli,"Wildhorn, Bricusse and Cuden",172
+23,OBLIVION,bridge,0,0.12500000000000003,0,covers of recent hits the one new song was you are,The Andy Williams Christmas Album,172
+23,OBLIVION,comparison,0,0.0,0,as a patriziato under swiss,music,172
+23,OBLIVION,bridge,0,0.0,1,all time with over 80,Los Angeles,172
+23,OBLIVION,bridge,0,0.0,1,emperor from,24 January 76 – 10 July 138,172
+23,OBLIVION,bridge,0,0.0,1,the town of colonie most of ny 9r is a two,Albany,172
+23,OBLIVION,bridge,0,0.0,1,black book 2006 it tells the story of a young,Dutch,172
+23,OBLIVION,comparison,0,0.6666666666666666,1,dick smith,Dick Smith Super-80,172
+23,OBLIVION,bridge,0,0.0,1,white due to parasitism by whale lice right whales can grow,hunt,172
+23,OBLIVION,bridge,0,0.0,1,operations forces units special mission units have been involved,SEAL Team Six,172
+23,OBLIVION,bridge,0,0.0,0,historical sciences and professor at moscow state university sergei sholokhov,1755,172
+23,OBLIVION,bridge,0,0.0,0,team and the site of the norwegian cup final from,"27,000",172
+23,OBLIVION,comparison,0,0.0,0,director was from,James Searle Dawley,172
+23,OBLIVION,bridge,0,0.0,0,united states secret service the united states secret service usss is,"Nairobi, Kenya",172
+23,OBLIVION,bridge,0,0.0,0,the turn of the millennium their creation was funded,state-franchised,172
+23,OBLIVION,bridge,0,0.0,0,all genres usually not humorous in tone crossed,"the Vertigo series ""Preacher""",172
+23,OBLIVION,bridge,0,0.0,1,what commonwealths cromwell disambiguation oliver cromwell 1599,"England, Scotland, and Ireland",172
+23,OBLIVION,bridge,0,0.0,0,of hip hop culture coining the terms rapping also called,Cyclic Defrost,172
+23,OBLIVION,bridge,0,0.0,1,was a member of delta tau delta international fraternity after,Oklahoma State University,172
+23,OBLIVION,bridge,0,0.0,0,the rams,1838,172
+23,OBLIVION,bridge,0,0.0,1,was recorded half in new,Love Drunk,172
+23,OBLIVION,bridge,0,0.0,0,as an independent company from,"Detroit, Michigan",172
+23,OBLIVION,bridge,0,0.0,1,austrian empire s foreign minister from,the liberal revolutions of 1848,172
+23,OBLIVION,bridge,0,0.0,0,michigan it is named after the state s first governor stevens,Alachua,172
+23,OBLIVION,bridge,0,0.25,0,1960 the name mountbatten windsor applies,Mountbatten family,172
+23,OBLIVION,bridge,0,0.0,1,in the second season but scheduling conflicts prevented ellis from reprising,Sean Maguire,172
+23,OBLIVION,bridge,0,0.0,1,of america baa in 1948 in 1949 the nbl and baa,Georgetown University,172
+23,OBLIVION,bridge,0,0.0,0,as a prestigious fantasy prize and one of the three most,1958,172
+23,OBLIVION,bridge,0,0.0,1,1980 is an american actress she made her,Steve Jobs,172
+23,OBLIVION,bridge,0,0.0,0,was released along with,Han Solo,172
+23,OBLIVION,bridge,0,0.0,0,movie the underdog,Do Kyung-soo,172
+23,OBLIVION,bridge,0,0.3333333333333333,1,the islands,The Changing Scottish Landscape,172
+23,OBLIVION,bridge,0,0.2857142857142857,1,the rebirth of dissection shortly after,Dissection,172
+23,OBLIVION,bridge,0,0.0,1,sevenfold is the eponymous fourth studio album by,Hopeless Records,172
+23,OBLIVION,bridge,0,0.0,1,headquartered in escondido california beer wars beer,Stone Brewing,172
+23,OBLIVION,bridge,0,0.0,1,operations at the company,Beau Rivage,172
+23,OBLIVION,bridge,0,0.0,1,january 2004 to 30 march 2004 the gameshow featured three,"Aberdeenshire, Scotland",172
+23,OBLIVION,bridge,0,0.0,0,of second vice,centre-back,172
+23,OBLIVION,bridge,0,0.0,0,of coahuila ramos arizpe is located 11 km from,Fiat Chrysler Automobiles N.V.,172
+23,OBLIVION,bridge,0,0.0,1,the predelta,Mesopotamia,172
+23,OBLIVION,comparison,0,0.0,1,the song reached 32 on,Brady Seals,172
+23,OBLIVION,bridge,0,0.0,1,s locations increased to over,"It is based in Sandy Springs, Georgia",172
+23,OBLIVION,bridge,0,0.0,0,the 2010,town meeting legislative body,172
+23,OBLIVION,comparison,0,0.0,1,the 2005 rafael nadal tennis season,Costa,172
+23,OBLIVION,bridge,0,0.0,0,fox and kill,Wayne Conley,172
+23,OBLIVION,comparison,0,0.0,1,icao pasc faa lid scc is a public,United States,172
+23,OBLIVION,bridge,0,0.0,0,the manheim central school district is a school district in lancaster,Suffolk,172
+23,OBLIVION,bridge,0,0.0,0,released on a m records,extensive use of segues,172
+23,OBLIVION,bridge,0,0.0,1,was a home video distributor specializing in mostly obscure material from,BraveStarr,172
+23,OBLIVION,comparison,0,0.33333333333333337,1,among kele okereke and jon hume who made the new,Jon Hume,172
+23,OBLIVION,bridge,0,0.0,0,s name is derived from,an adventure novel,172
+23,OBLIVION,comparison,0,0.0,0,species of,board game,172
+23,OBLIVION,bridge,0,0.0,1,the attempted surrender of a defector from,John André,172
+23,OBLIVION,comparison,0,0.0,1,of fifteen,Philip José Farmer,172
+23,OBLIVION,bridge,1,1.0,1,the shins,The Shins,172
+23,OBLIVION,bridge,0,0.0,1,highest peak,Tian Tan Buddha,172
+23,OBLIVION,bridge,0,0.0,0,of settler colonialism which proliferated in germany from,Blood and soil,172
+23,OBLIVION,bridge,0,0.0,1,the finest from any spot in london at ground,Thames,172
+23,OBLIVION,bridge,0,0.0,1,starring hugh jackman jake gyllenhaal and an,2013,172
+23,OBLIVION,comparison,0,0.0,1,tracheophytes from,genus,172
+23,OBLIVION,bridge,0,0.0,0,the 2008 chinese winter storms to secondary prominence during chinese new,Edison Koon-hei Chen,172
+23,OBLIVION,comparison,0,0.0,1,significant theoretical breakthrough leonty magnitsky leonty filippovich magnitsky russian born telyatin,mathematician,172
+23,OBLIVION,bridge,0,0.0,0,singer songwriter she is best known for her,Julie Taymor,172
+23,OBLIVION,bridge,0,0.0,0,the film moving up from,"Tai Frasier in ""Clueless""",172
+23,OBLIVION,bridge,0,0.16666666666666669,1,all the nations were part of the soviet union belarus also,Belarus,172
+23,OBLIVION,bridge,0,0.0,1,of commercial,1919,172
+23,OBLIVION,bridge,0,0.0,1,the east indies from,Ferdinand Magellan,172
+23,OBLIVION,bridge,0,0.0,0,the running,Oakland County,172
+23,OBLIVION,comparison,0,0.0,0,january 1988 is a german professional tennis,Amélie Simone Mauresmo,172
+23,OBLIVION,bridge,0,0.0,0,of paper per day employed 1 100 workers,"August 19, 1968",172
+23,OBLIVION,bridge,0,0.0,1,all dogs go to heaven all dogs go to heaven is,Don Bluth,172
+23,OBLIVION,bridge,0,0.0,0,united kingdom census 2001 it had a population,"35,124",172
+23,OBLIVION,bridge,0,0.0,0,based in washington d c,Smoothie King Center,172
+23,OBLIVION,bridge,0,0.0,0,the 2016 sundance film festival on 26 january 2016,70 m and 90 m,172
+23,OBLIVION,bridge,0,0.0,1,the 362nd fighter group they flew the north american p,15,172
+23,OBLIVION,bridge,0,0.0,0,began her,"January 14, 2010",172
+23,OBLIVION,bridge,0,0.0,0,animated tv series tommy and oscar supplied the voice of manny,Olympic distance runner,172
+23,OBLIVION,bridge,0,0.0,0,steven moffat for the show s fourth,Christopher McCulloch,172
+23,OBLIVION,bridge,0,0.0,1,was dissolved and the new,report Hess's illegal May 1941 flight to Scotland,172
+23,OBLIVION,bridge,0,0.0,1,the cw,Rob Reiner,172
+23,OBLIVION,bridge,0,0.0,0,summer olympics,Jessica Lange,172
+23,OBLIVION,comparison,0,0.0,1,the countries,Nobel Prize in Literature,172
+23,OBLIVION,comparison,0,0.0,0,the latest census population 2016 est,Ezhou,172
+23,OBLIVION,bridge,0,0.0,1,the 2016 17 ncaa division i men s basketball season,Tim Cluess,172
+23,OBLIVION,bridge,0,0.0,1,enrolling at,Chiwetel Ejiofor,172
+23,OBLIVION,bridge,0,0.0,1,e and two lovers its name comes from,The Big Lebowski,172
+23,OBLIVION,bridge,0,0.0,1,ciril cvetko 8,Musicology,172
+23,OBLIVION,bridge,0,0.0,1,of berlin the battle,World War II,172
+23,OBLIVION,bridge,0,0.14285714285714285,1,the highest rated cable television series in south korea,Queen In-hyun's Man,172
+23,OBLIVION,bridge,0,0.0,1,the first,combination of a loop and a roll,172
+23,OBLIVION,bridge,0,0.28571428571428575,1,the lighting for over,Outstanding Lighting Design,172
+23,OBLIVION,bridge,0,0.0,0,the basis of sex is an upcoming american,Luca Guadagnino,172
+23,OBLIVION,bridge,0,0.0,0,shabazz muhammad scored 35 points to break enes kanter s,Dirk Werner Nowitzki,172
+23,OBLIVION,bridge,0,0.0,1,the kilborn file after a six year absence from,American,172
+23,OBLIVION,bridge,0,0.28571428571428575,1,airport heathrow airport heathrow airport,Gatwick Airport,172
+23,OBLIVION,comparison,0,0.0,1,be an ancient breed descended in pre roman,Sapsali,172
+23,OBLIVION,bridge,0,0.0,1,as sherlock holmes laura,Robot Overlords,172
+23,OBLIVION,bridge,0,0.28571428571428575,1,marvel comics character peggy carter,Agent Carter,172
+23,OBLIVION,comparison,0,0.0,0,the two the name mercy cross was derived from,1968,172
+23,OBLIVION,bridge,0,0.0,0,director who won,world wushu tournament,172
+23,OBLIVION,bridge,0,0.0,0,trail of tears he became chief justice of the cherokee,1790,172
+23,OBLIVION,bridge,0,0.0,0,based strategy and real time tactics video game by,Orc characters,172
+23,OBLIVION,bridge,0,0.4,0,the leading actor in the hit,Best Actor in 2013,172
+23,OBLIVION,bridge,0,0.0,0,role in the independent film a perfect,Douglas Jackson,172
+23,OBLIVION,bridge,0,0.0,0,as pi bobbi bacha of blue moon investigations it aired on,Ann,172
+23,OBLIVION,bridge,0,0.0,0,all of his or her,"Carolyn Janice Cherry (born September 1, 1942), better known by the pen name C. J. Cherryh,",172
+23,OBLIVION,bridge,0,0.0,1,april 10,Netflix,172
+23,OBLIVION,bridge,0,0.0,1,all illustrations,"Truman W. ""True"" Williams",172
+23,OBLIVION,bridge,0,0.0,1,of prussia she was the daughter of king,Protestantism,172
+23,OBLIVION,bridge,0,0.0,1,of les mis rables and mark rothenberg in the film united,Stephen Sondheim,172
+23,OBLIVION,bridge,0,0.0,1,the delacorte theater,New York Shakespeare Festival,172
+23,OBLIVION,bridge,0,0.0,0,the parent hood she is best known for her,Ben Savage,172
+23,OBLIVION,bridge,0,0.0,0,about an odd billionaire who spends most of his,Slaughterhouse-Five,172
+23,OBLIVION,bridge,0,0.0,0,the organization brian olsen brian olsen born 1975,January 2001,172
+23,OBLIVION,bridge,0,0.0,1,of the magazine premi re was established in france in 1976,between 1987 and 2010,172
+23,OBLIVION,bridge,0,0.0,0,bologna 30 march 1987 in rome was an,Emilia-Romagna Region,172
+23,OBLIVION,bridge,0,0.0,0,the san diego california punk outfit rocket from,Chicago,172
+23,OBLIVION,bridge,0,0.0,0,the highest intermediate division in northern ireland occupying level three,Distillery,172
+23,OBLIVION,comparison,0,0.13333333333333333,0,director general of the european space agency,India's first dedicated multi-wavelength space observatory.,172
+23,OBLIVION,bridge,0,0.0,0,the population,Puli Alam,172
+23,OBLIVION,bridge,0,0.0,0,1 bc this places it within the late la,Switzerland,172
+23,OBLIVION,bridge,0,0.0,1,the pan american exposition which was held in buffalo new,William McKinley,172
+23,OBLIVION,bridge,0,0.0,1,wildlife reserve with an area of 135km mwabvi,Buffalo,172
+23,OBLIVION,bridge,0,0.0,0,gold medals,Curling,172
+23,OBLIVION,bridge,0,0.625,1,united states house of representatives in texas s 27th congressional district,Texas's 27th congressional district,172
+23,OBLIVION,bridge,0,0.0,0,to the earth laughing outlaw records his most,"Robert Ian ""Rob"" Sitch",172
+23,OBLIVION,bridge,0,0.0,1,lieutenant of,Rudolf Höss,172
+23,OBLIVION,bridge,0,0.0,1,of groom lake groom lake salt,"Rachel, Nevada",172
+23,OBLIVION,bridge,0,0.0,0,charles barkley but other inside hosts have also participated including chris,Matthew Ward Winer,172
+23,OBLIVION,bridge,0,0.0,0,the latest,24800 mi,172
+47,TFIDF,bridge,0,0.0,0,name,Mickey Mouse Cup,166
+47,TFIDF,bridge,0,0.0,1,with his blood during the swearing in of lyndon b johnson,Dallas,166
+47,TFIDF,comparison,0,0.0,0,than any other individual with israeli citizenship and more olympic,Amélie Simone Mauresmo,166
+47,TFIDF,bridge,0,0.0,1,america,Agent Carter,166
+47,TFIDF,bridge,0,0.0,0,song recorded by american singer,"November 10, 2017",166
+47,TFIDF,bridge,0,0.0,0,america,Prince George's County,166
+47,TFIDF,bridge,0,0.0,0,this work is internationally recognized as constituting a great step,1876,166
+47,TFIDF,bridge,0,0.15384615384615383,0,shelley paul farley steve coogan mark radcliffe craig charles plan,Stephen John Coogan,166
+47,TFIDF,bridge,0,0.0,0,prosper m rim e written and first,"""Carmen"", perhaps the most famous ""opéra comique"", is a tragedy",166
+47,TFIDF,bridge,0,0.0,0,based in the memphis suburb of southaven mississippi,"48,982",166
+47,TFIDF,bridge,0,0.0,0,nationality,Italian,166
+47,TFIDF,comparison,0,0.0,1,was also released,by,166
+47,TFIDF,bridge,0,0.0,1,up along the mississippi,"Truman W. ""True"" Williams",166
+47,TFIDF,bridge,0,0.0,1,first series to feature nick fury jr as its main,Marvel,166
+47,TFIDF,comparison,0,0.15384615384615385,1,al d n ali ibn muhammed 1403 16 december 1474 known,Ali Qushji,166
+47,TFIDF,bridge,0,0.0,0,submission m rio neto m rio neto known as sukata,Rafael Souza dos Anjos,166
+47,TFIDF,bridge,0,0.0,1,grand duke vladimir alexandrovich of russia 22,the Cold War (1947–91),166
+47,TFIDF,bridge,0,0.0,0,had been announced in may 2005,Pennsylvania,166
+47,TFIDF,bridge,0,0.0,0,heavy use of mafioso style lyrics as was popular at,Naomi Elaine Campbell,166
+47,TFIDF,bridge,0,0.0,0,king october 31 1886 january 11 1944,Best Actor in 2013,166
+47,TFIDF,bridge,0,0.0,1,kite easy tv series easy is a comedy,Netflix,166
+47,TFIDF,comparison,0,0.0,1,prospectors into the region in 1935 and 1936 a short,Burwash Mine,166
+47,TFIDF,bridge,0,0.0,0,first mandarin language album by hong kong singer,Edison Koon-hei Chen,166
+47,TFIDF,bridge,0,0.0,1,orchestrated music for more than 30 films and television shows,Danny Elfman,166
+47,TFIDF,bridge,0,0.0,0,district from 1985 to 1991 and from 1993 until 2011 when,Oakland County,166
+47,TFIDF,bridge,0,0.0,1,he joined in 1988 in 1987 blomberg formed the avant,drummer,166
+47,TFIDF,bridge,0,0.0,0,first year members of list of pacific tigers head,Mountain West Conference,166
+47,TFIDF,bridge,0,0.0,0,coal mines regulation act 1908 c 57 also known,Pineapple Express,166
+47,TFIDF,bridge,0,0.0,1,jessica chastain is an american actress who has appeared in film,Juilliard School,166
+47,TFIDF,bridge,0,0.0,1,during,"""Kitty Hawk""",166
+47,TFIDF,bridge,0,0.0,0,was,Jaleel Ahmad White,166
+47,TFIDF,bridge,0,0.0,0,the millennium forest for scotland project was an initiative created,state-franchised,166
+47,TFIDF,bridge,0,0.0,0,cosmetics chloe fragrance davidoff fragrance y fragrance marc jacobs fragrance,Kevin Spacey,166
+47,TFIDF,comparison,0,0.0,1,te d azur and it provided fran oise rosay with,Jacques Feyder,166
+47,TFIDF,bridge,0,0.0,1,1968 other,Warner Bros,166
+47,TFIDF,bridge,0,0.0,1,last judgment called,against the feather of truth,166
+47,TFIDF,bridge,0,0.0,0,states national junior team at the 2016 world junior,"Helsinki, Finland",166
+47,TFIDF,bridge,0,0.0,1,paran which belongs,Mesopotamia,166
+47,TFIDF,bridge,0,0.0,1,chairman of costco since,the world,166
+47,TFIDF,bridge,0,0.2,1,woods december 26 1917 january 22 2005,Rose Mary Woods,166
+47,TFIDF,bridge,0,0.0,0,common,hunt,166
+47,TFIDF,bridge,0,0.0,1,during,D-Day,166
+47,TFIDF,bridge,0,0.0,0,student of,"August 19, 1968",166
+47,TFIDF,bridge,0,0.0,0,in a nationally televised double overtime win over eventual western,Jacques Dominique Wilkins,166
+47,TFIDF,bridge,0,0.0,0,francis stanton frank blake born july 30 1949 is an american,Chrysler,166
+47,TFIDF,bridge,0,0.25,1,bear ursus thibetanus ussuricus also known,Ursus americanus,166
+47,TFIDF,bridge,0,0.0,0,2014 and,"Las Vegas Strip in Paradise, Nevada",166
+47,TFIDF,bridge,0,0.0,0,during,Battle of the Rosebud,166
+47,TFIDF,bridge,0,0.0,0,number 13 on the billboard hot country singles chart making,American football,166
+47,TFIDF,bridge,0,0.0,0,actress she made her television debut with the late show with,Sirius XM Holdings,166
+47,TFIDF,bridge,0,0.0,1,war,John André,166
+47,TFIDF,comparison,0,0.0,0,to east direction from the western part of the state,Genesee River,166
+47,TFIDF,bridge,0,0.0,0,their album o ci me sold 200,The Suite Life of Zack & Cody,166
+47,TFIDF,bridge,0,0.0,0,telling the story,Outstanding Lighting Design,166
+47,TFIDF,bridge,0,0.0,0,wheel pit and mill,4080,166
+47,TFIDF,bridge,0,0.0,0,july 2000 or sayilu saayilu,Anatoly Vasilyevich Lunacharsky,166
+47,TFIDF,comparison,0,0.0,1,area regional airport,United States,166
+47,TFIDF,bridge,0,0.0,0,beijingu eipu or,Japan and Hong Kong,166
+47,TFIDF,bridge,0,0.0,0,was born in wisconsin and is a native actor singer,British,166
+47,TFIDF,bridge,0,0.0,0,lee,Henry Lau,166
+47,TFIDF,bridge,0,0.0,0,ngong ping plateau on lantau island,Tian Tan Buddha,166
+47,TFIDF,bridge,0,0.0,1,1989 is a canadian right wing writer and commentator she has,The Daily Stormer,166
+47,TFIDF,bridge,0,0.0,0,australian,"27,000",166
+47,TFIDF,bridge,0,0.0,1,records not to be,rock and roll,166
+47,TFIDF,bridge,0,0.0,0,commonwealth,1838,166
+47,TFIDF,comparison,0,0.0,0,centers on the creation,Drunter und Drüber is a multiplayer board game invented by Klaus Teuber,166
+47,TFIDF,comparison,0,0.0,1,paul hanley were the defending champions however aspelin decided not,tennis,166
+47,TFIDF,bridge,0,0.0,0,disney s 1993 halloween comedy fantasy hit film hocus pocus she,"""Traumnovelle"" (""Dream Story"")",166
+47,TFIDF,bridge,0,0.0,1,novel of the same name by andr aciman it stars,Luca Guadagnino,166
+47,TFIDF,comparison,0,0.0,1,institution,Nobel Prize in Literature,166
+47,TFIDF,bridge,0,0.0,0,festival docville is an annual documentary film,March and April,166
+47,TFIDF,bridge,0,0.0,0,actress and singer songwriter she is best known,Julie Taymor,166
+47,TFIDF,bridge,0,0.0,0,family door to door is the fourth,Madeleine L'Engle,166
+47,TFIDF,bridge,0,0.0,0,courtrai also known,11 November 1918,166
+47,TFIDF,bridge,0,0.0,1,as,Barnoldswick,166
+47,TFIDF,bridge,0,0.0,0,given every year since,"""Red Rock West""",166
+47,TFIDF,bridge,0,0.0,0,jackson award for his short story 57 reasons for the,1958,166
+47,TFIDF,bridge,0,0.4615384615384615,1,10 july 138 was roman emperor from,24 January 76 – 10 July 138,166
+47,TFIDF,bridge,0,0.0,0,club was formerly known as iyayi football club of benin,Milan,166
+47,TFIDF,bridge,0,0.0,1,july revolution,Marquis de Lafayette,166
+47,TFIDF,bridge,0,0.0,0,inc commonly referred to simply as bj s is an american,650 locations,166
+47,TFIDF,bridge,0,0.0,0,whiskey,Nelson County,166
+47,TFIDF,bridge,0,0.0,0,at,Bow River and the Elbow River,166
+47,TFIDF,bridge,0,0.0,1,parteikanzlei was the name,report Hess's illegal May 1941 flight to Scotland,166
+47,TFIDF,bridge,0,0.0,1,l f jones holdings ltd,Canada,166
+47,TFIDF,comparison,0,0.5,1,king billie jean king n e moffitt born november,Billie Jean King,166
+47,TFIDF,bridge,0,0.0,0,for the rainforest action network organizing campaigns against bank of,more than 70 countries,166
+47,TFIDF,bridge,0,0.8,1,liam cunningham 25,Liam Cunningham,166
+47,TFIDF,bridge,0,0.0,0,ceremony were held in 1980 7th avn awards,"1,467 rooms",166
+47,TFIDF,bridge,0,0.0,1,how many views,1.7 billion,166
+47,TFIDF,bridge,0,0.26086956521739124,0,jane thayer jane thayer the pen name,"Carolyn Janice Cherry (born September 1, 1942), better known by the pen name C. J. Cherryh,",166
+47,TFIDF,bridge,0,0.0,0,since,an adventure novel,166
+47,TFIDF,comparison,0,0.0,1,cp m software needed other enhancements were high processor speed,LNW-80,166
+47,TFIDF,bridge,0,0.0,0,song stand up for her grammy,"Wildhorn, Bricusse and Cuden",166
+47,TFIDF,bridge,0,0.0,0,josh schuberth josh schuberth born,"Robert Ian ""Rob"" Sitch",166
+47,TFIDF,bridge,0,0.0,1,house of representatives he previously served as a state,Democratic,166
+47,TFIDF,comparison,0,0.0,0,action comedy film,Smith!,166
+47,TFIDF,comparison,0,0.0,0,china,Shanghai,166
+47,TFIDF,bridge,0,0.0,1,america,Robert Matthew Hurley,166
+47,TFIDF,bridge,0,0.0,1,how advertising and lobbyists are used to control,Stone Brewing,166
+47,TFIDF,bridge,0,0.0,1,was a parish church in,87,166
+47,TFIDF,bridge,0,0.0,1,castle that was located in,"Aberdeenshire, Scotland",166
+47,TFIDF,bridge,0,0.0,1,27 june 1976,Golden Globe,166
+47,TFIDF,bridge,0,0.0,1,northern,Volta,166
+47,TFIDF,bridge,0,0.0,1,label third man records,Jack White,166
+47,TFIDF,bridge,0,0.16666666666666666,0,bocelli s eighth,Bocelli became completely blind at the age of 12,166
+47,TFIDF,bridge,0,0.0,0,july 19 1960 is a canadian,erotic thriller film,166
+47,TFIDF,bridge,0,0.0,1,was designed to replace the saab 35 draken and 37,2,166
+47,TFIDF,comparison,0,0.0,1,morris ever completed the film gates of heaven the film,Werner Herzog Eats His Shoe,166
+47,TFIDF,bridge,0,0.0,1,naval special warfare development,SEAL Team Six,166
+47,TFIDF,bridge,0,0.0,0,collected two more silver medals in the same program at,Queensland,166
+47,TFIDF,bridge,0,0.0,1,crazy is the fourth studio album by american recording artist michael,melodic hard rock,166
+47,TFIDF,bridge,0,0.0,0,xi treehouse of horror xi is the first,"November 1, 2000",166
+47,TFIDF,bridge,0,0.0,0,rebranding is more perception than,Martha Coolidge,166
+47,TFIDF,bridge,0,0.15384615384615383,1,for self government for ireland within the united kingdom,The Home Rule League,166
+47,TFIDF,bridge,0,0.0,1,us,Interstate 22,166
+47,TFIDF,bridge,0,0.16666666666666666,1,select theaters on october 27 2017 a hopeless romantic,"September 25, 2017",166
+47,TFIDF,comparison,0,0.0,0,their common names however the common,genus,166
+47,TFIDF,bridge,0,0.0,0,council in 1960 the name,Mountbatten family,166
+47,TFIDF,bridge,0,0.0,0,states latvia lithuania and estonia since,Belarus,166
+47,TFIDF,comparison,0,0.0,0,at that time,to guard,166
+47,TFIDF,bridge,0,0.0,0,keep challenges the commonly held belief that the inklings did,evangelical Christian,166
+47,TFIDF,comparison,0,0.0,1,stylized under the sea journey of the little,Walt Disney,166
+47,TFIDF,bridge,0,0.0,1,overall pick and became the last pistons player to wear,Georgetown University,166
+47,TFIDF,comparison,0,0.0,0,species of benthic comb jelly from the red sea that,Lysiloma,166
+47,TFIDF,bridge,0,0.0,0,area is the metropolitan area centered on the city of salt,"Columbia, Maryland",166
+47,TFIDF,bridge,0,0.0,1,romance drama my love from the star 2013 2014 she,Queen In-hyun's Man,166
+47,TFIDF,bridge,0,0.0,0,was launched,1974,166
+47,TFIDF,bridge,0,0.0,0,bagration princess marie clementine bagration german marie klementine bagration 1810 1829,the liberal revolutions of 1848,166
+47,TFIDF,bridge,0,0.13333333333333333,1,district covers the boroughs of applewold atwood dayton elderton ford,Pennsylvania's 18th congressional district,166
+47,TFIDF,bridge,0,0.5,1,art specializing in close range combat it is known,close range combat,166
+47,TFIDF,bridge,0,0.0,0,festival is an international film festival founded in 2009 since,OK Mozart,166
+47,TFIDF,bridge,0,0.0,0,served with david croft david croft tv producer major,23 December 2014,166
+47,TFIDF,comparison,0,0.8,1,hill sinclair hill,Sinclair Hill,166
+47,TFIDF,bridge,0,0.0,0,for musicians and composers,Romantic,166
+47,TFIDF,bridge,0,0.0,0,july 14 1941 is an african,Hakim Abdullah Jamal,166
+47,TFIDF,bridge,0,0.0,1,members,1844,166
+47,TFIDF,bridge,0,0.0,0,america,"Belfast, Northern Ireland",166
+47,TFIDF,comparison,0,0.3333333333333333,0,two years the first,The Ladder,166
+47,TFIDF,bridge,0,0.0,1,oldest settlements palm,Miami,166
+47,TFIDF,bridge,0,0.0,0,named after,Brig Gen Augustine Warner Robins,166
+47,TFIDF,bridge,0,0.0,0,heavy crude oil into gasoline fred s four sons litigated,Jane Mayer,166
+47,TFIDF,comparison,0,0.0,0,third and other stories the shadowy third and other,N. Scott Momaday,166
+47,TFIDF,bridge,0,0.0,1,2015 it is speculated that the title of the episode,ten,166
+47,LearnedPruning,bridge,0,0.0,0,name,Mickey Mouse Cup,166
+47,LearnedPruning,bridge,0,0.0,1,with his blood during the swearing in of lyndon b johnson,Dallas,166
+47,LearnedPruning,comparison,0,0.0,0,player to achieve the number one ranking for the first,Amélie Simone Mauresmo,166
+47,LearnedPruning,bridge,0,0.0,1,america,Agent Carter,166
+47,LearnedPruning,bridge,0,0.0,0,records as,"November 10, 2017",166
+47,LearnedPruning,bridge,0,0.0,0,america,Prince George's County,166
+47,LearnedPruning,bridge,0,0.0,0,this work is internationally recognized as constituting a great step,1876,166
+47,LearnedPruning,bridge,0,0.15384615384615383,0,shelley paul farley steve coogan mark radcliffe craig charles plan,Stephen John Coogan,166
+47,LearnedPruning,bridge,0,0.0,0,was gilbert and sullivan s fourth operatic collaboration and their first,"""Carmen"", perhaps the most famous ""opéra comique"", is a tragedy",166
+47,LearnedPruning,bridge,0,0.0,0,based in the memphis suburb of southaven mississippi,"48,982",166
+47,LearnedPruning,bridge,0,0.0,1,giuseppe,Italian,166
+47,LearnedPruning,comparison,0,0.0,1,and hardy musical film released on november 30 1934 the,by,166
+47,LearnedPruning,bridge,0,0.0,1,up along the mississippi,"Truman W. ""True"" Williams",166
+47,LearnedPruning,bridge,0,0.0,1,was a feature on in the anthology comic strange tales,Marvel,166
+47,LearnedPruning,comparison,0,0.15384615384615385,1,al d n ali ibn muhammed 1403 16 december 1474 known,Ali Qushji,166
+47,LearnedPruning,bridge,0,0.0,0,retired muay thai fighter from thailand he holds one,Rafael Souza dos Anjos,166
+47,LearnedPruning,bridge,0,0.0,1,northern,the Cold War (1947–91),166
+47,LearnedPruning,bridge,0,0.0,0,flight 93 before it reached washington dc during,Pennsylvania,166
+47,LearnedPruning,bridge,0,0.0,0,2006 in the uk the single reached 1,Naomi Elaine Campbell,166
+47,LearnedPruning,bridge,0,0.14285714285714288,0,first actor signed by the director yee chin yen at,Best Actor in 2013,166
+47,LearnedPruning,bridge,0,0.0,1,kite easy tv series easy is a comedy,Netflix,166
+47,LearnedPruning,comparison,0,0.0,1,prospectors into the region in 1935 and 1936 a short,Burwash Mine,166
+47,LearnedPruning,bridge,0,0.2,0,as edison was released on november,Edison Koon-hei Chen,166
+47,LearnedPruning,bridge,0,0.0,1,orchestrated music for more than 30 films and television shows,Danny Elfman,166
+47,LearnedPruning,bridge,0,0.0,0,states presidential election,Oakland County,166
+47,LearnedPruning,bridge,0,0.0,1,heavy,drummer,166
+47,LearnedPruning,bridge,0,0.0,1,first year members of 2012 hawaii warriors,Mountain West Conference,166
+47,LearnedPruning,bridge,0,0.0,0,2010 biographical survival found footage drama film,Pineapple Express,166
+47,LearnedPruning,bridge,0,0.0,1,jessica chastain is an american actress who has appeared in film,Juilliard School,166
+47,LearnedPruning,bridge,0,0.0,1,during,"""Kitty Hawk""",166
+47,LearnedPruning,bridge,0,0.0,0,to may 9 1997 before moving to cbs from,Jaleel Ahmad White,166
+47,LearnedPruning,bridge,0,0.0,0,the millennium forest for scotland project was an initiative created,state-franchised,166
+47,LearnedPruning,bridge,0,0.0,1,america,Kevin Spacey,166
+47,LearnedPruning,comparison,0,0.0,0,first,Jacques Feyder,166
+47,LearnedPruning,bridge,0,0.0,1,1968 other,Warner Bros,166
+47,LearnedPruning,bridge,0,0.0,1,last judgment called,against the feather of truth,166
+47,LearnedPruning,bridge,0,0.0,0,states national junior team at the 2016 world junior,"Helsinki, Finland",166
+47,LearnedPruning,bridge,0,0.0,1,was created,Mesopotamia,166
+47,LearnedPruning,bridge,0,0.0,0,chairman of costco since,the world,166
+47,LearnedPruning,bridge,0,0.2,1,woods december 26 1917 january 22 2005,Rose Mary Woods,166
+47,LearnedPruning,bridge,0,0.0,1,species of large baleen,hunt,166
+47,LearnedPruning,bridge,0,0.3636363636363636,1,neptune commonly known as d day a 1 200,D-Day,166
+47,LearnedPruning,bridge,0,0.0,0,student of,"August 19, 1968",166
+47,LearnedPruning,bridge,0,0.0,0,in a nationally televised double overtime win over eventual western,Jacques Dominique Wilkins,166
+47,LearnedPruning,bridge,0,0.0,0,francis stanton frank blake born july 30 1949 is an american,Chrysler,166
+47,LearnedPruning,bridge,0,0.0,1,habitat reduction throughout the state ussuri black,Ursus americanus,166
+47,LearnedPruning,bridge,0,0.0,0,2014 and,"Las Vegas Strip in Paradise, Nevada",166
+47,LearnedPruning,bridge,0,0.0,1,as being wild and attractive but not having a man she,Battle of the Rosebud,166
+47,LearnedPruning,bridge,0,0.0,0,number 13 on the billboard hot country singles chart making,American football,166
+47,LearnedPruning,bridge,0,0.0,0,10 1952,Sirius XM Holdings,166
+47,LearnedPruning,bridge,0,0.0,1,during the american revolutionary war,John André,166
+47,LearnedPruning,comparison,0,0.0,0,to east direction from the western part of the state,Genesee River,166
+47,LearnedPruning,bridge,0,0.0,1,july 2 1985 is an american actress singer and producer during,The Suite Life of Zack & Cody,166
+47,LearnedPruning,bridge,0,0.0,1,for,Outstanding Lighting Design,166
+47,LearnedPruning,bridge,0,0.0,0,given its,4080,166
+47,LearnedPruning,bridge,0,0.0,0,was an organization emanating from within,Anatoly Vasilyevich Lunacharsky,166
+47,LearnedPruning,comparison,0,0.0,1,miles,United States,166
+47,LearnedPruning,bridge,0,0.0,1,beijingu eipu or,Japan and Hong Kong,166
+47,LearnedPruning,bridge,0,0.0,0,was born in wisconsin and is a native actor singer,British,166
+47,LearnedPruning,bridge,0,0.0,1,his grandfather s restaurant it premiered at the san sebasti,Henry Lau,166
+47,LearnedPruning,bridge,0,0.0,1,located on ngong ping plateau on lantau island,Tian Tan Buddha,166
+47,LearnedPruning,bridge,0,0.0,1,1989 is a canadian right wing writer and commentator she has,The Daily Stormer,166
+47,LearnedPruning,bridge,0,0.0,0,was established in,"27,000",166
+47,LearnedPruning,bridge,0,0.15384615384615383,1,stevens here comes my baby and goodnight irene by lead,rock and roll,166
+47,LearnedPruning,bridge,0,0.0,0,commonwealth,1838,166
+47,LearnedPruning,comparison,0,0.09523809523809525,1,was repackaged and rethemed as the western game,Drunter und Drüber is a multiplayer board game invented by Klaus Teuber,166
+47,LearnedPruning,comparison,0,0.0,1,us open and,tennis,166
+47,LearnedPruning,bridge,0,0.0,1,wide shut is a 1999 erotic drama film,"""Traumnovelle"" (""Dream Story"")",166
+47,LearnedPruning,bridge,0,0.0,0,union in supporting roles parker,Luca Guadagnino,166
+47,LearnedPruning,comparison,0,0.0,1,jos saramago foundation the jos saramago foundation is a cultural private,Nobel Prize in Literature,166
+47,LearnedPruning,bridge,0,0.0,0,books,March and April,166
+47,LearnedPruning,bridge,0,0.0,0,actress and singer songwriter she is best known,Julie Taymor,166
+47,LearnedPruning,bridge,0,0.0,0,america by digital manga publishing which published the first,Madeleine L'Engle,166
+47,LearnedPruning,bridge,0,0.0,0,courtrai also known,11 November 1918,166
+47,LearnedPruning,bridge,0,0.0,1,as,Barnoldswick,166
+47,LearnedPruning,bridge,0,0.0,0,given every year since,"""Red Rock West""",166
+47,LearnedPruning,bridge,0,0.0,0,first,1958,166
+47,LearnedPruning,bridge,0,0.6,1,10 july 138 was,24 January 76 – 10 July 138,166
+47,LearnedPruning,bridge,0,0.0,0,as gabriel or,Milan,166
+47,LearnedPruning,bridge,0,0.0,1,july revolution,Marquis de Lafayette,166
+47,LearnedPruning,bridge,0,0.0,0,inc commonly referred to simply as bj s is an american,650 locations,166
+47,LearnedPruning,bridge,0,0.0,0,whiskey,Nelson County,166
+47,LearnedPruning,bridge,0,0.125,0,china taiwan competed chinese taipei at the 2008 summer olympics,Bow River and the Elbow River,166
+47,LearnedPruning,bridge,0,0.0,1,parteikanzlei was the name,report Hess's illegal May 1941 flight to Scotland,166
+47,LearnedPruning,bridge,0,0.0,1,l f jones holdings ltd,Canada,166
+47,LearnedPruning,comparison,0,0.5,1,king billie jean king n e moffitt born november,Billie Jean King,166
+47,LearnedPruning,bridge,0,0.0,0,for the rainforest action network organizing campaigns against bank of,more than 70 countries,166
+47,LearnedPruning,bridge,0,0.0,1,irish stage and screen actor he is known,Liam Cunningham,166
+47,LearnedPruning,bridge,0,0.0,0,ceremony were held in 1980 7th avn awards,"1,467 rooms",166
+47,LearnedPruning,bridge,0,0.0,1,how many views,1.7 billion,166
+47,LearnedPruning,bridge,0,0.10526315789473684,0,fortress series pen,"Carolyn Janice Cherry (born September 1, 1942), better known by the pen name C. J. Cherryh,",166
+47,LearnedPruning,bridge,0,0.15384615384615383,0,brand s name is derived from the novel treasure island,an adventure novel,166
+47,LearnedPruning,comparison,0,0.0,1,cp m software needed other enhancements were high processor speed,LNW-80,166
+47,LearnedPruning,bridge,0,0.0,0,actress,"Wildhorn, Bricusse and Cuden",166
+47,LearnedPruning,bridge,0,0.0,0,if,"Robert Ian ""Rob"" Sitch",166
+47,LearnedPruning,bridge,0,0.0,1,2014 general election,Democratic,166
+47,LearnedPruning,comparison,0,0.0,0,auto racing sports,Smith!,166
+47,LearnedPruning,comparison,0,0.0,0,china,Shanghai,166
+47,LearnedPruning,bridge,0,0.0,1,america,Robert Matthew Hurley,166
+47,LearnedPruning,bridge,0,0.0,1,how advertising and lobbyists are used to control,Stone Brewing,166
+47,LearnedPruning,bridge,0,0.0,1,80 000,87,166
+47,LearnedPruning,bridge,0,0.0,1,castle tilquhillie castle tilquhillie castle is a castle near banchory,"Aberdeenshire, Scotland",166
+47,LearnedPruning,bridge,0,0.0,1,27 june 1976,Golden Globe,166
+47,LearnedPruning,bridge,0,0.0,1,region of ghana kete krachi is the capital of the krachi,Volta,166
+47,LearnedPruning,bridge,0,0.0,1,label third man records,Jack White,166
+47,LearnedPruning,bridge,0,0.16666666666666666,0,bocelli s eighth,Bocelli became completely blind at the age of 12,166
+47,LearnedPruning,bridge,0,0.0,0,july 19 1960 is a canadian,erotic thriller film,166
+47,LearnedPruning,bridge,0,0.0,1,was designed to replace the saab 35 draken and 37,2,166
+47,LearnedPruning,comparison,0,0.0,1,morris ever completed the film gates of heaven the film,Werner Herzog Eats His Shoe,166
+47,LearnedPruning,bridge,0,0.0,1,mission unit the term special mission unit or special,SEAL Team Six,166
+47,LearnedPruning,bridge,0,0.0,0,collected two more silver medals in the same program at,Queensland,166
+47,LearnedPruning,bridge,0,0.0,1,crazy is the fourth studio album by american recording artist michael,melodic hard rock,166
+47,LearnedPruning,bridge,0,0.0,0,xi treehouse of horror xi is the first,"November 1, 2000",166
+47,LearnedPruning,bridge,0,0.0,1,2006 2010 the prince and,Martha Coolidge,166
+47,LearnedPruning,bridge,0,0.15384615384615383,1,for self government for ireland within the united kingdom,The Home Rule League,166
+47,LearnedPruning,bridge,0,0.0,1,mi route from byhalia mississippi,Interstate 22,166
+47,LearnedPruning,bridge,0,0.0,0,nina,"September 25, 2017",166
+47,LearnedPruning,comparison,0,0.0,1,europe and morocco vascular plant vascular plants from latin,genus,166
+47,LearnedPruning,bridge,0,0.0,0,council in 1960 the name,Mountbatten family,166
+47,LearnedPruning,bridge,0,0.0,0,states latvia lithuania and estonia since,Belarus,166
+47,LearnedPruning,comparison,0,0.0,1,country of origin the breed,to guard,166
+47,LearnedPruning,bridge,0,0.0,0,keep challenges the commonly held belief that the inklings did,evangelical Christian,166
+47,LearnedPruning,comparison,0,0.0,1,stylized under the sea journey of the little,Walt Disney,166
+47,LearnedPruning,bridge,0,0.0,1,america,Georgetown University,166
+47,LearnedPruning,comparison,0,0.0,0,america and parts of south america,Lysiloma,166
+47,LearnedPruning,bridge,0,0.0,0,area the county is also part of the northeast,"Columbia, Maryland",166
+47,LearnedPruning,bridge,0,0.0,1,2014 south korean mystery romantic comedy,Queen In-hyun's Man,166
+47,LearnedPruning,bridge,0,0.0,0,host and podcaster who hosts the portland oregon based syndicated,1974,166
+47,LearnedPruning,bridge,0,0.13333333333333333,1,era serving as the austrian empire s foreign minister from,the liberal revolutions of 1848,166
+47,LearnedPruning,bridge,0,0.13333333333333333,1,wide school districts in the commonwealth the district encompasses approximately,Pennsylvania's 18th congressional district,166
+47,LearnedPruning,bridge,0,0.0,0,techniques for,close range combat,166
+47,LearnedPruning,bridge,0,0.0,0,festival is an international film festival founded in 2009 since,OK Mozart,166
+47,LearnedPruning,bridge,0,0.0,0,contributions from michael,23 December 2014,166
+47,LearnedPruning,comparison,0,0.8,1,hill sinclair hill,Sinclair Hill,166
+47,LearnedPruning,bridge,0,0.0,0,for musicians and composers,Romantic,166
+47,LearnedPruning,bridge,0,0.0,0,was a political movement to achieve a form of black power,Hakim Abdullah Jamal,166
+47,LearnedPruning,bridge,0,0.0,1,cooperative,1844,166
+47,LearnedPruning,bridge,0,0.0,0,war ii,"Belfast, Northern Ireland",166
+47,LearnedPruning,comparison,0,0.0,1,once every other,The Ladder,166
+47,LearnedPruning,bridge,0,0.0,1,oldest settlements palm,Miami,166
+47,LearnedPruning,bridge,0,0.0,0,413 ftg is a united states air force air force reserve,Brig Gen Augustine Warner Robins,166
+47,LearnedPruning,bridge,0,0.0,0,heavy crude oil into gasoline fred s four sons litigated,Jane Mayer,166
+47,LearnedPruning,comparison,0,0.36363636363636365,1,navarre scott momaday born february 27 1934 known,N. Scott Momaday,166
+47,LearnedPruning,bridge,0,0.0,1,2015 it is speculated that the title of the episode,ten,166
+47,OBLIVION,bridge,0,0.0,0,name,Mickey Mouse Cup,166
+47,OBLIVION,bridge,0,0.0,1,was riding with his,Dallas,166
+47,OBLIVION,comparison,0,0.0,0,player to achieve the number one ranking for the first,Amélie Simone Mauresmo,166
+47,OBLIVION,bridge,0,0.0,1,america,Agent Carter,166
+47,OBLIVION,bridge,0,0.0,0,records as,"November 10, 2017",166
+47,OBLIVION,bridge,0,0.0,0,america,Prince George's County,166
+47,OBLIVION,bridge,0,0.0,0,this work is internationally recognized as constituting a great step,1876,166
+47,OBLIVION,bridge,0,0.15384615384615383,0,shelley paul farley steve coogan mark radcliffe craig charles plan,Stephen John Coogan,166
+47,OBLIVION,bridge,0,0.0,0,prosper m rim e written and first,"""Carmen"", perhaps the most famous ""opéra comique"", is a tragedy",166
+47,OBLIVION,bridge,0,0.0,1,based in the memphis suburb of southaven mississippi,"48,982",166
+47,OBLIVION,bridge,0,0.0,1,giuseppe,Italian,166
+47,OBLIVION,comparison,0,0.0,1,bjelland gets,by,166
+47,OBLIVION,bridge,0,0.0,1,up along the mississippi,"Truman W. ""True"" Williams",166
+47,OBLIVION,bridge,0,0.0,1,was a feature on in the anthology comic strange tales,Marvel,166
+47,OBLIVION,comparison,0,0.15384615384615385,1,al d n ali ibn muhammed 1403 16 december 1474 known,Ali Qushji,166
+47,OBLIVION,bridge,0,0.0,0,retired muay thai fighter from thailand he holds one,Rafael Souza dos Anjos,166
+47,OBLIVION,bridge,0,0.0,1,northern,the Cold War (1947–91),166
+47,OBLIVION,bridge,0,0.0,0,flight 93 before it reached washington dc during,Pennsylvania,166
+47,OBLIVION,bridge,0,0.0,0,2006 in the uk the single reached 1,Naomi Elaine Campbell,166
+47,OBLIVION,bridge,0,0.0,0,king october 31 1886 january 11 1944,Best Actor in 2013,166
+47,OBLIVION,bridge,0,0.0,1,kite easy tv series easy is a comedy,Netflix,166
+47,OBLIVION,comparison,0,0.0,1,prospectors into the region in 1935 and 1936 a short,Burwash Mine,166
+47,OBLIVION,bridge,0,0.2,0,as edison was released on november,Edison Koon-hei Chen,166
+47,OBLIVION,bridge,0,0.0,1,orchestrated music for more than 30 films and television shows,Danny Elfman,166
+47,OBLIVION,bridge,0,0.0,0,states presidential election,Oakland County,166
+47,OBLIVION,bridge,0,0.0,1,heavy,drummer,166
+47,OBLIVION,bridge,0,0.0,1,first year members of 2012 hawaii warriors,Mountain West Conference,166
+47,OBLIVION,bridge,0,0.0,0,2010 biographical survival found footage drama film,Pineapple Express,166
+47,OBLIVION,bridge,0,0.0,1,jessica chastain is an american actress who has appeared in film,Juilliard School,166
+47,OBLIVION,bridge,0,0.0,1,during,"""Kitty Hawk""",166
+47,OBLIVION,bridge,0,0.0,0,to may 9 1997 before moving to cbs from,Jaleel Ahmad White,166
+47,OBLIVION,bridge,0,0.0,0,the millennium forest for scotland project was an initiative created,state-franchised,166
+47,OBLIVION,bridge,0,0.0,0,headlined,Kevin Spacey,166
+47,OBLIVION,comparison,0,0.0,0,first,Jacques Feyder,166
+47,OBLIVION,bridge,0,0.0,1,1968 other,Warner Bros,166
+47,OBLIVION,bridge,0,0.0,1,last judgment called,against the feather of truth,166
+47,OBLIVION,bridge,0,0.0,0,states national junior team at the 2016 world junior,"Helsinki, Finland",166
+47,OBLIVION,bridge,0,0.0,1,was created,Mesopotamia,166
+47,OBLIVION,bridge,0,0.0,0,chairman of costco since,the world,166
+47,OBLIVION,bridge,0,0.2,1,woods december 26 1917 january 22 2005,Rose Mary Woods,166
+47,OBLIVION,bridge,0,0.0,1,species of large baleen,hunt,166
+47,OBLIVION,bridge,0,0.0,1,war,D-Day,166
+47,OBLIVION,bridge,0,0.0,0,to explain,"August 19, 1968",166
+47,OBLIVION,bridge,0,0.0,0,in a nationally televised double overtime win over eventual western,Jacques Dominique Wilkins,166
+47,OBLIVION,bridge,0,0.0,0,francis stanton frank blake born july 30 1949 is an american,Chrysler,166
+47,OBLIVION,bridge,0,0.0,1,habitat reduction throughout the state ussuri black,Ursus americanus,166
+47,OBLIVION,bridge,0,0.0,0,2014 and,"Las Vegas Strip in Paradise, Nevada",166
+47,OBLIVION,bridge,0,0.0,1,as being wild and attractive but not having a man she,Battle of the Rosebud,166
+47,OBLIVION,bridge,0,0.0,0,number 13 on the billboard hot country singles chart making,American football,166
+47,OBLIVION,bridge,0,0.0,0,e 4th st downtown winona mn on july 24 2010,Sirius XM Holdings,166
+47,OBLIVION,bridge,0,0.0,1,during the american revolutionary war,John André,166
+47,OBLIVION,comparison,0,0.0,0,to east direction from the western part of the state,Genesee River,166
+47,OBLIVION,bridge,0,0.0,1,july 2 1985 is an american actress singer and producer during,The Suite Life of Zack & Cody,166
+47,OBLIVION,bridge,0,0.0,1,for,Outstanding Lighting Design,166
+47,OBLIVION,bridge,0,0.0,0,given its,4080,166
+47,OBLIVION,bridge,0,0.0,1,was an organization emanating from within,Anatoly Vasilyevich Lunacharsky,166
+47,OBLIVION,comparison,0,0.0,1,miles,United States,166
+47,OBLIVION,bridge,0,0.0,1,beijingu eipu or,Japan and Hong Kong,166
+47,OBLIVION,bridge,0,0.0,0,was born in wisconsin and is a native actor singer,British,166
+47,OBLIVION,bridge,0,0.0,1,his grandfather s restaurant it premiered at the san sebasti,Henry Lau,166
+47,OBLIVION,bridge,0,0.0,1,it is now the terminus of the cable car ride,Tian Tan Buddha,166
+47,OBLIVION,bridge,0,0.0,1,1989 is a canadian right wing writer and commentator she has,The Daily Stormer,166
+47,OBLIVION,bridge,0,0.0,0,was established in,"27,000",166
+47,OBLIVION,bridge,0,0.15384615384615383,0,stevens here comes my baby and goodnight irene by lead,rock and roll,166
+47,OBLIVION,bridge,0,0.0,0,commonwealth,1838,166
+47,OBLIVION,comparison,0,0.09523809523809525,1,was repackaged and rethemed as the western game,Drunter und Drüber is a multiplayer board game invented by Klaus Teuber,166
+47,OBLIVION,comparison,0,0.0,1,us open and,tennis,166
+47,OBLIVION,bridge,0,0.0,1,wide shut is a 1999 erotic drama film,"""Traumnovelle"" (""Dream Story"")",166
+47,OBLIVION,bridge,0,0.0,0,union in supporting roles parker,Luca Guadagnino,166
+47,OBLIVION,comparison,0,0.0,1,served their,Nobel Prize in Literature,166
+47,OBLIVION,bridge,0,0.0,0,books,March and April,166
+47,OBLIVION,bridge,0,0.0,0,during the series fourth season she is played by m,Julie Taymor,166
+47,OBLIVION,bridge,0,0.0,0,america by digital manga publishing which published the first,Madeleine L'Engle,166
+47,OBLIVION,bridge,0,0.0,0,courtrai also known,11 November 1918,166
+47,OBLIVION,bridge,0,0.0,1,as,Barnoldswick,166
+47,OBLIVION,bridge,0,0.0,0,given every year since,"""Red Rock West""",166
+47,OBLIVION,bridge,0,0.0,0,first,1958,166
+47,OBLIVION,bridge,0,0.6,1,10 july 138 was,24 January 76 – 10 July 138,166
+47,OBLIVION,bridge,0,0.0,0,as gabriel or,Milan,166
+47,OBLIVION,bridge,0,0.0,1,july revolution,Marquis de Lafayette,166
+47,OBLIVION,bridge,0,0.0,0,inc commonly referred to simply as bj s is an american,650 locations,166
+47,OBLIVION,bridge,0,0.0,0,whiskey,Nelson County,166
+47,OBLIVION,bridge,0,0.125,0,china taiwan competed chinese taipei at the 2008 summer olympics,Bow River and the Elbow River,166
+47,OBLIVION,bridge,0,0.0,1,parteikanzlei was the name,report Hess's illegal May 1941 flight to Scotland,166
+47,OBLIVION,bridge,0,0.0,0,l f jones holdings ltd,Canada,166
+47,OBLIVION,comparison,0,0.5,1,king billie jean king n e moffitt born november,Billie Jean King,166
+47,OBLIVION,bridge,0,0.0,0,for the rainforest action network organizing campaigns against bank of,more than 70 countries,166
+47,OBLIVION,bridge,0,0.0,1,irish stage and screen actor he is known,Liam Cunningham,166
+47,OBLIVION,bridge,0,0.0,0,ceremony were held in 1980 7th avn awards,"1,467 rooms",166
+47,OBLIVION,bridge,0,0.0,1,how many views,1.7 billion,166
+47,OBLIVION,bridge,0,0.10526315789473684,0,fortress series pen,"Carolyn Janice Cherry (born September 1, 1942), better known by the pen name C. J. Cherryh,",166
+47,OBLIVION,bridge,0,0.15384615384615383,0,brand s name is derived from the novel treasure island,an adventure novel,166
+47,OBLIVION,comparison,0,0.0,1,cp m software needed other enhancements were high processor speed,LNW-80,166
+47,OBLIVION,bridge,0,0.0,0,actress,"Wildhorn, Bricusse and Cuden",166
+47,OBLIVION,bridge,0,0.0,0,if,"Robert Ian ""Rob"" Sitch",166
+47,OBLIVION,bridge,0,0.0,1,terms the election,Democratic,166
+47,OBLIVION,comparison,0,0.0,0,auto racing sports,Smith!,166
+47,OBLIVION,comparison,0,0.0,0,china,Shanghai,166
+47,OBLIVION,bridge,0,0.0,1,america,Robert Matthew Hurley,166
+47,OBLIVION,bridge,0,0.0,1,how advertising and lobbyists are used to control,Stone Brewing,166
+47,OBLIVION,bridge,0,0.0,1,80 000,87,166
+47,OBLIVION,bridge,0,0.0,1,castle tilquhillie castle tilquhillie castle is a castle near banchory,"Aberdeenshire, Scotland",166
+47,OBLIVION,bridge,0,0.0,1,27 june 1976,Golden Globe,166
+47,OBLIVION,bridge,0,0.0,1,region of ghana kete krachi is the capital of the krachi,Volta,166
+47,OBLIVION,bridge,0,0.0,1,label third man records,Jack White,166
+47,OBLIVION,bridge,0,0.16666666666666666,0,bocelli s eighth,Bocelli became completely blind at the age of 12,166
+47,OBLIVION,bridge,0,0.0,0,july 19 1960 is a canadian,erotic thriller film,166
+47,OBLIVION,bridge,0,0.0,1,was designed to replace the saab 35 draken and 37,2,166
+47,OBLIVION,comparison,0,0.0,1,morris ever completed the film gates of heaven the film,Werner Herzog Eats His Shoe,166
+47,OBLIVION,bridge,0,0.0,1,mission unit the term special mission unit or special,SEAL Team Six,166
+47,OBLIVION,bridge,0,0.0,0,collected two more silver medals in the same program at,Queensland,166
+47,OBLIVION,bridge,0,0.0,1,crazy is the fourth studio album by american recording artist michael,melodic hard rock,166
+47,OBLIVION,bridge,0,0.0,0,xi treehouse of horror xi is the first,"November 1, 2000",166
+47,OBLIVION,bridge,0,0.0,1,2006 2010 the prince and,Martha Coolidge,166
+47,OBLIVION,bridge,0,0.15384615384615383,1,for self government for ireland within the united kingdom,The Home Rule League,166
+47,OBLIVION,bridge,0,0.0,1,mi route from byhalia mississippi,Interstate 22,166
+47,OBLIVION,bridge,0,0.0,0,nina,"September 25, 2017",166
+47,OBLIVION,comparison,0,0.0,1,europe and morocco vascular plant vascular plants from latin,genus,166
+47,OBLIVION,bridge,0,0.0,0,council in 1960 the name,Mountbatten family,166
+47,OBLIVION,bridge,0,0.0,1,states latvia lithuania and estonia since,Belarus,166
+47,OBLIVION,comparison,0,0.0,1,country of origin the breed,to guard,166
+47,OBLIVION,bridge,0,0.0,0,keep challenges the commonly held belief that the inklings did,evangelical Christian,166
+47,OBLIVION,comparison,0,0.0,1,stylized under the sea journey of the little,Walt Disney,166
+47,OBLIVION,bridge,0,0.0,1,america,Georgetown University,166
+47,OBLIVION,comparison,0,0.0,0,america and parts of south america,Lysiloma,166
+47,OBLIVION,bridge,0,0.0,0,area the county is also part of the northeast,"Columbia, Maryland",166
+47,OBLIVION,bridge,0,0.0,1,2014 south korean mystery romantic comedy,Queen In-hyun's Man,166
+47,OBLIVION,bridge,0,0.0,0,comedy and variety show created by horacio villalobos the show,1974,166
+47,OBLIVION,bridge,0,0.13333333333333333,1,era serving as the austrian empire s foreign minister from,the liberal revolutions of 1848,166
+47,OBLIVION,bridge,0,0.13333333333333333,1,wide school districts in the commonwealth the district encompasses approximately,Pennsylvania's 18th congressional district,166
+47,OBLIVION,bridge,0,0.0,1,slapped away with minimal effort wing chun wing chun is,close range combat,166
+47,OBLIVION,bridge,0,0.0,0,festival is an international film festival founded in 2009 since,OK Mozart,166
+47,OBLIVION,bridge,0,0.0,0,contributions from michael,23 December 2014,166
+47,OBLIVION,comparison,0,0.8,1,hill sinclair hill,Sinclair Hill,166
+47,OBLIVION,bridge,0,0.0,1,mercury it has,Romantic,166
+47,OBLIVION,bridge,0,0.0,0,was a political movement to achieve a form of black power,Hakim Abdullah Jamal,166
+47,OBLIVION,bridge,0,0.0,1,cooperative,1844,166
+47,OBLIVION,bridge,0,0.0,0,war ii,"Belfast, Northern Ireland",166
+47,OBLIVION,comparison,0,0.0,1,once every other,The Ladder,166
+47,OBLIVION,bridge,0,0.0,1,oldest settlements palm,Miami,166
+47,OBLIVION,bridge,0,0.0,0,413 ftg is a united states air force air force reserve,Brig Gen Augustine Warner Robins,166
+47,OBLIVION,bridge,0,0.0,0,heavy crude oil into gasoline fred s four sons litigated,Jane Mayer,166
+47,OBLIVION,comparison,0,0.36363636363636365,1,navarre scott momaday born february 27 1934 known,N. Scott Momaday,166
+47,OBLIVION,bridge,0,0.0,1,2015 it is speculated that the title of the episode,ten,166

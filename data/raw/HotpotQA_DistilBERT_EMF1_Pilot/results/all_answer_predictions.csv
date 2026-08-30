@@ -1,0 +1,301 @@
+id,type,gold,answer_present,method,prediction,em,f1,active_paragraphs,active_tokens,full_tokens,active_fraction,split_seed
+5a7616755542992d0ec06028,bridge,"Gulfport, Biloxi",False,FullContext,wilmington,0.0,0.0,10,1321,1321,1.0,2026
+5a7616755542992d0ec06028,bridge,"Gulfport, Biloxi",False,Static2,harrison,0.0,0.0,2,104,1321,0.0787282361847085,2026
+5a7616755542992d0ec06028,bridge,"Gulfport, Biloxi",False,OBLIVION2,harrison,0.0,0.0,2,104,1321,0.0787282361847085,2026
+5a7616755542992d0ec06028,bridge,"Gulfport, Biloxi",False,Static3,"hendersonville, north carolina hendersonville",0.0,0.0,3,163,1321,0.1233913701741105,2026
+5a7616755542992d0ec06028,bridge,"Gulfport, Biloxi",False,OBLIVION3,"hendersonville, north carolina hendersonville",0.0,0.0,3,163,1321,0.1233913701741105,2026
+5a78e9a2554299148911f995,bridge,Drillers Stadium,True,FullContext,mckechnie field,0.0,0.0,10,1715,1715,1.0,2026
+5a78e9a2554299148911f995,bridge,Drillers Stadium,True,Static2,athletics stadium athletics stadium,0.0,0.3333333333333333,2,231,1715,0.1346938775510204,2026
+5a78e9a2554299148911f995,bridge,Drillers Stadium,True,OBLIVION2,athletics stadium athletics stadium,0.0,0.3333333333333333,2,231,1715,0.1346938775510204,2026
+5a78e9a2554299148911f995,bridge,Drillers Stadium,True,Static3,athletics stadium athletics stadium,0.0,0.3333333333333333,3,353,1715,0.2058309037900874,2026
+5a78e9a2554299148911f995,bridge,Drillers Stadium,True,OBLIVION3,athletics stadium athletics stadium,0.0,0.3333333333333333,3,353,1715,0.2058309037900874,2026
+5a7cd7f055429909bec7683e,bridge,Juilliard School,True,FullContext,juilliard school,1.0,1.0,10,1143,1143,1.0,2026
+5a7cd7f055429909bec7683e,bridge,Juilliard School,True,Static2,juilliard school,1.0,1.0,2,331,1143,0.289588801399825,2026
+5a7cd7f055429909bec7683e,bridge,Juilliard School,True,OBLIVION2,juilliard school,1.0,1.0,2,331,1143,0.289588801399825,2026
+5a7cd7f055429909bec7683e,bridge,Juilliard School,True,Static3,juilliard school,1.0,1.0,3,425,1143,0.3718285214348206,2026
+5a7cd7f055429909bec7683e,bridge,Juilliard School,True,OBLIVION3,juilliard school,1.0,1.0,3,516,1143,0.4514435695538057,2026
+5ac19f405542991316484b5b,comparison,dogs,False,FullContext,rats and monkeys,0.0,0.0,10,1407,1407,1.0,2026
+5ac19f405542991316484b5b,comparison,dogs,False,Static2,white swiss shepherd,0.0,0.0,2,153,1407,0.1087420042643923,2026
+5ac19f405542991316484b5b,comparison,dogs,False,OBLIVION2,white swiss shepherd,0.0,0.0,2,153,1407,0.1087420042643923,2026
+5ac19f405542991316484b5b,comparison,dogs,False,Static3,white swiss shepherd,0.0,0.0,3,236,1407,0.1677327647476901,2026
+5ac19f405542991316484b5b,comparison,dogs,False,OBLIVION3,white swiss shepherd,0.0,0.0,3,236,1407,0.1677327647476901,2026
+5ab6aa4c55429953192ad359,bridge,"""Kitty Hawk""",True,FullContext,saturn v,0.0,0.0,10,1344,1344,1.0,2026
+5ab6aa4c55429953192ad359,bridge,"""Kitty Hawk""",True,Static2,saturn v,0.0,0.0,2,231,1344,0.171875,2026
+5ab6aa4c55429953192ad359,bridge,"""Kitty Hawk""",True,OBLIVION2,kitty hawk,1.0,1.0,2,240,1344,0.1785714285714285,2026
+5ab6aa4c55429953192ad359,bridge,"""Kitty Hawk""",True,Static3,saturn v,0.0,0.0,3,360,1344,0.2678571428571428,2026
+5ab6aa4c55429953192ad359,bridge,"""Kitty Hawk""",True,OBLIVION3,saturn v,0.0,0.0,3,360,1344,0.2678571428571428,2026
+5abdce1b5542993062266cfe,bridge,Hennepin County,True,FullContext,goodhue,0.0,0.0,10,1709,1709,1.0,2026
+5abdce1b5542993062266cfe,bridge,Hennepin County,True,Static2,st. louis county,0.0,0.4,2,212,1709,0.1240491515506144,2026
+5abdce1b5542993062266cfe,bridge,Hennepin County,True,OBLIVION2,st. louis county,0.0,0.4,2,212,1709,0.1240491515506144,2026
+5abdce1b5542993062266cfe,bridge,Hennepin County,True,Static3,st. louis county,0.0,0.4,3,360,1709,0.2106495026331188,2026
+5abdce1b5542993062266cfe,bridge,Hennepin County,True,OBLIVION3,st. louis county,0.0,0.4,3,360,1709,0.2106495026331188,2026
+5ab4107a554299753aec5a2f,bridge,1961,False,FullContext,2006,0.0,0.0,10,1277,1277,1.0,2026
+5ab4107a554299753aec5a2f,bridge,1961,False,Static2,2000,0.0,0.0,2,148,1277,0.1158966327329679,2026
+5ab4107a554299753aec5a2f,bridge,1961,False,OBLIVION2,2000,0.0,0.0,2,148,1277,0.1158966327329679,2026
+5ab4107a554299753aec5a2f,bridge,1961,False,Static3,2000,0.0,0.0,3,270,1277,0.211433046202036,2026
+5ab4107a554299753aec5a2f,bridge,1961,False,OBLIVION3,2000,0.0,0.0,3,270,1277,0.211433046202036,2026
+5adf3e835542993a75d26442,bridge,Marvel,True,FullContext,strange tales,0.0,0.0,10,1065,1065,1.0,2026
+5adf3e835542993a75d26442,bridge,Marvel,True,Static2,strange tales,0.0,0.0,2,194,1065,0.1821596244131455,2026
+5adf3e835542993a75d26442,bridge,Marvel,True,OBLIVION2,strange tales,0.0,0.0,2,194,1065,0.1821596244131455,2026
+5adf3e835542993a75d26442,bridge,Marvel,True,Static3,strange tales,0.0,0.0,3,249,1065,0.2338028169014084,2026
+5adf3e835542993a75d26442,bridge,Marvel,True,OBLIVION3,strange tales,0.0,0.0,3,249,1065,0.2338028169014084,2026
+5a8ec55f5542995a26add50c,bridge,4145 ft,False,FullContext,walnut grove,0.0,0.0,10,990,990,1.0,2026
+5a8ec55f5542995a26add50c,bridge,4145 ft,False,Static2,ryer island,0.0,0.0,2,156,990,0.1575757575757575,2026
+5a8ec55f5542995a26add50c,bridge,4145 ft,False,OBLIVION2,ryer island,0.0,0.0,2,203,990,0.205050505050505,2026
+5a8ec55f5542995a26add50c,bridge,4145 ft,False,Static3,ryer island,0.0,0.0,3,293,990,0.295959595959596,2026
+5a8ec55f5542995a26add50c,bridge,4145 ft,False,OBLIVION3,ryer island,0.0,0.0,3,293,990,0.295959595959596,2026
+5a776a805542993735360269,bridge,Double Agent,False,FullContext,pequeno black warrior,0.0,0.0,10,1605,1605,1.0,2026
+5a776a805542993735360269,bridge,Double Agent,False,Static2,super crazy,0.0,0.0,2,260,1605,0.1619937694704049,2026
+5a776a805542993735360269,bridge,Double Agent,False,OBLIVION2,super crazy,0.0,0.0,2,260,1605,0.1619937694704049,2026
+5a776a805542993735360269,bridge,Double Agent,False,Static3,curt hennig curtis michael hennig,0.0,0.0,3,408,1605,0.2542056074766355,2026
+5a776a805542993735360269,bridge,Double Agent,False,OBLIVION3,curt hennig curtis michael hennig,0.0,0.0,3,408,1605,0.2542056074766355,2026
+5a8c7ced5542995e66a4761c,comparison,entertainment,True,FullContext,entertainment,1.0,1.0,10,1055,1055,1.0,2026
+5a8c7ced5542995e66a4761c,comparison,entertainment,True,Static2,entertainment,1.0,1.0,2,137,1055,0.1298578199052132,2026
+5a8c7ced5542995e66a4761c,comparison,entertainment,True,OBLIVION2,entertainment,1.0,1.0,2,137,1055,0.1298578199052132,2026
+5a8c7ced5542995e66a4761c,comparison,entertainment,True,Static3,entertainment,1.0,1.0,3,316,1055,0.2995260663507109,2026
+5a8c7ced5542995e66a4761c,comparison,entertainment,True,OBLIVION3,entertainment,1.0,1.0,3,316,1055,0.2995260663507109,2026
+5a739ef955429978a71e904b,bridge,OK Mozart,False,FullContext,sierra nevada world music festival,0.0,0.0,10,755,755,1.0,2026
+5a739ef955429978a71e904b,bridge,OK Mozart,False,Static2,kastav film festival kastav film festival,0.0,0.0,2,58,755,0.0768211920529801,2026
+5a739ef955429978a71e904b,bridge,OK Mozart,False,OBLIVION2,kastav film festival kastav film festival,0.0,0.0,2,58,755,0.0768211920529801,2026
+5a739ef955429978a71e904b,bridge,OK Mozart,False,Static3,sierra nevada world music festival,0.0,0.0,3,111,755,0.1470198675496688,2026
+5a739ef955429978a71e904b,bridge,OK Mozart,False,OBLIVION3,sierra nevada world music festival,0.0,0.0,3,111,755,0.1470198675496688,2026
+5ac11ee45542997d64295a7d,comparison,Flying Padre,True,FullContext,armaan( 1966 film) armaan,0.0,0.0,10,965,965,1.0,2026
+5ac11ee45542997d64295a7d,comparison,Flying Padre,True,Static2,flying padre flying padre,0.0,0.6666666666666666,2,71,965,0.0735751295336787,2026
+5ac11ee45542997d64295a7d,comparison,Flying Padre,True,OBLIVION2,flying padre flying padre,0.0,0.6666666666666666,2,71,965,0.0735751295336787,2026
+5ac11ee45542997d64295a7d,comparison,Flying Padre,True,Static3,armaan( 1966 film) armaan,0.0,0.0,3,152,965,0.1575129533678756,2026
+5ac11ee45542997d64295a7d,comparison,Flying Padre,True,OBLIVION3,armaan( 1966 film) armaan,0.0,0.0,3,152,965,0.1575129533678756,2026
+5a8f68795542992414482ab5,bridge,Do Kyung-soo,True,FullContext,lu han,0.0,0.0,10,1059,1059,1.0,2026
+5a8f68795542992414482ab5,bridge,Do Kyung-soo,True,Static2,byun baek- hyun byun baek- hyun,0.0,0.0,2,132,1059,0.1246458923512747,2026
+5a8f68795542992414482ab5,bridge,Do Kyung-soo,True,OBLIVION2,byun baek- hyun byun baek- hyun,0.0,0.0,2,132,1059,0.1246458923512747,2026
+5a8f68795542992414482ab5,bridge,Do Kyung-soo,True,Static3,byun baek- hyun byun baek- hyun,0.0,0.0,3,199,1059,0.1879131255901794,2026
+5a8f68795542992414482ab5,bridge,Do Kyung-soo,True,OBLIVION3,byun baek- hyun byun baek- hyun,0.0,0.0,3,202,1059,0.1907459867799811,2026
+5a80ecea55429938b6142254,bridge,Queen In-hyun's Man,True,FullContext,sungkyunkwan scandal,0.0,0.0,10,1514,1514,1.0,2026
+5a80ecea55429938b6142254,bridge,Queen In-hyun's Man,True,Static2,queen in- hyun' s man,0.0,0.5,2,214,1514,0.1413474240422721,2026
+5a80ecea55429938b6142254,bridge,Queen In-hyun's Man,True,OBLIVION2,queen in- hyun' s man,0.0,0.5,2,214,1514,0.1413474240422721,2026
+5a80ecea55429938b6142254,bridge,Queen In-hyun's Man,True,Static3,sungkyunkwan scandal,0.0,0.0,3,337,1514,0.2225891677675033,2026
+5a80ecea55429938b6142254,bridge,Queen In-hyun's Man,True,OBLIVION3,sungkyunkwan scandal,0.0,0.0,3,337,1514,0.2225891677675033,2026
+5abf16965542993fe9a41dd3,bridge,the world,True,FullContext,blackstone,0.0,0.0,10,782,782,1.0,2026
+5abf16965542993fe9a41dd3,bridge,the world,True,Static2,blackstone,0.0,0.0,2,102,782,0.1304347826086956,2026
+5abf16965542993fe9a41dd3,bridge,the world,True,OBLIVION2,blackstone,0.0,0.0,2,102,782,0.1304347826086956,2026
+5abf16965542993fe9a41dd3,bridge,the world,True,Static3,blackstone,0.0,0.0,3,158,782,0.2020460358056266,2026
+5abf16965542993fe9a41dd3,bridge,the world,True,OBLIVION3,blackstone,0.0,0.0,3,158,782,0.2020460358056266,2026
+5a72b3335542994cef4bc3dc,bridge,The Home Rule League,True,FullContext,ulster defence union,0.0,0.0,10,970,970,1.0,2026
+5a72b3335542994cef4bc3dc,bridge,The Home Rule League,True,Static2,irish parliamentary party,0.0,0.0,2,105,970,0.1082474226804123,2026
+5a72b3335542994cef4bc3dc,bridge,The Home Rule League,True,OBLIVION2,irish parliamentary party,0.0,0.0,2,105,970,0.1082474226804123,2026
+5a72b3335542994cef4bc3dc,bridge,The Home Rule League,True,Static3,irish parliamentary party,0.0,0.0,3,216,970,0.222680412371134,2026
+5a72b3335542994cef4bc3dc,bridge,The Home Rule League,True,OBLIVION3,irish parliamentary party,0.0,0.0,3,216,970,0.222680412371134,2026
+5a8ee3a755429917b4a5be02,bridge,"Harry Lillis ""Bing"" Crosby Jr.",True,FullContext,charles farrell,0.0,0.0,10,707,707,1.0,2026
+5a8ee3a755429917b4a5be02,bridge,"Harry Lillis ""Bing"" Crosby Jr.",True,Static2,lewis milestone,0.0,0.0,2,66,707,0.0933521923620933,2026
+5a8ee3a755429917b4a5be02,bridge,"Harry Lillis ""Bing"" Crosby Jr.",True,OBLIVION2,lewis milestone,0.0,0.0,2,66,707,0.0933521923620933,2026
+5a8ee3a755429917b4a5be02,bridge,"Harry Lillis ""Bing"" Crosby Jr.",True,Static3,"bing crosby, jack oakie, richard arlen, mary kornman and mary carlisle",0.0,0.25,3,161,707,0.2277227722772277,2026
+5a8ee3a755429917b4a5be02,bridge,"Harry Lillis ""Bing"" Crosby Jr.",True,OBLIVION3,"bing crosby, jack oakie, richard arlen, mary kornman and mary carlisle",0.0,0.25,3,161,707,0.2277227722772277,2026
+5a7dbc175542995ed0d1666b,bridge,Anatoly Vasilyevich Lunacharsky,True,FullContext,martemyan ryutin martemyan nikitich ryutin,0.0,0.0,10,872,872,1.0,2026
+5a7dbc175542995ed0d1666b,bridge,Anatoly Vasilyevich Lunacharsky,True,Static2,vladimir alexandrovich rudnev,0.0,0.0,2,211,872,0.2419724770642201,2026
+5a7dbc175542995ed0d1666b,bridge,Anatoly Vasilyevich Lunacharsky,True,OBLIVION2,anatoly lunacharsky anatoly vasilyevich lunacharsky,0.0,0.7499999999999999,2,222,872,0.2545871559633027,2026
+5a7dbc175542995ed0d1666b,bridge,Anatoly Vasilyevich Lunacharsky,True,Static3,vladimir alexandrovich rudnev,0.0,0.0,3,275,872,0.3153669724770642,2026
+5a7dbc175542995ed0d1666b,bridge,Anatoly Vasilyevich Lunacharsky,True,OBLIVION3,vladimir alexandrovich rudnev,0.0,0.0,3,307,872,0.3520642201834862,2026
+5a8bd2965542997f31a41dd1,comparison,no,True,FullContext,italy,0.0,0.0,10,1157,1157,1.0,2026
+5a8bd2965542997f31a41dd1,comparison,no,True,Static2,until 2010 the additional eighty- six catholic magazines were founded.,0.0,0.0,2,232,1157,0.2005185825410544,2026
+5a8bd2965542997f31a41dd1,comparison,no,True,OBLIVION2,until 2010 the additional eighty- six catholic magazines were founded.,0.0,0.0,2,232,1157,0.2005185825410544,2026
+5a8bd2965542997f31a41dd1,comparison,no,True,Static3,italy,0.0,0.0,3,324,1157,0.2800345721694036,2026
+5a8bd2965542997f31a41dd1,comparison,no,True,OBLIVION3,italy,0.0,0.0,3,324,1157,0.2800345721694036,2026
+5ab90e9755429934fafe6e51,comparison,yes,False,FullContext,"len deighton, eric ambler and john le carre",0.0,0.0,10,967,967,1.0,11
+5ab90e9755429934fafe6e51,comparison,yes,False,Static2,2015,0.0,0.0,2,63,967,0.0651499482936918,11
+5ab90e9755429934fafe6e51,comparison,yes,False,OBLIVION2,2015,0.0,0.0,2,63,967,0.0651499482936918,11
+5ab90e9755429934fafe6e51,comparison,yes,False,Static3,connie sachs connie sachs is a fictional character created by john le carre,0.0,0.0,3,122,967,0.1261633919338159,11
+5ab90e9755429934fafe6e51,comparison,yes,False,OBLIVION3,"len deighton, eric ambler and john le carre",0.0,0.0,3,322,967,0.3329886246122027,11
+5a7f00b455429930675135f1,bridge,Alan Passaro,True,FullContext,alan passaro,1.0,1.0,10,1056,1056,1.0,11
+5a7f00b455429930675135f1,bridge,Alan Passaro,True,Static2,kwon boa,0.0,0.0,2,137,1056,0.1297348484848484,11
+5a7f00b455429930675135f1,bridge,Alan Passaro,True,OBLIVION2,kwon boa,0.0,0.0,2,137,1056,0.1297348484848484,11
+5a7f00b455429930675135f1,bridge,Alan Passaro,True,Static3,alan passaro,1.0,1.0,3,244,1056,0.231060606060606,11
+5a7f00b455429930675135f1,bridge,Alan Passaro,True,OBLIVION3,alan passaro,1.0,1.0,3,244,1056,0.231060606060606,11
+5a8d9de2554299068b959d62,comparison,mathematician,True,FullContext,mathematician and educator,0.0,0.5,10,1248,1248,1.0,11
+5a8d9de2554299068b959d62,comparison,mathematician,True,Static2,mathematician and educator,0.0,0.5,2,226,1248,0.1810897435897435,11
+5a8d9de2554299068b959d62,comparison,mathematician,True,OBLIVION2,mathematician and educator,0.0,0.5,2,226,1248,0.1810897435897435,11
+5a8d9de2554299068b959d62,comparison,mathematician,True,Static3,mathematician and educator,0.0,0.5,3,294,1248,0.235576923076923,11
+5a8d9de2554299068b959d62,comparison,mathematician,True,OBLIVION3,mathematician and educator,0.0,0.5,3,294,1248,0.235576923076923,11
+5adfff0755429925eb1afbce,bridge,"Rachel, Nevada",True,FullContext,boonesborough,0.0,0.0,10,3343,3343,1.0,11
+5adfff0755429925eb1afbce,bridge,"Rachel, Nevada",True,Static2,"rachel, nevada",1.0,1.0,2,182,3343,0.0544421178582111,11
+5adfff0755429925eb1afbce,bridge,"Rachel, Nevada",True,OBLIVION2,"rachel, nevada",1.0,1.0,2,182,3343,0.0544421178582111,11
+5adfff0755429925eb1afbce,bridge,"Rachel, Nevada",True,Static3,"rachel, nevada",1.0,1.0,3,243,3343,0.072689201316183,11
+5adfff0755429925eb1afbce,bridge,"Rachel, Nevada",True,OBLIVION3,granger lake,0.0,0.0,3,353,3343,0.1055937780436733,11
+5a8af1e255429950cd6afc28,bridge,Trent Alexander-Arnold,False,FullContext,billy morgan,0.0,0.0,10,641,641,1.0,11
+5a8af1e255429950cd6afc28,bridge,Trent Alexander-Arnold,False,Static2,jack price,0.0,0.0,2,116,641,0.1809672386895476,11
+5a8af1e255429950cd6afc28,bridge,Trent Alexander-Arnold,False,OBLIVION2,jack price,0.0,0.0,2,116,641,0.1809672386895476,11
+5a8af1e255429950cd6afc28,bridge,Trent Alexander-Arnold,False,Static3,jack price,0.0,0.0,3,143,641,0.2230889235569422,11
+5a8af1e255429950cd6afc28,bridge,Trent Alexander-Arnold,False,OBLIVION3,jack price,0.0,0.0,3,182,641,0.2839313572542902,11
+5a8ce55f554299441c6b9f62,bridge,Tulsa,True,FullContext,new york central park,0.0,0.0,10,1588,1588,1.0,11
+5a8ce55f554299441c6b9f62,bridge,Tulsa,True,Static2,tulsa,1.0,1.0,2,327,1588,0.2059193954659949,11
+5a8ce55f554299441c6b9f62,bridge,Tulsa,True,OBLIVION2,tulsa,1.0,1.0,2,327,1588,0.2059193954659949,11
+5a8ce55f554299441c6b9f62,bridge,Tulsa,True,Static3,tulsa,1.0,1.0,3,436,1588,0.2745591939546599,11
+5a8ce55f554299441c6b9f62,bridge,Tulsa,True,OBLIVION3,tulsa,1.0,1.0,3,436,1588,0.2745591939546599,11
+5ac2f34455429921a00ab0b6,bridge,New York University School of Law,True,FullContext,cornell university,0.0,0.25,10,993,993,1.0,11
+5ac2f34455429921a00ab0b6,bridge,New York University School of Law,True,Static2,cornell university,0.0,0.25,2,214,993,0.215508559919436,11
+5ac2f34455429921a00ab0b6,bridge,New York University School of Law,True,OBLIVION2,cornell university,0.0,0.25,2,214,993,0.215508559919436,11
+5ac2f34455429921a00ab0b6,bridge,New York University School of Law,True,Static3,cornell university,0.0,0.25,3,341,993,0.3434038267875126,11
+5ac2f34455429921a00ab0b6,bridge,New York University School of Law,True,OBLIVION3,cornell university,0.0,0.25,3,341,993,0.3434038267875126,11
+5ab8eabb5542991b5579f03d,bridge,Chrysler,False,FullContext,handy dan home improvement,0.0,0.0,10,1018,1018,1.0,11
+5ab8eabb5542991b5579f03d,bridge,Chrysler,False,Static2,nrstor inc.,0.0,0.0,2,178,1018,0.174852652259332,11
+5ab8eabb5542991b5579f03d,bridge,Chrysler,False,OBLIVION2,nrstor inc.,0.0,0.0,2,178,1018,0.174852652259332,11
+5ab8eabb5542991b5579f03d,bridge,Chrysler,False,Static3,nrstor inc.,0.0,0.0,3,230,1018,0.2259332023575638,11
+5ab8eabb5542991b5579f03d,bridge,Chrysler,False,OBLIVION3,nrstor inc.,0.0,0.0,3,230,1018,0.2259332023575638,11
+5ab6c47e55429954757d3368,bridge,"University of Oxford, England",True,FullContext,oxford,0.0,0.4,10,1110,1110,1.0,11
+5ab6c47e55429954757d3368,bridge,"University of Oxford, England",True,Static2,university of oxford,0.0,0.8571428571428571,2,153,1110,0.1378378378378378,11
+5ab6c47e55429954757d3368,bridge,"University of Oxford, England",True,OBLIVION2,university of oxford,0.0,0.8571428571428571,2,153,1110,0.1378378378378378,11
+5ab6c47e55429954757d3368,bridge,"University of Oxford, England",True,Static3,oxford,0.0,0.4,3,214,1110,0.1927927927927928,11
+5ab6c47e55429954757d3368,bridge,"University of Oxford, England",True,OBLIVION3,university of oxford,0.0,0.8571428571428571,3,267,1110,0.2405405405405405,11
+5abe765a55429976d4830b1f,comparison,Amélie Simone Mauresmo,False,FullContext,mark spitz,0.0,0.0,10,1106,1106,1.0,11
+5abe765a55429976d4830b1f,comparison,Amélie Simone Mauresmo,False,Static2,mark spitz,0.0,0.0,2,241,1106,0.2179023508137432,11
+5abe765a55429976d4830b1f,comparison,Amélie Simone Mauresmo,False,OBLIVION2,mark spitz,0.0,0.0,2,241,1106,0.2179023508137432,11
+5abe765a55429976d4830b1f,comparison,Amélie Simone Mauresmo,False,Static3,mark spitz,0.0,0.0,3,541,1106,0.4891500904159132,11
+5abe765a55429976d4830b1f,comparison,Amélie Simone Mauresmo,False,OBLIVION3,mark spitz,0.0,0.0,3,282,1106,0.2549728752260398,11
+5ae7ff745542994a481bbe6e,bridge,16 March 1987,False,FullContext,12 april 1999,0.0,0.0,10,1704,1704,1.0,11
+5ae7ff745542994a481bbe6e,bridge,16 March 1987,False,Static2,12 april 1999,0.0,0.0,2,206,1704,0.1208920187793427,11
+5ae7ff745542994a481bbe6e,bridge,16 March 1987,False,OBLIVION2,12 april 1999,0.0,0.0,2,206,1704,0.1208920187793427,11
+5ae7ff745542994a481bbe6e,bridge,16 March 1987,False,Static3,12 april 1999,0.0,0.0,3,367,1704,0.2153755868544601,11
+5ae7ff745542994a481bbe6e,bridge,16 March 1987,False,OBLIVION3,12 april 1999,0.0,0.0,3,367,1704,0.2153755868544601,11
+5ac083b0554299294b21900d,comparison,cocktail,False,FullContext,tuxedos,0.0,0.0,10,875,875,1.0,11
+5ac083b0554299294b21900d,comparison,cocktail,False,Static2,"velvet( bus company) black velvet travel limited, trading as velvet",0.0,0.0,2,113,875,0.1291428571428571,11
+5ac083b0554299294b21900d,comparison,cocktail,False,OBLIVION2,black velvet,0.0,0.0,2,153,875,0.1748571428571428,11
+5ac083b0554299294b21900d,comparison,cocktail,False,Static3,"velvet( bus company) black velvet travel limited, trading as velvet",0.0,0.0,3,186,875,0.2125714285714285,11
+5ac083b0554299294b21900d,comparison,cocktail,False,OBLIVION3,"velvet( bus company) black velvet travel limited, trading as velvet",0.0,0.0,3,186,875,0.2125714285714285,11
+5a80870d5542992bc0c4a752,bridge,Matthew Ward Winer,False,FullContext,rick reilly,0.0,0.0,10,1547,1547,1.0,11
+5a80870d5542992bc0c4a752,bridge,Matthew Ward Winer,False,Static2,melissa stark melissa stark,0.0,0.0,2,297,1547,0.1919844861021331,11
+5a80870d5542992bc0c4a752,bridge,Matthew Ward Winer,False,OBLIVION2,melissa stark melissa stark,0.0,0.0,2,297,1547,0.1919844861021331,11
+5a80870d5542992bc0c4a752,bridge,Matthew Ward Winer,False,Static3,"howard bryant howard"" howie"" bryant",0.0,0.0,3,384,1547,0.2482223658694247,11
+5a80870d5542992bc0c4a752,bridge,Matthew Ward Winer,False,OBLIVION3,"howard bryant howard"" howie"" bryant",0.0,0.0,3,384,1547,0.2482223658694247,11
+5ae67dba55429908198fa5f0,bridge,"48,982",True,FullContext,"9, 038",0.0,0.0,10,1113,1113,1.0,11
+5ae67dba55429908198fa5f0,bridge,"48,982",True,Static2,"12, 430",0.0,0.0,2,104,1113,0.0934411500449236,11
+5ae67dba55429908198fa5f0,bridge,"48,982",True,OBLIVION2,"48, 982",0.0,0.0,2,180,1113,0.1617250673854447,11
+5ae67dba55429908198fa5f0,bridge,"48,982",True,Static3,"12, 430",0.0,0.0,3,212,1113,0.1904761904761904,11
+5ae67dba55429908198fa5f0,bridge,"48,982",True,OBLIVION3,"12, 430",0.0,0.0,3,212,1113,0.1904761904761904,11
+5ae35e8c5542990afbd1e120,bridge,"Don Jeffrey ""Jeff"" Meldrum (born May 24, 1958) is a Professor of Anatomy and Anthropology",False,FullContext,jeff meldrum,0.0,0.25,10,1064,1064,1.0,11
+5ae35e8c5542990afbd1e120,bridge,"Don Jeffrey ""Jeff"" Meldrum (born May 24, 1958) is a Professor of Anatomy and Anthropology",False,Static2,jeff meldrum,0.0,0.25,2,149,1064,0.1400375939849624,11
+5ae35e8c5542990afbd1e120,bridge,"Don Jeffrey ""Jeff"" Meldrum (born May 24, 1958) is a Professor of Anatomy and Anthropology",False,OBLIVION2,jeff meldrum,0.0,0.25,2,149,1064,0.1400375939849624,11
+5ae35e8c5542990afbd1e120,bridge,"Don Jeffrey ""Jeff"" Meldrum (born May 24, 1958) is a Professor of Anatomy and Anthropology",False,Static3,jeff meldrum,0.0,0.25,3,228,1064,0.2142857142857142,11
+5ae35e8c5542990afbd1e120,bridge,"Don Jeffrey ""Jeff"" Meldrum (born May 24, 1958) is a Professor of Anatomy and Anthropology",False,OBLIVION3,jeff meldrum,0.0,0.25,3,196,1064,0.1842105263157894,11
+5a81108855429926c1cdace2,bridge,world's 16th largest city,False,FullContext,global health care group,0.0,0.0,10,958,958,1.0,11
+5a81108855429926c1cdace2,bridge,world's 16th largest city,False,Static2,global health care group,0.0,0.0,2,124,958,0.1294363256784968,11
+5a81108855429926c1cdace2,bridge,world's 16th largest city,False,OBLIVION2,global health care group,0.0,0.0,2,124,958,0.1294363256784968,11
+5a81108855429926c1cdace2,bridge,world's 16th largest city,False,Static3,global health care group,0.0,0.0,3,229,958,0.2390396659707724,11
+5a81108855429926c1cdace2,bridge,world's 16th largest city,False,OBLIVION3,global health care group,0.0,0.0,3,229,958,0.2390396659707724,11
+5a87ed5b5542994846c1cdfc,bridge,GNU GPLv3,True,FullContext,open source/ public domain,0.0,0.0,10,1350,1350,1.0,11
+5a87ed5b5542994846c1cdfc,bridge,GNU GPLv3,True,Static2,free and open- source software license,0.0,0.0,2,267,1350,0.1977777777777777,11
+5a87ed5b5542994846c1cdfc,bridge,GNU GPLv3,True,OBLIVION2,gnu gplv3 license,0.0,0.8,2,237,1350,0.1755555555555555,11
+5a87ed5b5542994846c1cdfc,bridge,GNU GPLv3,True,Static3,free and open- source software license,0.0,0.0,3,317,1350,0.2348148148148148,11
+5a87ed5b5542994846c1cdfc,bridge,GNU GPLv3,True,OBLIVION3,free and open- source software license,0.0,0.0,3,378,1350,0.28,11
+5a86ab7755429960ec39b6bf,bridge,an adventure novel,False,FullContext,mcdonaldization,0.0,0.0,10,1001,1001,1.0,11
+5a86ab7755429960ec39b6bf,bridge,an adventure novel,False,Static2,treasure island,0.0,0.0,2,158,1001,0.1578421578421578,11
+5a86ab7755429960ec39b6bf,bridge,an adventure novel,False,OBLIVION2,treasure island,0.0,0.0,2,158,1001,0.1578421578421578,11
+5a86ab7755429960ec39b6bf,bridge,an adventure novel,False,Static3,treasure island,0.0,0.0,3,229,1001,0.2287712287712287,11
+5a86ab7755429960ec39b6bf,bridge,an adventure novel,False,OBLIVION3,treasure island,0.0,0.0,3,229,1001,0.2287712287712287,11
+5abf1ad15542997ec76fd3c2,bridge,Marquis de Lafayette,True,FullContext,gilbert du motier,0.0,0.0,10,1085,1085,1.0,11
+5abf1ad15542997ec76fd3c2,bridge,Marquis de Lafayette,True,Static2,gilbert du motier,0.0,0.0,2,172,1085,0.1585253456221198,11
+5abf1ad15542997ec76fd3c2,bridge,Marquis de Lafayette,True,OBLIVION2,gilbert du motier,0.0,0.0,2,172,1085,0.1585253456221198,11
+5abf1ad15542997ec76fd3c2,bridge,Marquis de Lafayette,True,Static3,gilbert du motier,0.0,0.0,3,268,1085,0.2470046082949308,11
+5abf1ad15542997ec76fd3c2,bridge,Marquis de Lafayette,True,OBLIVION3,gilbert du motier,0.0,0.0,3,268,1085,0.2470046082949308,11
+5ae4b55455429913cc2044db,bridge,Scott Eastwood,True,FullContext,ira hayes,0.0,0.0,10,1344,1344,1.0,11
+5ae4b55455429913cc2044db,bridge,Scott Eastwood,True,Static2,scott eastwood,1.0,1.0,2,289,1344,0.2150297619047619,11
+5ae4b55455429913cc2044db,bridge,Scott Eastwood,True,OBLIVION2,scott eastwood,1.0,1.0,2,289,1344,0.2150297619047619,11
+5ae4b55455429913cc2044db,bridge,Scott Eastwood,True,Static3,ira hayes,0.0,0.0,3,482,1344,0.3586309523809524,11
+5ae4b55455429913cc2044db,bridge,Scott Eastwood,True,OBLIVION3,ira hayes,0.0,0.0,3,482,1344,0.3586309523809524,11
+5a7bbc59554299294a54aaa9,comparison,Costa,True,FullContext,magnus norman,0.0,0.0,10,1138,1138,1.0,23
+5a7bbc59554299294a54aaa9,comparison,Costa,True,Static2,rafael nadal,0.0,0.0,2,78,1138,0.0685413005272407,23
+5a7bbc59554299294a54aaa9,comparison,Costa,True,OBLIVION2,rafael nadal,0.0,0.0,2,78,1138,0.0685413005272407,23
+5a7bbc59554299294a54aaa9,comparison,Costa,True,Static3,rafael nadal,0.0,0.0,3,546,1138,0.4797891036906854,23
+5a7bbc59554299294a54aaa9,comparison,Costa,True,OBLIVION3,rafael nadal,0.0,0.0,3,546,1138,0.4797891036906854,23
+5a7344e95542991f9a20c6ce,bridge,Rudebox,False,FullContext,jesse hold on,0.0,0.0,10,1772,1772,1.0,23
+5a7344e95542991f9a20c6ce,bridge,Rudebox,False,Static2,galveston,0.0,0.0,2,323,1772,0.1822799097065462,23
+5a7344e95542991f9a20c6ce,bridge,Rudebox,False,OBLIVION2,galveston,0.0,0.0,2,323,1772,0.1822799097065462,23
+5a7344e95542991f9a20c6ce,bridge,Rudebox,False,Static3,galveston,0.0,0.0,3,451,1772,0.2545146726862302,23
+5a7344e95542991f9a20c6ce,bridge,Rudebox,False,OBLIVION3,galveston,0.0,0.0,3,451,1772,0.2545146726862302,23
+5a87106555429960ec39b71f,bridge,Rob Reiner,True,FullContext,carlo lizzani,0.0,0.0,10,1068,1068,1.0,23
+5a87106555429960ec39b71f,bridge,Rob Reiner,True,Static2,rob reiner,1.0,1.0,2,173,1068,0.1619850187265917,23
+5a87106555429960ec39b71f,bridge,Rob Reiner,True,OBLIVION2,rob reiner,1.0,1.0,2,173,1068,0.1619850187265917,23
+5a87106555429960ec39b71f,bridge,Rob Reiner,True,Static3,rob reiner,1.0,1.0,3,276,1068,0.2584269662921348,23
+5a87106555429960ec39b71f,bridge,Rob Reiner,True,OBLIVION3,rob reiner,1.0,1.0,3,276,1068,0.2584269662921348,23
+5a7f22005542993067513656,comparison,Jon Hume,True,FullContext,lissack,0.0,0.0,10,1039,1039,1.0,23
+5a7f22005542993067513656,comparison,Jon Hume,True,Static2,three brothers,0.0,0.0,2,116,1039,0.1116458132820019,23
+5a7f22005542993067513656,comparison,Jon Hume,True,OBLIVION2,three brothers,0.0,0.0,2,116,1039,0.1116458132820019,23
+5a7f22005542993067513656,comparison,Jon Hume,True,Static3,three brothers,0.0,0.0,3,253,1039,0.2435033686236766,23
+5a7f22005542993067513656,comparison,Jon Hume,True,OBLIVION3,three brothers,0.0,0.0,3,253,1039,0.2435033686236766,23
+5ab7f6d35542993667794070,bridge,Cyclic Defrost,True,FullContext,cyclic defrost cyclic defrost,0.0,0.6666666666666666,10,1440,1440,1.0,23
+5ab7f6d35542993667794070,bridge,Cyclic Defrost,True,Static2,cyclic defrost cyclic defrost,0.0,0.6666666666666666,2,145,1440,0.1006944444444444,23
+5ab7f6d35542993667794070,bridge,Cyclic Defrost,True,OBLIVION2,zulu nation,0.0,0.0,2,389,1440,0.2701388888888889,23
+5ab7f6d35542993667794070,bridge,Cyclic Defrost,True,Static3,cyclic defrost cyclic defrost,0.0,0.6666666666666666,3,448,1440,0.3111111111111111,23
+5ab7f6d35542993667794070,bridge,Cyclic Defrost,True,OBLIVION3,cyclic defrost cyclic defrost,0.0,0.6666666666666666,3,448,1440,0.3111111111111111,23
+5ab90d2755429916710eb0f0,bridge,Christopher McCulloch,False,FullContext,zach callison,0.0,0.0,10,1879,1879,1.0,23
+5ab90d2755429916710eb0f0,bridge,Christopher McCulloch,False,Static2,adult swim,0.0,0.0,2,268,1879,0.1426290580095795,23
+5ab90d2755429916710eb0f0,bridge,Christopher McCulloch,False,OBLIVION2,adult swim,0.0,0.0,2,268,1879,0.1426290580095795,23
+5ab90d2755429916710eb0f0,bridge,Christopher McCulloch,False,Static3,bruce timm and paul dini,0.0,0.0,3,394,1879,0.2096860031931878,23
+5ab90d2755429916710eb0f0,bridge,Christopher McCulloch,False,OBLIVION3,bruce timm and paul dini,0.0,0.0,3,394,1879,0.2096860031931878,23
+5ae1443855429920d5234362,bridge,World War II,True,FullContext,world war ii,1.0,1.0,10,1544,1544,1.0,23
+5ae1443855429920d5234362,bridge,World War II,True,Static2,battle of berlin,0.0,0.0,2,171,1544,0.1107512953367875,23
+5ae1443855429920d5234362,bridge,World War II,True,OBLIVION2,world war ii,1.0,1.0,2,121,1544,0.0783678756476684,23
+5ae1443855429920d5234362,bridge,World War II,True,Static3,battle of berlin,0.0,0.0,3,272,1544,0.1761658031088082,23
+5ae1443855429920d5234362,bridge,World War II,True,OBLIVION3,world war ii,1.0,1.0,3,204,1544,0.1321243523316062,23
+5a8b50475542997f31a41cd4,bridge,world wushu tournament,False,FullContext,yen chi- tan,0.0,0.0,10,1142,1142,1.0,23
+5a8b50475542997f31a41cd4,bridge,world wushu tournament,False,Static2,yen chi- tan,0.0,0.0,2,100,1142,0.0875656742556917,23
+5a8b50475542997f31a41cd4,bridge,world wushu tournament,False,OBLIVION2,yen chi- tan,0.0,0.0,2,100,1142,0.0875656742556917,23
+5a8b50475542997f31a41cd4,bridge,world wushu tournament,False,Static3,yen chi- tan,0.0,0.0,3,297,1142,0.2600700525394046,23
+5a8b50475542997f31a41cd4,bridge,world wushu tournament,False,OBLIVION3,yen chi- tan,0.0,0.0,3,229,1142,0.2005253940455341,23
+5ac54c435542993e66e822d1,bridge,Oklahoma State University,True,FullContext,creighton university,0.0,0.4,10,1673,1673,1.0,23
+5ac54c435542993e66e822d1,bridge,Oklahoma State University,True,Static2,ucla bruins,0.0,0.0,2,198,1673,0.118350268977884,23
+5ac54c435542993e66e822d1,bridge,Oklahoma State University,True,OBLIVION2,ucla bruins,0.0,0.0,2,198,1673,0.118350268977884,23
+5ac54c435542993e66e822d1,bridge,Oklahoma State University,True,Static3,oklahoma state,0.0,0.8,3,285,1673,0.1703526598924088,23
+5ac54c435542993e66e822d1,bridge,Oklahoma State University,True,OBLIVION3,ucla bruins,0.0,0.0,3,351,1673,0.2098027495517035,23
+5ae1f2f3554299234fd0435a,comparison,yes,False,FullContext,endoparasites,0.0,0.0,10,1472,1472,1.0,23
+5ae1f2f3554299234fd0435a,comparison,yes,False,Static2,endoparasites,0.0,0.0,2,230,1472,0.15625,23
+5ae1f2f3554299234fd0435a,comparison,yes,False,OBLIVION2,endoparasites,0.0,0.0,2,230,1472,0.15625,23
+5ae1f2f3554299234fd0435a,comparison,yes,False,Static3,endoparasites,0.0,0.0,3,374,1472,0.2540760869565217,23
+5ae1f2f3554299234fd0435a,comparison,yes,False,OBLIVION3,endoparasites,0.0,0.0,3,374,1472,0.2540760869565217,23
+5a7e618155429949594199b0,bridge,Albany,True,FullContext,onondaga,0.0,0.0,10,1559,1559,1.0,23
+5a7e618155429949594199b0,bridge,Albany,True,Static2,albany,1.0,1.0,2,318,1559,0.2039769082745349,23
+5a7e618155429949594199b0,bridge,Albany,True,OBLIVION2,albany,1.0,1.0,2,318,1559,0.2039769082745349,23
+5a7e618155429949594199b0,bridge,Albany,True,Static3,albany,1.0,1.0,3,450,1559,0.2886465683130211,23
+5a7e618155429949594199b0,bridge,Albany,True,OBLIVION3,albany,1.0,1.0,3,450,1559,0.2886465683130211,23
+5ab72b5c5542993667793f63,bridge,American,True,FullContext,irish,0.0,0.0,10,1445,1445,1.0,23
+5ab72b5c5542993667793f63,bridge,American,True,Static2,american,1.0,1.0,2,185,1445,0.1280276816608996,23
+5ab72b5c5542993667793f63,bridge,American,True,OBLIVION2,american,1.0,1.0,2,185,1445,0.1280276816608996,23
+5ab72b5c5542993667793f63,bridge,American,True,Static3,american,1.0,1.0,3,257,1445,0.1778546712802768,23
+5ab72b5c5542993667793f63,bridge,American,True,OBLIVION3,american,1.0,1.0,3,257,1445,0.1778546712802768,23
+5a840e395542992ef85e239d,comparison,no,True,FullContext,it is relative to both genre and country,0.0,0.0,10,1140,1140,1.0,23
+5a840e395542992ef85e239d,comparison,no,True,Static2,biographical road drama,0.0,0.0,2,245,1140,0.2149122807017544,23
+5a840e395542992ef85e239d,comparison,no,True,OBLIVION2,biographical road drama,0.0,0.0,2,348,1140,0.3052631578947368,23
+5a840e395542992ef85e239d,comparison,no,True,Static3,it is relative to both genre and country,0.0,0.0,3,478,1140,0.4192982456140351,23
+5a840e395542992ef85e239d,comparison,no,True,OBLIVION3,biographical road drama,0.0,0.0,3,374,1140,0.3280701754385965,23
+5a81d0515542990a1d231ed4,bridge,"Las Vegas Strip in Paradise, Nevada",False,FullContext,"donny& marie showroom, at the flamingo las vegas",0.0,0.3076923076923076,10,1571,1571,1.0,23
+5a81d0515542990a1d231ed4,bridge,"Las Vegas Strip in Paradise, Nevada",False,Static2,"donny& marie showroom, at the flamingo las vegas",0.0,0.3076923076923076,2,177,1571,0.1126670910248249,23
+5a81d0515542990a1d231ed4,bridge,"Las Vegas Strip in Paradise, Nevada",False,OBLIVION2,"donny& marie showroom, at the flamingo las vegas",0.0,0.3076923076923076,2,177,1571,0.1126670910248249,23
+5a81d0515542990a1d231ed4,bridge,"Las Vegas Strip in Paradise, Nevada",False,Static3,"donny& marie showroom, at the flamingo las vegas",0.0,0.3076923076923076,3,293,1571,0.1865054105665181,23
+5a81d0515542990a1d231ed4,bridge,"Las Vegas Strip in Paradise, Nevada",False,OBLIVION3,"donny& marie showroom, at the flamingo las vegas",0.0,0.3076923076923076,3,293,1571,0.1865054105665181,23
+5ab57759554299637185c5a5,bridge,the liberal revolutions of 1848,True,FullContext,liberal revolutions,0.0,0.6666666666666666,10,1559,1559,1.0,23
+5ab57759554299637185c5a5,bridge,the liberal revolutions of 1848,True,Static2,liberal revolutions,0.0,0.6666666666666666,2,132,1559,0.0846696600384862,23
+5ab57759554299637185c5a5,bridge,the liberal revolutions of 1848,True,OBLIVION2,liberal revolutions,0.0,0.6666666666666666,2,132,1559,0.0846696600384862,23
+5ab57759554299637185c5a5,bridge,the liberal revolutions of 1848,True,Static3,liberal revolutions,0.0,0.6666666666666666,3,262,1559,0.1680564464400256,23
+5ab57759554299637185c5a5,bridge,the liberal revolutions of 1848,True,OBLIVION3,liberal revolutions,0.0,0.6666666666666666,3,262,1559,0.1680564464400256,23
+5a73b55855429978a71e9086,bridge,Gatwick Airport,True,FullContext,gatwick airport gatwick airport,0.0,0.6666666666666666,10,1641,1641,1.0,23
+5a73b55855429978a71e9086,bridge,Gatwick Airport,True,Static2,gatwick airport gatwick airport,0.0,0.6666666666666666,2,230,1641,0.1401584399756246,23
+5a73b55855429978a71e9086,bridge,Gatwick Airport,True,OBLIVION2,gatwick airport gatwick airport,0.0,0.6666666666666666,2,230,1641,0.1401584399756246,23
+5a73b55855429978a71e9086,bridge,Gatwick Airport,True,Static3,gatwick airport gatwick airport,0.0,0.6666666666666666,3,436,1641,0.2656916514320536,23
+5a73b55855429978a71e9086,bridge,Gatwick Airport,True,OBLIVION3,gatwick airport gatwick airport,0.0,0.6666666666666666,3,436,1641,0.2656916514320536,23
+5ab3bfd3554299233954ff99,bridge,Dirk Werner Nowitzki,False,FullContext,"kevin garnett, derrick rose, kevin durant",0.0,0.0,10,1754,1754,1.0,23
+5ab3bfd3554299233954ff99,bridge,Dirk Werner Nowitzki,False,Static2,"kevin garnett, derrick rose, kevin durant",0.0,0.0,2,299,1754,0.1704675028506271,23
+5ab3bfd3554299233954ff99,bridge,Dirk Werner Nowitzki,False,OBLIVION2,"kevin garnett, derrick rose, kevin durant",0.0,0.0,2,299,1754,0.1704675028506271,23
+5ab3bfd3554299233954ff99,bridge,Dirk Werner Nowitzki,False,Static3,"kevin garnett, derrick rose, kevin durant",0.0,0.0,3,452,1754,0.2576966932725199,23
+5ab3bfd3554299233954ff99,bridge,Dirk Werner Nowitzki,False,OBLIVION3,"kevin garnett, derrick rose, kevin durant",0.0,0.0,3,452,1754,0.2576966932725199,23
+5abe87cb5542993f32c2a156,bridge,state-franchised,False,FullContext,national lottery,0.0,0.0,10,913,913,1.0,23
+5abe87cb5542993f32c2a156,bridge,state-franchised,False,Static2,national lottery,0.0,0.0,2,106,913,0.1161007667031763,23
+5abe87cb5542993f32c2a156,bridge,state-franchised,False,OBLIVION2,national lottery,0.0,0.0,2,106,913,0.1161007667031763,23
+5abe87cb5542993f32c2a156,bridge,state-franchised,False,Static3,national lottery,0.0,0.0,3,240,913,0.2628696604600219,23
+5abe87cb5542993f32c2a156,bridge,state-franchised,False,OBLIVION3,national lottery,0.0,0.0,3,240,913,0.2628696604600219,23
+5a7ef6b35542994959419a94,bridge,Emilia-Romagna Region,False,FullContext,veneto,0.0,0.0,10,946,946,1.0,23
+5a7ef6b35542994959419a94,bridge,Emilia-Romagna Region,False,Static2,veneto,0.0,0.0,2,84,946,0.0887949260042283,23
+5a7ef6b35542994959419a94,bridge,Emilia-Romagna Region,False,OBLIVION2,veneto,0.0,0.0,2,84,946,0.0887949260042283,23
+5a7ef6b35542994959419a94,bridge,Emilia-Romagna Region,False,Static3,veneto,0.0,0.0,3,135,946,0.1427061310782241,23
+5a7ef6b35542994959419a94,bridge,Emilia-Romagna Region,False,OBLIVION3,veneto,0.0,0.0,3,135,946,0.1427061310782241,23
+5a75462d5542996c70cfaed3,bridge,Edison Koon-hei Chen,False,FullContext,wilson chen,0.0,0.4,10,880,880,1.0,23
+5a75462d5542996c70cfaed3,bridge,Edison Koon-hei Chen,False,Static2,hong kong artist and singer edison chen,0.0,0.4,2,91,880,0.1034090909090909,23
+5a75462d5542996c70cfaed3,bridge,Edison Koon-hei Chen,False,OBLIVION2,hong kong artist and singer edison chen,0.0,0.4,2,91,880,0.1034090909090909,23
+5a75462d5542996c70cfaed3,bridge,Edison Koon-hei Chen,False,Static3,hong kong singer- actor edison chen,0.0,0.4444444444444444,3,112,880,0.1272727272727272,23
+5a75462d5542996c70cfaed3,bridge,Edison Koon-hei Chen,False,OBLIVION3,hong kong actor,0.0,0.0,3,192,880,0.2181818181818181,23

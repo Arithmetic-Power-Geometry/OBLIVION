@@ -1,0 +1,37 @@
+{
+  "dataset": "user-uploaded HotpotQA dev_500_sampled.json",
+  "sha256": "da8b8bcc55bba87ac5938ceea39fc56d5a74b0234ce2d502665edbfca89e505d",
+  "raw_examples": 500,
+  "usable_examples": 499,
+  "excluded": [
+    {
+      "index": 436,
+      "id": "5ab3c7df55429969a97a81be",
+      "reason": "empty context"
+    }
+  ],
+  "type_counts": {
+    "bridge": 406,
+    "comparison": 93
+  },
+  "primary_seeds": [
+    11,
+    23,
+    47,
+    71,
+    101
+  ],
+  "same_encoder_neural_seeds": [
+    11,
+    23,
+    47
+  ],
+  "primary_split": "70/30 stratified by bridge/comparison",
+  "important_boundaries": {
+    "primary_hotpot_result": "trained paragraph-level evidence routing",
+    "not_claimed": "modern pretrained Transformer superiority",
+    "answer_reader": "tiny from-scratch negative control; not a strong QA baseline",
+    "sentence_support": "small/non-significant OBLIVION gain; not a positive headline",
+    "compute": "routing latency and downstream reasoning cost are reported separately and jointly in SHC audit"
+  }
+}

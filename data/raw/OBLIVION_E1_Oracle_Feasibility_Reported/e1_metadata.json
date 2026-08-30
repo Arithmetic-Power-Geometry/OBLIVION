@@ -1,0 +1,22 @@
+{
+  "status": "reported executed aggregate result; original sample-level predictions were not retained",
+  "total_examples": 15000,
+  "train_examples": 10000,
+  "validation_examples": 2000,
+  "test_examples": 3000,
+  "sequence_length": 24,
+  "query_types": 4,
+  "transformer_layers": 1,
+  "hidden_size": 32,
+  "attention_heads": 4,
+  "parameters_each_model": 9794,
+  "baseline_positions_including_query": 25,
+  "d_model": 32,
+  "d_ff": 64,
+  "baseline_encoder_macs_per_example": 244800,
+  "retirement_rule": "oracle/exact task rule: token key != query implies safe retirement",
+  "reported_encoder_compute_reduction": 0.748,
+  "reported_grouped_wallclock_reduction": 0.3975720789074355,
+  "important_limitation": "retirement was oracle/exact; this experiment does not establish learned obligation discovery or learned certificate generation",
+  "naive_runtime_note": "sample-by-sample variable-length execution was observed to be slower because Python masking/dispatch overhead dominated; no exact naive timing was retained."
+}

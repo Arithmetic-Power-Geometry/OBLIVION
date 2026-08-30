@@ -1,0 +1,21 @@
+{
+  "reader": "distilbert-base-uncased-distilled-squad",
+  "architecture": "DistilBertForQuestionAnswering",
+  "parameters": 66364418,
+  "model_sha256": "a8f85421e410ee12fa02f5a2edc45dd7c3db75bfc6c3a05d6bb4c0385527d7c0",
+  "dataset_sha256": "da8b8bcc55bba87ac5938ceea39fc56d5a74b0234ce2d502665edbfca89e505d",
+  "test_split_seeds": [
+    2026,
+    11,
+    23
+  ],
+  "test_examples_per_split": 20,
+  "test_sets_disjoint": true,
+  "total_distinct_test_examples": 60,
+  "bridge_test_examples": 48,
+  "answer_present_bridge_examples": 28,
+  "dataset_valid_examples": 499,
+  "fraction_all_gold_support_titles_present": 0.3246492985971944,
+  "fraction_raw_answer_string_present": 0.591182364729459,
+  "evaluation_note": "DistilBERT is SQuAD-finetuned, not HotpotQA-finetuned. FullContext means the same reader is run over every candidate paragraph and the highest-scoring answer span is selected. OBLIVION/Static variants run the identical reader only on selected paragraphs."
+}

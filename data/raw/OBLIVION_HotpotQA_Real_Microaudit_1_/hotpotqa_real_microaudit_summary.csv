@@ -1,0 +1,7 @@
+metric,value
+n_real_examples,5.0
+static_full_support_rate,0.4
+mean_static_gold_support_recall,0.7
+dynamic_obligation_full_support_rate,1.0
+mean_active_paragraph_fraction_if_2_support_titles,0.2
+mean_pairwise_reasoning_proxy_if_2_support_titles,0.04000000000000001

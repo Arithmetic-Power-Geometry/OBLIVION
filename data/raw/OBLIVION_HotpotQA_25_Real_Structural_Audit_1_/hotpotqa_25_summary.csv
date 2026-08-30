@@ -1,0 +1,4 @@
+type,n,mean_query_named_support_recall,full_support_visible_rate,mean_hidden_support_titles
+bridge,11,0.36363636363636365,0.0,1.2727272727272727
+comparison,14,0.9642857142857143,0.9285714285714286,0.07142857142857142
+ALL,25,0.7,0.52,0.6

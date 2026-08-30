@@ -1,0 +1,37 @@
+{
+  "dataset_file": "dev_500_sampled.json",
+  "dataset_sha256": "da8b8bcc55bba87ac5938ceea39fc56d5a74b0234ce2d502665edbfca89e505d",
+  "raw_examples": 500,
+  "valid_examples": 499,
+  "excluded_examples": [
+    436
+  ],
+  "valid_type_counts": {
+    "bridge": 406,
+    "comparison": 93
+  },
+  "seeds": [
+    11,
+    23,
+    47,
+    71,
+    101
+  ],
+  "split": "70% train / 30% test, stratified by HotpotQA type",
+  "methods": {
+    "TFIDF": "static query-paragraph TF-IDF cosine ranking",
+    "LearnedPruning": "logistic paragraph relevance classifier using query/paragraph lexical-TFIDF features",
+    "OBLIVION": "same learned first-hop scorer plus trained second-hop reranker using selected-evidence-to-candidate linkage features"
+  },
+  "important_scope": {
+    "answer_em_f1": "NOT reported: no pretrained/generative QA reader available offline",
+    "answer_containment": "reported only as a diagnostic, not answer accuracy",
+    "support_sentence_metrics": "learned sentence selector over top-2 selected paragraphs",
+    "compute": "token-pair proxy for downstream pairwise reasoning; routing timing reported separately"
+  },
+  "model_artifact_sizes_bytes": {
+    "tfidf_vectorizer_bytes": 978267,
+    "paragraph_classifier_bytes": 1266,
+    "oblivion_secondhop_classifier_bytes": 1298
+  }
+}

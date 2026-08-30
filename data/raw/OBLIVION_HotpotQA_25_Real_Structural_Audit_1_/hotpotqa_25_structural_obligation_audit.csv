@@ -1,0 +1,26 @@
+id,type,question,support_titles,query_named_support_count,gold_support_title_count,query_named_support_recall,full_support_visible_from_query,hidden_support_title_count
+5a83411655429966c78a6b5d,bridge,Who created the NBC sitcom that Johnny Pemberton appears in as the character Bo Thompson?,Johnny Pemberton | Superstore (TV series),1,2,0.5,0,1
+5a877dd65542993e715abf79,comparison,Were Halldór Laxness and Timothy Leary from the same country?,Halldór Laxness | Timothy Leary,2,2,1.0,1,0
+5ae588cb55429960a22e0300,comparison,"Which plant, the Chaerophyllum or the Cryptanthus, can be found in various places across the world?",Chaerophyllum | Cryptanthus,2,2,1.0,1,0
+5a8e5f1f5542995a26add4d6,comparison,"Which dog is believed to dispel ghosts and evil spirits, Segugio Italiano or Sapsali?",Segugio Italiano | Sapsali,2,2,1.0,1,0
+5ab9e477554299232ef4a25d,comparison,Which was built first Woolworth Building or 1 New York Plaza?,Woolworth Building | 1 New York Plaza,2,2,1.0,1,0
+5abfe1115542997d64295909,bridge,Bridgewater Triangle is an area where the phenomenon associated with what type of tradition has been seen?,Bridgewater Triangle | Thunderbird (cryptozoology),1,2,0.5,0,1
+5a8dee2455429917b4a5bce1,bridge,What other film did the star of 127 Hours act in?,127 Hours | James Franco,1,2,0.5,0,1
+5ac2d85e55429921a00ab06b,bridge,Where did the hijacked plane rammed by Heather Penney crash?,Heather Penney | United Airlines Flight 93,1,2,0.5,0,1
+5a7a51b95542990783324f0f,comparison,"Who was born first, Liam Cunningham or Michael Fassbender?",Liam Cunningham | Michael Fassbender,2,2,1.0,1,0
+5ac07fff554299294b219006,comparison,What sport does Simon Aspelin and Thomaz Koch have in common?,Simon Aspelin | Thomaz Koch,2,2,1.0,1,0
+5ab741005542992aa3b8c800,bridge,Dan Hurley is the brother of which head coach of Arizona State's men's basketball team?,Dan Hurley | Bobby Hurley,1,2,0.5,0,1
+5adf4da15542995534e8c780,comparison,Are Philip Cortez and Julian Castro democratic or republican?,Philip Cortez | Julian Castro,2,2,1.0,1,0
+5abec66b5542997ec76fd360,comparison,What do Josef Veltjens and Hermann Goering have in common?,Josef Veltjens | Hermann Göring,1,2,0.5,0,1
+5a762cf0554299109176e6a4,comparison,"Who is older, Bertalan Farkas or Hans Schlegel?",Bertalan Farkas | Hans Schlegel,2,2,1.0,1,0
+5adc0e0355429944faac2404,bridge,What side-scrolling platform game had Christian Whitehead as project lead?,Christian Whitehead | Sonic Mania,1,2,0.5,0,1
+5a72b3335542994cef4bc3dc,bridge,What party campaigned for the Irish Home Rule Movement?,Home Rule League | Irish Home Rule movement,1,2,0.5,0,1
+5a74adb455429916b01641c6,comparison,"Which occurred first, the first publication of The Ladder or Heat?",The Ladder (magazine) | Heat (magazine),2,2,1.0,1,0
+5ac083b0554299294b21900d,comparison,What kind of beverage does Planter's Punch and Black Velvet have in common?,Planter's Punch | Black Velvet (beer cocktail),2,2,1.0,1,0
+5ac4efa85542991943173a04,comparison,"Which body of water flows through more states, Tamiami Canal or Genesee River?",Tamiami Canal | Genesee River,2,2,1.0,1,0
+5abd68b45542993062266c77,bridge,What did the main character in Unbroken do in the Olympics?,Unbroken (film) | Louis Zamperini,1,2,0.5,0,1
+5ab29346554299545a2cf997,bridge,"What CBS-affiliated station serves Pontotoc County, Oklahoma?","KXII | Ada, Oklahoma",0,2,0.0,0,2
+5ae682c45542995703ce8b6f,bridge,Which Record Company reissued an Avenged Sevenfold Album that only sold 300 copies?,Avenged Sevenfold discography | Sounding the Seventh Trumpet,0,2,0.0,0,2
+5ac4f9db55429924173fb532,comparison,Tritonia and Phyteuma are both names for a what of plants?,Tritonia (plant) | Phyteuma,2,2,1.0,1,0
+5adefcf15542995ec70e8f4c,bridge,What position does the First Vice Captain of Juventus play?,Claudio Marchisio | Giorgio Chiellini,0,2,0.0,0,2
+5a7e5ec25542991319bc947a,comparison,"Which tennis player is younger, John Newcombe or Květa Peschke?",John Newcombe | Květa Peschke,2,2,1.0,1,0

@@ -1,0 +1,14 @@
+{
+  "dataset_records": 500,
+  "usable_records": 499,
+  "bridge": 406,
+  "comparison_usable": 93,
+  "evaluation": "5 stratified 70/30 splits; train-only fitting and threshold selection",
+  "fixed_dynamic_bridge_complete_mean": 0.15901639344262292,
+  "fixed_dynamic_bridge_recall_mean": 0.4278688524590164,
+  "adaptive_bridge_complete_mean": 0.2,
+  "adaptive_bridge_recall_mean": 0.4885245901639344,
+  "adaptive_bridge_mean_k": 2.657377049180328,
+  "adaptive_bridge_active_fraction": 0.26672131147541,
+  "important_note": "This clean reimplementation does not reproduce the earlier reported 78.20% bridge complete-support figure; the earlier figure remains archival and unverified pending exact implementation recovery and audit."
+}
