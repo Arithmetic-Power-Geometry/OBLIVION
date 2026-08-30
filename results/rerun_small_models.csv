@@ -1,0 +1,2 @@
+seed,length,full_accuracy,gate_token_accuracy,mean_active
+17,64,1.0,1.0,9.0

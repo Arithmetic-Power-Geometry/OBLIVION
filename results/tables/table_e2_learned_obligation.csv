@@ -1,0 +1,4 @@
+model,accuracy_mean,accuracy_sd,relative_compute_mean,active_mean
+Learned pruning,1.0,0.0,0.1359452142060837,9.0
+OBLIVION,0.9975,0.0022047927592205117,0.2662100652970218,18.279444444444447
+Transformer,1.0,0.0,1.0,64.0
