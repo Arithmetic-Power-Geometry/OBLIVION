@@ -3,8 +3,17 @@ message: "If you use this software, please cite the OBLIVION manuscript and arch
 title: "OBLIVION: Query-Relative Neural Computation by Verified Semantic Obligation Retirement"
 version: 1.1.0
 authors:
-  - family-names: Akhtar
-    given-names: Mohammad Amir Khusru
+  - family-names: "Akhtar"
+    given-names: "Mohammad Amir Khusru"
 license: Apache-2.0
 repository-code: "https://github.com/Arithmetic-Power-Geometry/OBLIVION"
 date-released: 2026-08-30
+doi: "10.5281/zenodo.22172608"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Akhtar"
+      given-names: "Mohammad Amir Khusru"
+  title: "OBLIVION: Query-Relative Neural Computation by Verified Semantic Obligation Retirement"
+  year: 2026
+  doi: "10.5281/zenodo.22172608"
